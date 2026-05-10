@@ -16,6 +16,10 @@
 - **Dual Mode**: Полноценный CLI-интерфейс и интерактивный Web Dashboard.
 - **Server-Side Optimized**: Полная поддержка **Headless** режима для Docker и VPS.
 
+## 🖥️ Dashboard UI
+
+![Lenta Parser Dashboard](demo-lentascrapper-ui.gif)
+
 ## ⚙️ Параметры запуска
 
 | Флаг | Описание | Значение по умолчанию |
