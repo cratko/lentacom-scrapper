@@ -1,0 +1,8477 @@
+[
+  {
+    "id": 24924,
+    "name": "Для пушистых гурманов",
+    "hasChildren": false
+  },
+  {
+    "id": 24781,
+    "name": "Дача, спорт, туризм",
+    "hasChildren": true
+  },
+  {
+    "id": 21675,
+    "name": "Сезон шашлыков",
+    "hasChildren": true
+  },
+  {
+    "id": 24782,
+    "name": "Товары для дома",
+    "hasChildren": true
+  },
+  {
+    "id": 23263,
+    "name": "Сейчас сезон",
+    "hasChildren": true
+  },
+  {
+    "id": 1893,
+    "name": "Особенно выгодно",
+    "hasChildren": true
+  },
+  {
+    "id": 19305,
+    "name": "Новинки",
+    "hasChildren": true
+  },
+  {
+    "id": 18359,
+    "name": "Только в Ленте",
+    "hasChildren": true
+  },
+  {
+    "id": 42,
+    "name": "Готовая еда",
+    "hasChildren": true
+  },
+  {
+    "id": 144,
+    "name": "Овощи, фрукты",
+    "hasChildren": true
+  },
+  {
+    "id": 183,
+    "name": "Рыба, икра, морепродукты",
+    "hasChildren": true
+  },
+  {
+    "id": 136,
+    "name": "Мясо и птица",
+    "hasChildren": true
+  },
+  {
+    "id": 3,
+    "name": "Молочные продукты",
+    "hasChildren": true
+  },
+  {
+    "id": 754,
+    "name": "Колбаса, сосиски",
+    "hasChildren": true
+  },
+  {
+    "id": 2,
+    "name": "Сыры",
+    "hasChildren": true
+  },
+  {
+    "id": 77,
+    "name": "Заморозка",
+    "hasChildren": true
+  },
+  {
+    "id": 25,
+    "name": "Макароны, крупы, мука",
+    "hasChildren": true
+  },
+  {
+    "id": 165,
+    "name": "Хлеб и выпечка",
+    "hasChildren": true
+  },
+  {
+    "id": 242,
+    "name": "Кофе, чай, какао",
+    "hasChildren": true
+  },
+  {
+    "id": 20824,
+    "name": "Масло, соусы, специи",
+    "hasChildren": true
+  },
+  {
+    "id": 4,
+    "name": "Напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 1028,
+    "name": "Сладости",
+    "hasChildren": true
+  },
+  {
+    "id": 94,
+    "name": "Консервация",
+    "hasChildren": true
+  },
+  {
+    "id": 20195,
+    "name": "Снеки",
+    "hasChildren": true
+  },
+  {
+    "id": 1879,
+    "name": "Здоровое питание",
+    "hasChildren": true
+  },
+  {
+    "id": 1070,
+    "name": "Бытовая химия",
+    "hasChildren": true
+  },
+  {
+    "id": 3509,
+    "name": "Уход и гигиена",
+    "hasChildren": true
+  },
+  {
+    "id": 1427,
+    "name": "Кухня",
+    "hasChildren": true
+  },
+  {
+    "id": 17400,
+    "name": "Дом, интерьер",
+    "hasChildren": true
+  },
+  {
+    "id": 18134,
+    "name": "Товары для животных",
+    "hasChildren": true
+  },
+  {
+    "id": 19433,
+    "name": "Товары для детей",
+    "hasChildren": true
+  },
+  {
+    "id": 19327,
+    "name": "Детское питание",
+    "hasChildren": true
+  },
+  {
+    "id": 18199,
+    "name": "Автотовары",
+    "hasChildren": true
+  },
+  {
+    "id": 1731,
+    "name": "Дача и сад",
+    "hasChildren": true
+  },
+  {
+    "id": 1419,
+    "name": "Спорт и отдых",
+    "hasChildren": true
+  },
+  {
+    "id": 1439,
+    "name": "Бытовая техника",
+    "hasChildren": true
+  },
+  {
+    "id": 2673,
+    "name": "Одежда и аксессуары",
+    "hasChildren": true
+  },
+  {
+    "id": 18030,
+    "name": "Канцтовары, хобби, книги",
+    "hasChildren": true
+  },
+  {
+    "id": 17997,
+    "name": "Товары для праздника",
+    "hasChildren": true
+  },
+  {
+    "id": 17815,
+    "name": "Цветы, растения",
+    "hasChildren": true
+  },
+  {
+    "id": 31,
+    "name": "Макароны",
+    "hasChildren": true
+  },
+  {
+    "id": 243,
+    "name": "Кофе",
+    "hasChildren": true
+  },
+  {
+    "id": 1173,
+    "name": "Рыба охлажденная",
+    "hasChildren": true
+  },
+  {
+    "id": 20631,
+    "name": "Конcервированные овощи",
+    "hasChildren": true
+  },
+  {
+    "id": 22181,
+    "name": "Сейчас сезон",
+    "hasChildren": true
+  },
+  {
+    "id": 22283,
+    "name": "Собственное производство",
+    "hasChildren": true
+  },
+  {
+    "id": 22950,
+    "name": "Средства для загара, защита от солнца ",
+    "hasChildren": true
+  },
+  {
+    "id": 5,
+    "name": "Вода",
+    "hasChildren": true
+  },
+  {
+    "id": 27,
+    "name": "Крупы, бобовые",
+    "hasChildren": true
+  },
+  {
+    "id": 85,
+    "name": "Мороженое",
+    "hasChildren": true
+  },
+  {
+    "id": 121,
+    "name": "Туалетная бумага, салфетки",
+    "hasChildren": true
+  },
+  {
+    "id": 134,
+    "name": "Фермерские молочные продукты",
+    "hasChildren": true
+  },
+  {
+    "id": 146,
+    "name": "Овощи",
+    "hasChildren": true
+  },
+  {
+    "id": 250,
+    "name": "Чай",
+    "hasChildren": true
+  },
+  {
+    "id": 777,
+    "name": "Сосиски, сардельки",
+    "hasChildren": true
+  },
+  {
+    "id": 786,
+    "name": "Пицца, шаурма, сэндвичи",
+    "hasChildren": true
+  },
+  {
+    "id": 1169,
+    "name": "Рыба замороженная",
+    "hasChildren": true
+  },
+  {
+    "id": 1489,
+    "name": "Посуда для приготовления еды",
+    "hasChildren": true
+  },
+  {
+    "id": 2706,
+    "name": "Постельные принадлежности",
+    "hasChildren": true
+  },
+  {
+    "id": 2977,
+    "name": "Мягкие, плавленые, творожные",
+    "hasChildren": true
+  },
+  {
+    "id": 18031,
+    "name": "Письменные принадлежности",
+    "hasChildren": true
+  },
+  {
+    "id": 18803,
+    "name": "Упаковка подарков, открытки",
+    "hasChildren": true
+  },
+  {
+    "id": 19328,
+    "name": "Детские смеси",
+    "hasChildren": true
+  },
+  {
+    "id": 20196,
+    "name": "Чипсы",
+    "hasChildren": true
+  },
+  {
+    "id": 20675,
+    "name": "Кукуруза, горошек, фасоль",
+    "hasChildren": true
+  },
+  {
+    "id": 20826,
+    "name": "Масло",
+    "hasChildren": true
+  },
+  {
+    "id": 21474,
+    "name": "Сезонные сладости",
+    "hasChildren": true
+  },
+  {
+    "id": 21570,
+    "name": "Букеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21676,
+    "name": "Шашлык в маринаде",
+    "hasChildren": true
+  },
+  {
+    "id": 22108,
+    "name": "Лента Life",
+    "hasChildren": false
+  },
+  {
+    "id": 22541,
+    "name": "Вино",
+    "hasChildren": true
+  },
+  {
+    "id": 23269,
+    "name": "Фрукты",
+    "hasChildren": true
+  },
+  {
+    "id": 24407,
+    "name": "Готовая еда",
+    "hasChildren": true
+  },
+  {
+    "id": 24684,
+    "name": "Кулинария и пекарня",
+    "hasChildren": true
+  },
+  {
+    "id": 24842,
+    "name": "Посуда для приготовления еды",
+    "hasChildren": true
+  },
+  {
+    "id": 37,
+    "name": "Каши, хлопья, мюсли",
+    "hasChildren": true
+  },
+  {
+    "id": 43,
+    "name": "Завтраки",
+    "hasChildren": true
+  },
+  {
+    "id": 74,
+    "name": "Жвачка, освежающие конфеты",
+    "hasChildren": true
+  },
+  {
+    "id": 82,
+    "name": "Замороженные овощи и ягоды",
+    "hasChildren": true
+  },
+  {
+    "id": 128,
+    "name": "Молоко",
+    "hasChildren": true
+  },
+  {
+    "id": 141,
+    "name": "Птица",
+    "hasChildren": true
+  },
+  {
+    "id": 153,
+    "name": "Фрукты",
+    "hasChildren": true
+  },
+  {
+    "id": 627,
+    "name": "Какао, цикорий, напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 755,
+    "name": "Вареная колбаса",
+    "hasChildren": true
+  },
+  {
+    "id": 877,
+    "name": "Соки, нектары, смузи",
+    "hasChildren": true
+  },
+  {
+    "id": 1074,
+    "name": "Средства для стирки",
+    "hasChildren": true
+  },
+  {
+    "id": 1177,
+    "name": "Рыба соленая, копченая",
+    "hasChildren": true
+  },
+  {
+    "id": 1440,
+    "name": "Подготовка, измельчение продуктов",
+    "hasChildren": true
+  },
+  {
+    "id": 2976,
+    "name": "Полутвердые",
+    "hasChildren": true
+  },
+  {
+    "id": 3023,
+    "name": "Туризм и рыбалка",
+    "hasChildren": true
+  },
+  {
+    "id": 3511,
+    "name": "Уход за лицом",
+    "hasChildren": true
+  },
+  {
+    "id": 17429,
+    "name": "Домашний текстиль",
+    "hasChildren": true
+  },
+  {
+    "id": 18008,
+    "name": "Праздничная атрибутика",
+    "hasChildren": true
+  },
+  {
+    "id": 19335,
+    "name": "Фруктовое пюре",
+    "hasChildren": false
+  },
+  {
+    "id": 19496,
+    "name": "Подгузники и пеленки",
+    "hasChildren": true
+  },
+  {
+    "id": 20197,
+    "name": "Сухарики, гренки",
+    "hasChildren": false
+  },
+  {
+    "id": 20679,
+    "name": "Закуски, икра",
+    "hasChildren": true
+  },
+  {
+    "id": 20753,
+    "name": "Хлеб из нашей пекарни",
+    "hasChildren": true
+  },
+  {
+    "id": 20835,
+    "name": "Кетчуп, томатная паста",
+    "hasChildren": true
+  },
+  {
+    "id": 21523,
+    "name": "Приготовление напитков",
+    "hasChildren": true
+  },
+  {
+    "id": 21571,
+    "name": "Горшечные растения",
+    "hasChildren": false
+  },
+  {
+    "id": 21679,
+    "name": "Свежее мясо, птица",
+    "hasChildren": true
+  },
+  {
+    "id": 21763,
+    "name": "Большие упаковки",
+    "hasChildren": true
+  },
+  {
+    "id": 22335,
+    "name": "Батончики",
+    "hasChildren": true
+  },
+  {
+    "id": 22549,
+    "name": "Российские Вина",
+    "hasChildren": true
+  },
+  {
+    "id": 24415,
+    "name": "Пекарня",
+    "hasChildren": true
+  },
+  {
+    "id": 24687,
+    "name": "Овощи, фрукты, грибы",
+    "hasChildren": true
+  },
+  {
+    "id": 24843,
+    "name": "Посуда столовая",
+    "hasChildren": true
+  },
+  {
+    "id": 24949,
+    "name": "Для шашлыка и барьекю",
+    "hasChildren": true
+  },
+  {
+    "id": 96,
+    "name": "Оливки, маслины",
+    "hasChildren": true
+  },
+  {
+    "id": 159,
+    "name": "Ягоды",
+    "hasChildren": true
+  },
+  {
+    "id": 187,
+    "name": "Морепродукты",
+    "hasChildren": true
+  },
+  {
+    "id": 192,
+    "name": "Сахар, соль",
+    "hasChildren": true
+  },
+  {
+    "id": 268,
+    "name": "Вторые блюда, гарниры",
+    "hasChildren": true
+  },
+  {
+    "id": 419,
+    "name": "Свинина",
+    "hasChildren": true
+  },
+  {
+    "id": 759,
+    "name": "Варено-копченая",
+    "hasChildren": true
+  },
+  {
+    "id": 859,
+    "name": "Пельмени и вареники",
+    "hasChildren": true
+  },
+  {
+    "id": 897,
+    "name": "Зелень и салаты",
+    "hasChildren": true
+  },
+  {
+    "id": 1071,
+    "name": "Средства для мытья посуды",
+    "hasChildren": true
+  },
+  {
+    "id": 1495,
+    "name": "Посуда столовая",
+    "hasChildren": true
+  },
+  {
+    "id": 2632,
+    "name": "Шоколад и батончики",
+    "hasChildren": true
+  },
+  {
+    "id": 2975,
+    "name": "Твердые, Маасдам",
+    "hasChildren": true
+  },
+  {
+    "id": 3254,
+    "name": "Спортивное питание",
+    "hasChildren": true
+  },
+  {
+    "id": 3510,
+    "name": "Уход за волосами",
+    "hasChildren": true
+  },
+  {
+    "id": 18135,
+    "name": "Корм для кошек",
+    "hasChildren": true
+  },
+  {
+    "id": 18202,
+    "name": "Эксплуатационные жидкости",
+    "hasChildren": true
+  },
+  {
+    "id": 19336,
+    "name": "Мясное и овощное пюре",
+    "hasChildren": true
+  },
+  {
+    "id": 19501,
+    "name": "Гигиена, уход за ребенком",
+    "hasChildren": true
+  },
+  {
+    "id": 20198,
+    "name": "Семечки",
+    "hasChildren": true
+  },
+  {
+    "id": 20762,
+    "name": "Выпечка из нашей пекарни",
+    "hasChildren": true
+  },
+  {
+    "id": 20839,
+    "name": "Майонез",
+    "hasChildren": true
+  },
+  {
+    "id": 21104,
+    "name": "Сливки",
+    "hasChildren": true
+  },
+  {
+    "id": 21344,
+    "name": "Чулочно-носочные изделия",
+    "hasChildren": true
+  },
+  {
+    "id": 21486,
+    "name": "Кола-содержащие напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 21607,
+    "name": "Идеи для подарка",
+    "hasChildren": true
+  },
+  {
+    "id": 21682,
+    "name": "Купаты, колбаски, сосиски",
+    "hasChildren": true
+  },
+  {
+    "id": 21724,
+    "name": "Приготовление напитков",
+    "hasChildren": true
+  },
+  {
+    "id": 24431,
+    "name": "Сладости",
+    "hasChildren": true
+  },
+  {
+    "id": 24692,
+    "name": "Мясо, птица, рыба",
+    "hasChildren": true
+  },
+  {
+    "id": 24844,
+    "name": "Хозяйственный мелочи",
+    "hasChildren": true
+  },
+  {
+    "id": 24950,
+    "name": "Для дачи и сада",
+    "hasChildren": true
+  },
+  {
+    "id": 7,
+    "name": "Газировка, лимонады",
+    "hasChildren": true
+  },
+  {
+    "id": 33,
+    "name": "Мука, смеси для выпечки",
+    "hasChildren": true
+  },
+  {
+    "id": 132,
+    "name": "Сметана",
+    "hasChildren": true
+  },
+  {
+    "id": 221,
+    "name": "Без глютена",
+    "hasChildren": true
+  },
+  {
+    "id": 346,
+    "name": "Грибы",
+    "hasChildren": true
+  },
+  {
+    "id": 418,
+    "name": "Говядина",
+    "hasChildren": true
+  },
+  {
+    "id": 1483,
+    "name": "Хранение, порядок, глажка",
+    "hasChildren": true
+  },
+  {
+    "id": 1730,
+    "name": "Чистящие, моющие средства",
+    "hasChildren": true
+  },
+  {
+    "id": 1754,
+    "name": "Садовый инвентарь",
+    "hasChildren": true
+  },
+  {
+    "id": 2633,
+    "name": "Конфеты, драже",
+    "hasChildren": true
+  },
+  {
+    "id": 2825,
+    "name": "Кухонные инструменты, аксессуары",
+    "hasChildren": true
+  },
+  {
+    "id": 2991,
+    "name": "Рассольные",
+    "hasChildren": true
+  },
+  {
+    "id": 3512,
+    "name": "Уход за телом",
+    "hasChildren": true
+  },
+  {
+    "id": 13846,
+    "name": "Сахар и корица",
+    "hasChildren": true
+  },
+  {
+    "id": 18136,
+    "name": "Корм для собак",
+    "hasChildren": true
+  },
+  {
+    "id": 19342,
+    "name": "Каши",
+    "hasChildren": true
+  },
+  {
+    "id": 19514,
+    "name": "Детская бытовая химия",
+    "hasChildren": true
+  },
+  {
+    "id": 20199,
+    "name": "Батончики",
+    "hasChildren": true
+  },
+  {
+    "id": 20773,
+    "name": "Хлеб, булочки",
+    "hasChildren": true
+  },
+  {
+    "id": 20783,
+    "name": "Выпечка",
+    "hasChildren": true
+  },
+  {
+    "id": 20847,
+    "name": "Соусы, заправки, маринады",
+    "hasChildren": true
+  },
+  {
+    "id": 21129,
+    "name": "Барбекю и гриль",
+    "hasChildren": true
+  },
+  {
+    "id": 21200,
+    "name": "Морепродукты в рассоле, масле",
+    "hasChildren": true
+  },
+  {
+    "id": 21611,
+    "name": "Пасхальная продукция",
+    "hasChildren": true
+  },
+  {
+    "id": 21687,
+    "name": "Рыба, морепродукты",
+    "hasChildren": true
+  },
+  {
+    "id": 22103,
+    "name": "Полукопченая",
+    "hasChildren": true
+  },
+  {
+    "id": 22554,
+    "name": "Готовые блюда",
+    "hasChildren": true
+  },
+  {
+    "id": 22568,
+    "name": "Водка, настойки, бальзамы",
+    "hasChildren": true
+  },
+  {
+    "id": 23859,
+    "name": "Супы",
+    "hasChildren": false
+  },
+  {
+    "id": 24438,
+    "name": "Молочная продукция, яйца",
+    "hasChildren": true
+  },
+  {
+    "id": 24695,
+    "name": "Молочная продукция",
+    "hasChildren": true
+  },
+  {
+    "id": 24845,
+    "name": "Текстиль, порядок",
+    "hasChildren": true
+  },
+  {
+    "id": 24951,
+    "name": "Защитные средства",
+    "hasChildren": true
+  },
+  {
+    "id": 26,
+    "name": "Быстрое приготовление",
+    "hasChildren": true
+  },
+  {
+    "id": 97,
+    "name": "Рыбные консервы",
+    "hasChildren": true
+  },
+  {
+    "id": 375,
+    "name": "Грибы",
+    "hasChildren": true
+  },
+  {
+    "id": 402,
+    "name": "Творог, творожная масса",
+    "hasChildren": true
+  },
+  {
+    "id": 674,
+    "name": "Другие виды мяса",
+    "hasChildren": true
+  },
+  {
+    "id": 782,
+    "name": "Сырокопченая",
+    "hasChildren": true
+  },
+  {
+    "id": 884,
+    "name": "Морсы, компоты, кисели",
+    "hasChildren": false
+  },
+  {
+    "id": 1033,
+    "name": "Зефир, мармелад, пастила",
+    "hasChildren": true
+  },
+  {
+    "id": 1085,
+    "name": "Освежители, ароматизаторы",
+    "hasChildren": true
+  },
+  {
+    "id": 1704,
+    "name": "Товары для ремонта",
+    "hasChildren": true
+  },
+  {
+    "id": 2832,
+    "name": "Контейнеры, емкости",
+    "hasChildren": true
+  },
+  {
+    "id": 2974,
+    "name": "С плесенью",
+    "hasChildren": true
+  },
+  {
+    "id": 3010,
+    "name": "Фитнес",
+    "hasChildren": true
+  },
+  {
+    "id": 13615,
+    "name": "Без лактозы",
+    "hasChildren": true
+  },
+  {
+    "id": 19348,
+    "name": "Творожки",
+    "hasChildren": true
+  },
+  {
+    "id": 19530,
+    "name": "Игрушки и игры",
+    "hasChildren": true
+  },
+  {
+    "id": 20200,
+    "name": "Кукурузные палочки, попкорн",
+    "hasChildren": true
+  },
+  {
+    "id": 20791,
+    "name": "Лаваш, лепешки",
+    "hasChildren": false
+  },
+  {
+    "id": 20853,
+    "name": "Горчица, хрен, аджика",
+    "hasChildren": true
+  },
+  {
+    "id": 21032,
+    "name": "Мыло",
+    "hasChildren": true
+  },
+  {
+    "id": 21215,
+    "name": "Пресервы из рыбы",
+    "hasChildren": true
+  },
+  {
+    "id": 21692,
+    "name": "Соусы, маринады",
+    "hasChildren": true
+  },
+  {
+    "id": 22558,
+    "name": "Пицца, пироги",
+    "hasChildren": true
+  },
+  {
+    "id": 22590,
+    "name": "Коньяк, бренди",
+    "hasChildren": true
+  },
+  {
+    "id": 24447,
+    "name": "Мясо, птица, рыба",
+    "hasChildren": true
+  },
+  {
+    "id": 24702,
+    "name": "Сыры, колбасы",
+    "hasChildren": true
+  },
+  {
+    "id": 24952,
+    "name": "Игрушки",
+    "hasChildren": true
+  },
+  {
+    "id": 24966,
+    "name": "Декор интерьера",
+    "hasChildren": false
+  },
+  {
+    "id": 127,
+    "name": "Кисломолочные питьевые продукты",
+    "hasChildren": true
+  },
+  {
+    "id": 162,
+    "name": "Закуски и соленья",
+    "hasChildren": true
+  },
+  {
+    "id": 222,
+    "name": "Без сахара",
+    "hasChildren": true
+  },
+  {
+    "id": 269,
+    "name": "Салаты и закуски",
+    "hasChildren": true
+  },
+  {
+    "id": 306,
+    "name": "Икра",
+    "hasChildren": true
+  },
+  {
+    "id": 498,
+    "name": "Квас",
+    "hasChildren": false
+  },
+  {
+    "id": 669,
+    "name": "Полуфабрикаты из птицы",
+    "hasChildren": true
+  },
+  {
+    "id": 1081,
+    "name": "Инвентарь для уборки",
+    "hasChildren": true
+  },
+  {
+    "id": 1450,
+    "name": "Декор интерьера",
+    "hasChildren": true
+  },
+  {
+    "id": 1926,
+    "name": "Мясные консервы",
+    "hasChildren": true
+  },
+  {
+    "id": 2833,
+    "name": "Фольга, пакеты, пленка",
+    "hasChildren": true
+  },
+  {
+    "id": 3220,
+    "name": "Кухни мира",
+    "hasChildren": true
+  },
+  {
+    "id": 3259,
+    "name": "Галантерея",
+    "hasChildren": true
+  },
+  {
+    "id": 13929,
+    "name": "Дезодоранты, антиперспиранты",
+    "hasChildren": true
+  },
+  {
+    "id": 18037,
+    "name": "Книги, журналы, календари",
+    "hasChildren": true
+  },
+  {
+    "id": 18261,
+    "name": "Замороженные овощи и ягоды",
+    "hasChildren": true
+  },
+  {
+    "id": 19349,
+    "name": "Кефиры, биолакты, ряженки",
+    "hasChildren": true
+  },
+  {
+    "id": 20201,
+    "name": "Орехи",
+    "hasChildren": true
+  },
+  {
+    "id": 20792,
+    "name": "Хлебцы, тарталетки",
+    "hasChildren": true
+  },
+  {
+    "id": 20872,
+    "name": "Сахар, соль",
+    "hasChildren": true
+  },
+  {
+    "id": 21410,
+    "name": "Козьи, овечьи",
+    "hasChildren": false
+  },
+  {
+    "id": 21435,
+    "name": "Печенье",
+    "hasChildren": true
+  },
+  {
+    "id": 21688,
+    "name": "Хлеб, лаваш",
+    "hasChildren": true
+  },
+  {
+    "id": 22099,
+    "name": "Сыровяленая",
+    "hasChildren": true
+  },
+  {
+    "id": 22573,
+    "name": "Наггетсы, котлеты",
+    "hasChildren": true
+  },
+  {
+    "id": 22594,
+    "name": "Виски",
+    "hasChildren": true
+  },
+  {
+    "id": 24453,
+    "name": "Колбасы, деликатесы",
+    "hasChildren": true
+  },
+  {
+    "id": 24706,
+    "name": "Заморозка, полуфабрикаты",
+    "hasChildren": true
+  },
+  {
+    "id": 24794,
+    "name": "Туризм и рыбалка",
+    "hasChildren": true
+  },
+  {
+    "id": 24846,
+    "name": "Техника для дома",
+    "hasChildren": true
+  },
+  {
+    "id": 176,
+    "name": "Уход за обувью, одеждой",
+    "hasChildren": true
+  },
+  {
+    "id": 655,
+    "name": "Мясные полуфабрикаты",
+    "hasChildren": true
+  },
+  {
+    "id": 794,
+    "name": "Гриль, копчение",
+    "hasChildren": true
+  },
+  {
+    "id": 876,
+    "name": "Холодный чай и кофе",
+    "hasChildren": true
+  },
+  {
+    "id": 1218,
+    "name": "Готовые блюда",
+    "hasChildren": false
+  },
+  {
+    "id": 1761,
+    "name": "Растения, горшки",
+    "hasChildren": true
+  },
+  {
+    "id": 2703,
+    "name": "Кухонный текстиль",
+    "hasChildren": true
+  },
+  {
+    "id": 2853,
+    "name": "Аудио, фото и видео техника",
+    "hasChildren": true
+  },
+  {
+    "id": 2995,
+    "name": "Сыры копченые и снеки",
+    "hasChildren": true
+  },
+  {
+    "id": 13663,
+    "name": "Крабовые палочки, мясо",
+    "hasChildren": true
+  },
+  {
+    "id": 19350,
+    "name": "Ложковые и питьевые йогурты",
+    "hasChildren": true
+  },
+  {
+    "id": 19407,
+    "name": "Густые йогурты и творожки",
+    "hasChildren": true
+  },
+  {
+    "id": 19554,
+    "name": "Школьные принадлежности",
+    "hasChildren": true
+  },
+  {
+    "id": 20202,
+    "name": "Сухофрукты",
+    "hasChildren": true
+  },
+  {
+    "id": 20806,
+    "name": "Сушки, баранки, сухари",
+    "hasChildren": true
+  },
+  {
+    "id": 20889,
+    "name": "Специи, приправы",
+    "hasChildren": true
+  },
+  {
+    "id": 21052,
+    "name": "Уход за руками, ногами",
+    "hasChildren": true
+  },
+  {
+    "id": 21228,
+    "name": "Краковская, охотская, ливерная",
+    "hasChildren": true
+  },
+  {
+    "id": 21270,
+    "name": "Смеси для напитков, десертов",
+    "hasChildren": true
+  },
+  {
+    "id": 21361,
+    "name": "Сумки, чемоданы",
+    "hasChildren": true
+  },
+  {
+    "id": 21444,
+    "name": "Пряники, вафли, баранки",
+    "hasChildren": true
+  },
+  {
+    "id": 21698,
+    "name": "Напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 22576,
+    "name": "Замороженные полуфабрикаты",
+    "hasChildren": true
+  },
+  {
+    "id": 22597,
+    "name": "Вермуты, ликеры, аперитивы",
+    "hasChildren": true
+  },
+  {
+    "id": 24463,
+    "name": "Замороженные продукты",
+    "hasChildren": true
+  },
+  {
+    "id": 24710,
+    "name": "Бакалея",
+    "hasChildren": true
+  },
+  {
+    "id": 24795,
+    "name": "Барбекю и гриль",
+    "hasChildren": true
+  },
+  {
+    "id": 24936,
+    "name": "Лакомства",
+    "hasChildren": true
+  },
+  {
+    "id": 336,
+    "name": "Энергетики, спортивные напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 679,
+    "name": "Фарш",
+    "hasChildren": true
+  },
+  {
+    "id": 724,
+    "name": "Растительные сыры, тофу",
+    "hasChildren": false
+  },
+  {
+    "id": 763,
+    "name": "Ветчина",
+    "hasChildren": true
+  },
+  {
+    "id": 909,
+    "name": "Снеки, десерты",
+    "hasChildren": true
+  },
+  {
+    "id": 1005,
+    "name": "Торты и пирожные",
+    "hasChildren": true
+  },
+  {
+    "id": 1156,
+    "name": "Намазки, паштеты",
+    "hasChildren": true
+  },
+  {
+    "id": 1210,
+    "name": "Витамины и Бады",
+    "hasChildren": false
+  },
+  {
+    "id": 2845,
+    "name": "Фильтры для воды",
+    "hasChildren": true
+  },
+  {
+    "id": 3513,
+    "name": "Уход за полостью рта",
+    "hasChildren": true
+  },
+  {
+    "id": 3971,
+    "name": "Азиатская кухня",
+    "hasChildren": true
+  },
+  {
+    "id": 17401,
+    "name": "Средства от насекомых",
+    "hasChildren": true
+  },
+  {
+    "id": 17414,
+    "name": "Инвентарь для уборки",
+    "hasChildren": true
+  },
+  {
+    "id": 18039,
+    "name": "Настольные игры, пазлы",
+    "hasChildren": false
+  },
+  {
+    "id": 18138,
+    "name": "Туалеты и принадлежности",
+    "hasChildren": true
+  },
+  {
+    "id": 19410,
+    "name": "Питьевые йогурты",
+    "hasChildren": true
+  },
+  {
+    "id": 19565,
+    "name": "Книги, учебники, раскраски",
+    "hasChildren": true
+  },
+  {
+    "id": 20204,
+    "name": "Рыбные и мясные снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 20339,
+    "name": "Детское молоко",
+    "hasChildren": true
+  },
+  {
+    "id": 20795,
+    "name": "Торты, пирожные",
+    "hasChildren": true
+  },
+  {
+    "id": 20899,
+    "name": "Уксус, бальзамик",
+    "hasChildren": true
+  },
+  {
+    "id": 21711,
+    "name": "Алкоголь",
+    "hasChildren": true
+  },
+  {
+    "id": 22581,
+    "name": "Блины, оладьи, сырники",
+    "hasChildren": true
+  },
+  {
+    "id": 22602,
+    "name": "Ром, джин, текила",
+    "hasChildren": true
+  },
+  {
+    "id": 24053,
+    "name": "Растительные, безлактозные йогурты",
+    "hasChildren": false
+  },
+  {
+    "id": 24062,
+    "name": "Сгущеное молоко",
+    "hasChildren": false
+  },
+  {
+    "id": 24473,
+    "name": "Бакалея",
+    "hasChildren": true
+  },
+  {
+    "id": 24717,
+    "name": "Сладости, снеки",
+    "hasChildren": true
+  },
+  {
+    "id": 123,
+    "name": "Сырки, пудинги, десерты",
+    "hasChildren": true
+  },
+  {
+    "id": 511,
+    "name": "Безалкогольное пиво, вино",
+    "hasChildren": true
+  },
+  {
+    "id": 764,
+    "name": "Мясные деликатесы",
+    "hasChildren": true
+  },
+  {
+    "id": 1239,
+    "name": "Варенье, джем",
+    "hasChildren": false
+  },
+  {
+    "id": 1506,
+    "name": "Батарейки, лампочки, удлинители",
+    "hasChildren": true
+  },
+  {
+    "id": 3515,
+    "name": "Женская гигиена",
+    "hasChildren": true
+  },
+  {
+    "id": 13646,
+    "name": "Рыбные консервы",
+    "hasChildren": true
+  },
+  {
+    "id": 13996,
+    "name": "Сухофрукты",
+    "hasChildren": true
+  },
+  {
+    "id": 17466,
+    "name": "Одноразовая посуда",
+    "hasChildren": true
+  },
+  {
+    "id": 18040,
+    "name": "Прочие товары",
+    "hasChildren": false
+  },
+  {
+    "id": 18140,
+    "name": "Аксессуары для животных",
+    "hasChildren": true
+  },
+  {
+    "id": 19353,
+    "name": "Молочные коктейли, десерты",
+    "hasChildren": true
+  },
+  {
+    "id": 20206,
+    "name": "Хлебцы, крекеры",
+    "hasChildren": true
+  },
+  {
+    "id": 20333,
+    "name": "Пироги",
+    "hasChildren": true
+  },
+  {
+    "id": 20800,
+    "name": "Готовое тесто, лапша",
+    "hasChildren": true
+  },
+  {
+    "id": 21412,
+    "name": "Сыры для кулинарии",
+    "hasChildren": true
+  },
+  {
+    "id": 21520,
+    "name": "Кексы, круассаны, пироги",
+    "hasChildren": true
+  },
+  {
+    "id": 21567,
+    "name": "Фильтры для воды",
+    "hasChildren": true
+  },
+  {
+    "id": 21705,
+    "name": "Аксессуары для пикника",
+    "hasChildren": true
+  },
+  {
+    "id": 21956,
+    "name": "Орехи",
+    "hasChildren": true
+  },
+  {
+    "id": 22109,
+    "name": "Полезный перекус",
+    "hasChildren": true
+  },
+  {
+    "id": 22305,
+    "name": "Халяль",
+    "hasChildren": true
+  },
+  {
+    "id": 22342,
+    "name": "Спортивное питание",
+    "hasChildren": true
+  },
+  {
+    "id": 22585,
+    "name": "Тесто, выпечка, десерты",
+    "hasChildren": true
+  },
+  {
+    "id": 22610,
+    "name": "Пиво",
+    "hasChildren": true
+  },
+  {
+    "id": 24485,
+    "name": "Напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 24722,
+    "name": "Здоровое питание",
+    "hasChildren": true
+  },
+  {
+    "id": 3514,
+    "name": "Бритье, депиляция",
+    "hasChildren": true
+  },
+  {
+    "id": 13613,
+    "name": "Напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 19356,
+    "name": "Вода, напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 20216,
+    "name": "Детские напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 20815,
+    "name": "Мед",
+    "hasChildren": false
+  },
+  {
+    "id": 21140,
+    "name": "Растительная молочная продукция",
+    "hasChildren": true
+  },
+  {
+    "id": 21453,
+    "name": "Восточные сладости",
+    "hasChildren": true
+  },
+  {
+    "id": 21517,
+    "name": "Готовим на огне",
+    "hasChildren": true
+  },
+  {
+    "id": 21651,
+    "name": "Сумки хозяйственные, пакеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21717,
+    "name": "Защитные средства",
+    "hasChildren": true
+  },
+  {
+    "id": 22113,
+    "name": "Рыбные полуфабрикаты",
+    "hasChildren": false
+  },
+  {
+    "id": 22620,
+    "name": "Сидр, медовуха",
+    "hasChildren": true
+  },
+  {
+    "id": 24491,
+    "name": "Для дома и уюта",
+    "hasChildren": true
+  },
+  {
+    "id": 24726,
+    "name": "Напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 24967,
+    "name": "Конфеты и шоколад без сахара: до -40%",
+    "hasChildren": true
+  },
+  {
+    "id": 24999,
+    "name": "Нарезка из колбас и деликатесов",
+    "hasChildren": true
+  },
+  {
+    "id": 99,
+    "name": "Фруктовая консервация",
+    "hasChildren": false
+  },
+  {
+    "id": 124,
+    "name": "Напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 773,
+    "name": "Паштеты, холодцы, сало",
+    "hasChildren": true
+  },
+  {
+    "id": 11096,
+    "name": "Бумажная, ватная продукция",
+    "hasChildren": true
+  },
+  {
+    "id": 13616,
+    "name": "Веганские продукты",
+    "hasChildren": true
+  },
+  {
+    "id": 18130,
+    "name": "Замороженное мясо, субпродукты",
+    "hasChildren": true
+  },
+  {
+    "id": 18141,
+    "name": "Игрушки для животных",
+    "hasChildren": true
+  },
+  {
+    "id": 19363,
+    "name": "Снеки и печенье",
+    "hasChildren": true
+  },
+  {
+    "id": 21230,
+    "name": "Салаты из морской капусты, суши",
+    "hasChildren": true
+  },
+  {
+    "id": 21457,
+    "name": "Сладости для детей",
+    "hasChildren": true
+  },
+  {
+    "id": 21735,
+    "name": "Устройства электропитания",
+    "hasChildren": true
+  },
+  {
+    "id": 22623,
+    "name": "Коктейли, энергетические напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 22799,
+    "name": "Лед, основы для напитков",
+    "hasChildren": false
+  },
+  {
+    "id": 24289,
+    "name": "Снэки из овощей и фруктов",
+    "hasChildren": false
+  },
+  {
+    "id": 24499,
+    "name": "Красота и гигиена",
+    "hasChildren": true
+  },
+  {
+    "id": 24656,
+    "name": "Сывороточные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 24733,
+    "name": "Товары для уборки",
+    "hasChildren": true
+  },
+  {
+    "id": 24979,
+    "name": "Гели и капсулы для стирки: до -60%",
+    "hasChildren": true
+  },
+  {
+    "id": 313,
+    "name": "Напитки",
+    "hasChildren": true
+  },
+  {
+    "id": 438,
+    "name": "Сливочное масло, маргарин",
+    "hasChildren": true
+  },
+  {
+    "id": 775,
+    "name": "Мясные снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 1246,
+    "name": "Сиропы, топпинги",
+    "hasChildren": false
+  },
+  {
+    "id": 18139,
+    "name": "Уход, гигиена, витамины",
+    "hasChildren": true
+  },
+  {
+    "id": 21081,
+    "name": "Мужская гигиена и косметика",
+    "hasChildren": true
+  },
+  {
+    "id": 21234,
+    "name": "Снеки из рыбы и морепродуктов",
+    "hasChildren": false
+  },
+  {
+    "id": 21426,
+    "name": "Детские снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 21550,
+    "name": "Сладости для детей",
+    "hasChildren": true
+  },
+  {
+    "id": 21741,
+    "name": "Освещение",
+    "hasChildren": true
+  },
+  {
+    "id": 21927,
+    "name": "Мороженое",
+    "hasChildren": true
+  },
+  {
+    "id": 22019,
+    "name": "Лед, основы для напитков",
+    "hasChildren": false
+  },
+  {
+    "id": 22626,
+    "name": "Безалкогольное вино, пиво",
+    "hasChildren": true
+  },
+  {
+    "id": 24510,
+    "name": "Для детей",
+    "hasChildren": true
+  },
+  {
+    "id": 24674,
+    "name": "Консервы",
+    "hasChildren": false
+  },
+  {
+    "id": 24736,
+    "name": "Косметика и гигиена",
+    "hasChildren": true
+  },
+  {
+    "id": 24940,
+    "name": "Высокий белок",
+    "hasChildren": false
+  },
+  {
+    "id": 24970,
+    "name": "Орехи: до -45%",
+    "hasChildren": false
+  },
+  {
+    "id": 1571,
+    "name": "Халяль",
+    "hasChildren": true
+  },
+  {
+    "id": 3521,
+    "name": "Аптека, контрацепция",
+    "hasChildren": true
+  },
+  {
+    "id": 13617,
+    "name": "Фермерские продукты",
+    "hasChildren": true
+  },
+  {
+    "id": 21463,
+    "name": "Мед, варенье, сиропы",
+    "hasChildren": true
+  },
+  {
+    "id": 24041,
+    "name": "Сгущеное молоко",
+    "hasChildren": false
+  },
+  {
+    "id": 24519,
+    "name": "Для животных",
+    "hasChildren": true
+  },
+  {
+    "id": 24745,
+    "name": "Товары для дома",
+    "hasChildren": true
+  },
+  {
+    "id": 24971,
+    "name": "Диетические снеки: до -30%",
+    "hasChildren": false
+  },
+  {
+    "id": 135,
+    "name": "Яйца",
+    "hasChildren": true
+  },
+  {
+    "id": 21250,
+    "name": "Постные продукты",
+    "hasChildren": false
+  },
+  {
+    "id": 21469,
+    "name": "Сладкое и мучное без сахара",
+    "hasChildren": true
+  },
+  {
+    "id": 22364,
+    "name": "Товары для ремонта",
+    "hasChildren": true
+  },
+  {
+    "id": 24525,
+    "name": "Для спорта, отдыха, авто",
+    "hasChildren": true
+  },
+  {
+    "id": 24750,
+    "name": "Для детей",
+    "hasChildren": true
+  },
+  {
+    "id": 24982,
+    "name": "Детская гигиена: до -60%",
+    "hasChildren": true
+  },
+  {
+    "id": 2758,
+    "name": "Для шашлыка, барбекю",
+    "hasChildren": true
+  },
+  {
+    "id": 17390,
+    "name": "Детская молочная продукция",
+    "hasChildren": true
+  },
+  {
+    "id": 24535,
+    "name": "Дача и сад",
+    "hasChildren": true
+  },
+  {
+    "id": 24986,
+    "name": "Детское питание: до -40%",
+    "hasChildren": true
+  },
+  {
+    "id": 22992,
+    "name": "Аксессуары",
+    "hasChildren": true
+  },
+  {
+    "id": 24542,
+    "name": "Одежда и аксессуары",
+    "hasChildren": true
+  },
+  {
+    "id": 24756,
+    "name": "Для животных",
+    "hasChildren": true
+  },
+  {
+    "id": 24759,
+    "name": "Для спорта и отдыха",
+    "hasChildren": true
+  },
+  {
+    "id": 24991,
+    "name": "Игрушки: до -60%",
+    "hasChildren": true
+  },
+  {
+    "id": 22360,
+    "name": "Горшки, кашпо",
+    "hasChildren": false
+  },
+  {
+    "id": 22984,
+    "name": "Для любителей Азии",
+    "hasChildren": true
+  },
+  {
+    "id": 24765,
+    "name": "Для дачи",
+    "hasChildren": true
+  },
+  {
+    "id": 24972,
+    "name": "Мороженое: до -50%",
+    "hasChildren": true
+  },
+  {
+    "id": 24995,
+    "name": "35% от 2шт на вареные колбасы",
+    "hasChildren": true
+  },
+  {
+    "id": 22931,
+    "name": "Подарочные наборы",
+    "hasChildren": true
+  },
+  {
+    "id": 248,
+    "name": "Растворимый",
+    "hasChildren": false
+  },
+  {
+    "id": 254,
+    "name": "Черный в пакетиках",
+    "hasChildren": false
+  },
+  {
+    "id": 652,
+    "name": "Какао",
+    "hasChildren": false
+  },
+  {
+    "id": 13847,
+    "name": "Сахар",
+    "hasChildren": false
+  },
+  {
+    "id": 19640,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 21973,
+    "name": "Пироги",
+    "hasChildren": false
+  },
+  {
+    "id": 22272,
+    "name": "Песто",
+    "hasChildren": false
+  },
+  {
+    "id": 24639,
+    "name": "Яблоки",
+    "hasChildren": false
+  },
+  {
+    "id": 24965,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 247,
+    "name": "Молотый",
+    "hasChildren": false
+  },
+  {
+    "id": 255,
+    "name": "Черный листовой",
+    "hasChildren": false
+  },
+  {
+    "id": 335,
+    "name": "Лимонады",
+    "hasChildren": false
+  },
+  {
+    "id": 368,
+    "name": "Вермишель",
+    "hasChildren": false
+  },
+  {
+    "id": 376,
+    "name": "Томаты",
+    "hasChildren": false
+  },
+  {
+    "id": 512,
+    "name": "Безалкогольное пиво",
+    "hasChildren": false
+  },
+  {
+    "id": 579,
+    "name": "Сметана до 15%",
+    "hasChildren": false
+  },
+  {
+    "id": 583,
+    "name": "Творог до 2%",
+    "hasChildren": false
+  },
+  {
+    "id": 589,
+    "name": "Творожные сырки",
+    "hasChildren": false
+  },
+  {
+    "id": 593,
+    "name": "Растительное молоко",
+    "hasChildren": false
+  },
+  {
+    "id": 637,
+    "name": "Сливки до 15%",
+    "hasChildren": false
+  },
+  {
+    "id": 656,
+    "name": "Цикорий",
+    "hasChildren": false
+  },
+  {
+    "id": 776,
+    "name": "Паштеты",
+    "hasChildren": false
+  },
+  {
+    "id": 849,
+    "name": "Картофель",
+    "hasChildren": false
+  },
+  {
+    "id": 853,
+    "name": "Рожок",
+    "hasChildren": false
+  },
+  {
+    "id": 862,
+    "name": "Пельмени",
+    "hasChildren": false
+  },
+  {
+    "id": 894,
+    "name": "Капуста квашеная",
+    "hasChildren": false
+  },
+  {
+    "id": 899,
+    "name": "Лук зеленый",
+    "hasChildren": false
+  },
+  {
+    "id": 1007,
+    "name": "Пирожные",
+    "hasChildren": false
+  },
+  {
+    "id": 1031,
+    "name": "Вафли",
+    "hasChildren": false
+  },
+  {
+    "id": 1073,
+    "name": "Для ручного мытья",
+    "hasChildren": false
+  },
+  {
+    "id": 1076,
+    "name": "Гели для стирки",
+    "hasChildren": false
+  },
+  {
+    "id": 1121,
+    "name": "Сахар белый",
+    "hasChildren": false
+  },
+  {
+    "id": 1160,
+    "name": "Икра красная",
+    "hasChildren": false
+  },
+  {
+    "id": 1166,
+    "name": "Креветки, ракообразные",
+    "hasChildren": false
+  },
+  {
+    "id": 1171,
+    "name": "Лососевая",
+    "hasChildren": false
+  },
+  {
+    "id": 1175,
+    "name": "Лососевая",
+    "hasChildren": false
+  },
+  {
+    "id": 1182,
+    "name": "Красная соленая",
+    "hasChildren": false
+  },
+  {
+    "id": 1201,
+    "name": "Заменители сахара",
+    "hasChildren": false
+  },
+  {
+    "id": 1220,
+    "name": "Из говядины",
+    "hasChildren": false
+  },
+  {
+    "id": 1230,
+    "name": "Тунец",
+    "hasChildren": false
+  },
+  {
+    "id": 1276,
+    "name": "Жевательная резинка",
+    "hasChildren": false
+  },
+  {
+    "id": 1361,
+    "name": "Туалетная бумага",
+    "hasChildren": false
+  },
+  {
+    "id": 1451,
+    "name": "Банки, емкости",
+    "hasChildren": false
+  },
+  {
+    "id": 1459,
+    "name": "Фольга",
+    "hasChildren": false
+  },
+  {
+    "id": 1460,
+    "name": "Рулонные салфетки",
+    "hasChildren": false
+  },
+  {
+    "id": 1463,
+    "name": "Чайники, кофеварки",
+    "hasChildren": false
+  },
+  {
+    "id": 1490,
+    "name": "Мангалы, барбекю",
+    "hasChildren": false
+  },
+  {
+    "id": 1491,
+    "name": "Кастрюли, ковши, казаны",
+    "hasChildren": false
+  },
+  {
+    "id": 1507,
+    "name": "Батарейки",
+    "hasChildren": false
+  },
+  {
+    "id": 2705,
+    "name": "Полотенца кухонные",
+    "hasChildren": false
+  },
+  {
+    "id": 2707,
+    "name": "Комплекты белья",
+    "hasChildren": false
+  },
+  {
+    "id": 2980,
+    "name": "Выдержанные кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 2984,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 2998,
+    "name": "Чечил, косичка",
+    "hasChildren": false
+  },
+  {
+    "id": 3003,
+    "name": "Порционные",
+    "hasChildren": false
+  },
+  {
+    "id": 3209,
+    "name": "В варочных пакетах",
+    "hasChildren": false
+  },
+  {
+    "id": 3221,
+    "name": "Лапша, рис",
+    "hasChildren": false
+  },
+  {
+    "id": 3262,
+    "name": "Галеты, крекеры",
+    "hasChildren": false
+  },
+  {
+    "id": 13619,
+    "name": "Заменители животного белка",
+    "hasChildren": false
+  },
+  {
+    "id": 13620,
+    "name": "Сыры",
+    "hasChildren": false
+  },
+  {
+    "id": 13647,
+    "name": "Килька",
+    "hasChildren": false
+  },
+  {
+    "id": 13664,
+    "name": "Крабовые палочки",
+    "hasChildren": false
+  },
+  {
+    "id": 13848,
+    "name": "Заменители сахара",
+    "hasChildren": false
+  },
+  {
+    "id": 13998,
+    "name": "Абрикос, курага",
+    "hasChildren": false
+  },
+  {
+    "id": 17408,
+    "name": "Живые растения",
+    "hasChildren": false
+  },
+  {
+    "id": 17467,
+    "name": "Одноразовая посуда",
+    "hasChildren": false
+  },
+  {
+    "id": 17998,
+    "name": "Цветы",
+    "hasChildren": false
+  },
+  {
+    "id": 18002,
+    "name": "Воздушные шары",
+    "hasChildren": false
+  },
+  {
+    "id": 18003,
+    "name": "Подарочные пакеты",
+    "hasChildren": false
+  },
+  {
+    "id": 18243,
+    "name": "Фета, брынза",
+    "hasChildren": false
+  },
+  {
+    "id": 18244,
+    "name": "Яблоки, айва",
+    "hasChildren": false
+  },
+  {
+    "id": 18262,
+    "name": "Замороженные овощи",
+    "hasChildren": false
+  },
+  {
+    "id": 18583,
+    "name": "Для чистки унитаза",
+    "hasChildren": false
+  },
+  {
+    "id": 18658,
+    "name": "Кефир",
+    "hasChildren": false
+  },
+  {
+    "id": 18704,
+    "name": "Фильтры-кувшины",
+    "hasChildren": false
+  },
+  {
+    "id": 18813,
+    "name": "От комаров, клещей",
+    "hasChildren": false
+  },
+  {
+    "id": 18832,
+    "name": "Освежители моментального действия",
+    "hasChildren": false
+  },
+  {
+    "id": 19279,
+    "name": "Шампиньоны свежие",
+    "hasChildren": false
+  },
+  {
+    "id": 19331,
+    "name": "Готовые молочные смеси",
+    "hasChildren": false
+  },
+  {
+    "id": 19337,
+    "name": "Овощное пюре",
+    "hasChildren": false
+  },
+  {
+    "id": 19357,
+    "name": "Детская вода",
+    "hasChildren": false
+  },
+  {
+    "id": 19378,
+    "name": "Детское печенье",
+    "hasChildren": false
+  },
+  {
+    "id": 19408,
+    "name": "Густые йогурты",
+    "hasChildren": false
+  },
+  {
+    "id": 19411,
+    "name": "Питьевые йогурты",
+    "hasChildren": false
+  },
+  {
+    "id": 19462,
+    "name": "Яйцо куриное С0",
+    "hasChildren": false
+  },
+  {
+    "id": 19502,
+    "name": "Шампуни, кондиционеры",
+    "hasChildren": false
+  },
+  {
+    "id": 19518,
+    "name": "Стиральные порошки",
+    "hasChildren": false
+  },
+  {
+    "id": 19531,
+    "name": "Конструкторы",
+    "hasChildren": false
+  },
+  {
+    "id": 19571,
+    "name": "Раскраски, активити, комиксы",
+    "hasChildren": false
+  },
+  {
+    "id": 20217,
+    "name": "Детская вода",
+    "hasChildren": false
+  },
+  {
+    "id": 20271,
+    "name": "Семечки подсолнечника",
+    "hasChildren": false
+  },
+  {
+    "id": 20275,
+    "name": "Диетические",
+    "hasChildren": false
+  },
+  {
+    "id": 20283,
+    "name": "Фисташки",
+    "hasChildren": false
+  },
+  {
+    "id": 20293,
+    "name": "Курага",
+    "hasChildren": false
+  },
+  {
+    "id": 20305,
+    "name": "Хлебцы",
+    "hasChildren": false
+  },
+  {
+    "id": 20334,
+    "name": "Сытные пироги",
+    "hasChildren": false
+  },
+  {
+    "id": 20340,
+    "name": "Молоко до 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 20342,
+    "name": "Творожки до 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 20672,
+    "name": "Огурцы",
+    "hasChildren": false
+  },
+  {
+    "id": 20676,
+    "name": "Горошек",
+    "hasChildren": false
+  },
+  {
+    "id": 20680,
+    "name": "Овощные закуски",
+    "hasChildren": false
+  },
+  {
+    "id": 20754,
+    "name": "Багет",
+    "hasChildren": false
+  },
+  {
+    "id": 20763,
+    "name": "Пироги",
+    "hasChildren": false
+  },
+  {
+    "id": 20775,
+    "name": "Батон",
+    "hasChildren": false
+  },
+  {
+    "id": 20784,
+    "name": "Сладкая сдоба",
+    "hasChildren": false
+  },
+  {
+    "id": 20793,
+    "name": "Хлебцы",
+    "hasChildren": false
+  },
+  {
+    "id": 20797,
+    "name": "Пирожные",
+    "hasChildren": false
+  },
+  {
+    "id": 20801,
+    "name": "Тесто охлажденное",
+    "hasChildren": false
+  },
+  {
+    "id": 20808,
+    "name": "Сушки, баранки",
+    "hasChildren": false
+  },
+  {
+    "id": 20831,
+    "name": "Подсолнечное рафинированное",
+    "hasChildren": false
+  },
+  {
+    "id": 20836,
+    "name": "Кетчуп",
+    "hasChildren": false
+  },
+  {
+    "id": 20842,
+    "name": "Классический",
+    "hasChildren": false
+  },
+  {
+    "id": 20848,
+    "name": "Соусы для готовой еды",
+    "hasChildren": false
+  },
+  {
+    "id": 20854,
+    "name": "Горчица",
+    "hasChildren": false
+  },
+  {
+    "id": 20873,
+    "name": "Сахар белый",
+    "hasChildren": false
+  },
+  {
+    "id": 20890,
+    "name": "Лавровый лист, травы",
+    "hasChildren": false
+  },
+  {
+    "id": 20901,
+    "name": "Уксус столовый, кислота уксусная",
+    "hasChildren": false
+  },
+  {
+    "id": 20962,
+    "name": "Cобственное производство",
+    "hasChildren": false
+  },
+  {
+    "id": 21005,
+    "name": "Фруктовые снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 21100,
+    "name": "Молоко стерилизованное коровье",
+    "hasChildren": false
+  },
+  {
+    "id": 21130,
+    "name": "Мангалы, грили",
+    "hasChildren": false
+  },
+  {
+    "id": 21149,
+    "name": "Масло сливочное до 125 гр",
+    "hasChildren": false
+  },
+  {
+    "id": 21173,
+    "name": "Собственное производство",
+    "hasChildren": false
+  },
+  {
+    "id": 21181,
+    "name": "Собственное производство",
+    "hasChildren": false
+  },
+  {
+    "id": 21201,
+    "name": "Кальмары",
+    "hasChildren": false
+  },
+  {
+    "id": 21216,
+    "name": "Целая рыба",
+    "hasChildren": false
+  },
+  {
+    "id": 21225,
+    "name": "Паштеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21231,
+    "name": "Моская капуста",
+    "hasChildren": false
+  },
+  {
+    "id": 21243,
+    "name": "Грибы без маринада",
+    "hasChildren": false
+  },
+  {
+    "id": 21252,
+    "name": "Твердых сортов",
+    "hasChildren": false
+  },
+  {
+    "id": 21256,
+    "name": "Овсянка, геркулес",
+    "hasChildren": false
+  },
+  {
+    "id": 21271,
+    "name": "Кисели, смеси для напитков",
+    "hasChildren": false
+  },
+  {
+    "id": 21408,
+    "name": "С белой плесенью",
+    "hasChildren": false
+  },
+  {
+    "id": 21413,
+    "name": "Маскарпоне",
+    "hasChildren": false
+  },
+  {
+    "id": 21418,
+    "name": "Чипсы",
+    "hasChildren": false
+  },
+  {
+    "id": 21427,
+    "name": "Шоколад молочный",
+    "hasChildren": false
+  },
+  {
+    "id": 21432,
+    "name": "Зефир в шоколаде",
+    "hasChildren": false
+  },
+  {
+    "id": 21448,
+    "name": "Бисквитные изделия",
+    "hasChildren": false
+  },
+  {
+    "id": 21454,
+    "name": "Мучные",
+    "hasChildren": false
+  },
+  {
+    "id": 21458,
+    "name": "Мармелад жевательный",
+    "hasChildren": false
+  },
+  {
+    "id": 21464,
+    "name": "Мед",
+    "hasChildren": false
+  },
+  {
+    "id": 21470,
+    "name": "Конфеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21477,
+    "name": "Лечебно-столовая вода",
+    "hasChildren": false
+  },
+  {
+    "id": 21478,
+    "name": "Соки в стеклянных бутылках",
+    "hasChildren": false
+  },
+  {
+    "id": 21488,
+    "name": "Холодный чай",
+    "hasChildren": false
+  },
+  {
+    "id": 21500,
+    "name": "Гриль",
+    "hasChildren": false
+  },
+  {
+    "id": 21518,
+    "name": "Шашлык",
+    "hasChildren": false
+  },
+  {
+    "id": 21546,
+    "name": "Биолакты",
+    "hasChildren": false
+  },
+  {
+    "id": 21551,
+    "name": "Мармелад жевательный",
+    "hasChildren": false
+  },
+  {
+    "id": 21564,
+    "name": "Очищение обуви",
+    "hasChildren": false
+  },
+  {
+    "id": 21568,
+    "name": "Фильтры-кувшины",
+    "hasChildren": false
+  },
+  {
+    "id": 21627,
+    "name": "Рулонные салфетки",
+    "hasChildren": false
+  },
+  {
+    "id": 21652,
+    "name": "Стейки",
+    "hasChildren": false
+  },
+  {
+    "id": 21736,
+    "name": "Батарейки",
+    "hasChildren": false
+  },
+  {
+    "id": 21764,
+    "name": "Корм для кошек",
+    "hasChildren": false
+  },
+  {
+    "id": 21928,
+    "name": "Рожок",
+    "hasChildren": false
+  },
+  {
+    "id": 21957,
+    "name": "Фисташки",
+    "hasChildren": false
+  },
+  {
+    "id": 22286,
+    "name": "Птица",
+    "hasChildren": false
+  },
+  {
+    "id": 22306,
+    "name": "Мясо",
+    "hasChildren": false
+  },
+  {
+    "id": 22308,
+    "name": "Белое шампанское и игристое вино",
+    "hasChildren": false
+  },
+  {
+    "id": 22313,
+    "name": "Маслины с косточкой",
+    "hasChildren": false
+  },
+  {
+    "id": 22336,
+    "name": "Злаковые",
+    "hasChildren": false
+  },
+  {
+    "id": 22343,
+    "name": "Протеиновые батончики",
+    "hasChildren": false
+  },
+  {
+    "id": 22542,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 22550,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 22555,
+    "name": "Супы",
+    "hasChildren": false
+  },
+  {
+    "id": 22565,
+    "name": "Пицца",
+    "hasChildren": false
+  },
+  {
+    "id": 22569,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 22574,
+    "name": "Наггетсы",
+    "hasChildren": false
+  },
+  {
+    "id": 22587,
+    "name": "Тесто",
+    "hasChildren": false
+  },
+  {
+    "id": 22591,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 22595,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 22598,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 22603,
+    "name": "Рекомендуем",
+    "hasChildren": false
+  },
+  {
+    "id": 22612,
+    "name": "Светлое",
+    "hasChildren": false
+  },
+  {
+    "id": 22621,
+    "name": "Сидр",
+    "hasChildren": false
+  },
+  {
+    "id": 22627,
+    "name": "Безалкогольное вино",
+    "hasChildren": false
+  },
+  {
+    "id": 22908,
+    "name": "Умывание, очищение, лосьоны, тоники",
+    "hasChildren": false
+  },
+  {
+    "id": 22914,
+    "name": "Жидкое мыло",
+    "hasChildren": false
+  },
+  {
+    "id": 22916,
+    "name": "Спреи",
+    "hasChildren": false
+  },
+  {
+    "id": 22920,
+    "name": "Прокладки ежедневные",
+    "hasChildren": false
+  },
+  {
+    "id": 22924,
+    "name": "Туалетная бумага",
+    "hasChildren": false
+  },
+  {
+    "id": 22932,
+    "name": "Для женщин",
+    "hasChildren": false
+  },
+  {
+    "id": 22935,
+    "name": "Бритвы, станки",
+    "hasChildren": false
+  },
+  {
+    "id": 22946,
+    "name": "Зубные пасты, гели, порошки",
+    "hasChildren": false
+  },
+  {
+    "id": 22953,
+    "name": "Контрацепция, тесты, гели",
+    "hasChildren": false
+  },
+  {
+    "id": 22980,
+    "name": "Шампуни",
+    "hasChildren": false
+  },
+  {
+    "id": 22985,
+    "name": "Уход за лицом",
+    "hasChildren": false
+  },
+  {
+    "id": 22988,
+    "name": "Уход за руками",
+    "hasChildren": false
+  },
+  {
+    "id": 22993,
+    "name": "Для лица",
+    "hasChildren": false
+  },
+  {
+    "id": 22997,
+    "name": "Гели, масла",
+    "hasChildren": false
+  },
+  {
+    "id": 23037,
+    "name": "Шампуни, гели для душа",
+    "hasChildren": false
+  },
+  {
+    "id": 23275,
+    "name": "Ягоды",
+    "hasChildren": false
+  },
+  {
+    "id": 23793,
+    "name": "Конфеты в коробках",
+    "hasChildren": false
+  },
+  {
+    "id": 23820,
+    "name": "Носки женские, подследники",
+    "hasChildren": false
+  },
+  {
+    "id": 23840,
+    "name": "Из мяса, птицы",
+    "hasChildren": false
+  },
+  {
+    "id": 23841,
+    "name": "Блины",
+    "hasChildren": false
+  },
+  {
+    "id": 23843,
+    "name": "Пицца",
+    "hasChildren": false
+  },
+  {
+    "id": 23848,
+    "name": "Блюда из яиц",
+    "hasChildren": false
+  },
+  {
+    "id": 23852,
+    "name": "Блюда из птицы",
+    "hasChildren": false
+  },
+  {
+    "id": 23861,
+    "name": "Салаты с майонезом",
+    "hasChildren": false
+  },
+  {
+    "id": 23867,
+    "name": "Суши, роллы",
+    "hasChildren": false
+  },
+  {
+    "id": 23872,
+    "name": "Холодные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 23876,
+    "name": "Полотенца для ванной",
+    "hasChildren": false
+  },
+  {
+    "id": 23881,
+    "name": "Сухой корм",
+    "hasChildren": false
+  },
+  {
+    "id": 23885,
+    "name": "Сухой корм",
+    "hasChildren": false
+  },
+  {
+    "id": 23899,
+    "name": "Наполнители",
+    "hasChildren": false
+  },
+  {
+    "id": 23901,
+    "name": "Гигиена, уходовые средства",
+    "hasChildren": false
+  },
+  {
+    "id": 23906,
+    "name": "Миски, поилки",
+    "hasChildren": false
+  },
+  {
+    "id": 23913,
+    "name": "Игрушки для кошек",
+    "hasChildren": false
+  },
+  {
+    "id": 23917,
+    "name": "Тарелки",
+    "hasChildren": false
+  },
+  {
+    "id": 24158,
+    "name": "Собственное производство",
+    "hasChildren": false
+  },
+  {
+    "id": 24161,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 24164,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 24167,
+    "name": "Краковская, охотская",
+    "hasChildren": false
+  },
+  {
+    "id": 24168,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 24187,
+    "name": "Колбаса кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 24209,
+    "name": "Подгузники",
+    "hasChildren": false
+  },
+  {
+    "id": 24283,
+    "name": "Энергетические напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 24285,
+    "name": "Кукурузные палочки",
+    "hasChildren": false
+  },
+  {
+    "id": 24369,
+    "name": "Снеки и чипсы",
+    "hasChildren": false
+  },
+  {
+    "id": 24400,
+    "name": "Коктейли",
+    "hasChildren": false
+  },
+  {
+    "id": 24408,
+    "name": "Завтраки",
+    "hasChildren": false
+  },
+  {
+    "id": 24417,
+    "name": "Хлеб",
+    "hasChildren": false
+  },
+  {
+    "id": 24432,
+    "name": "Торты, пирожные",
+    "hasChildren": false
+  },
+  {
+    "id": 24439,
+    "name": "Молоко, сливки",
+    "hasChildren": false
+  },
+  {
+    "id": 24448,
+    "name": "Мясо",
+    "hasChildren": false
+  },
+  {
+    "id": 24454,
+    "name": "Вареная колбаса",
+    "hasChildren": false
+  },
+  {
+    "id": 24464,
+    "name": "Готовые блюда",
+    "hasChildren": false
+  },
+  {
+    "id": 24474,
+    "name": "Гарниры, супы, пюре",
+    "hasChildren": false
+  },
+  {
+    "id": 24486,
+    "name": "Вода",
+    "hasChildren": false
+  },
+  {
+    "id": 24492,
+    "name": "Посуда, утварь",
+    "hasChildren": false
+  },
+  {
+    "id": 24520,
+    "name": "Корм, лакомства",
+    "hasChildren": false
+  },
+  {
+    "id": 24685,
+    "name": "Кулинария",
+    "hasChildren": false
+  },
+  {
+    "id": 24693,
+    "name": "Мясо, птица",
+    "hasChildren": false
+  },
+  {
+    "id": 24696,
+    "name": "Молоко, сливки",
+    "hasChildren": false
+  },
+  {
+    "id": 24703,
+    "name": "Сыры",
+    "hasChildren": false
+  },
+  {
+    "id": 24711,
+    "name": "Гарниры, крупы, мюсли",
+    "hasChildren": false
+  },
+  {
+    "id": 24718,
+    "name": "Кондитерские изделия",
+    "hasChildren": false
+  },
+  {
+    "id": 24727,
+    "name": "Безалкогольные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 24734,
+    "name": "Бытовая химия",
+    "hasChildren": false
+  },
+  {
+    "id": 24746,
+    "name": "Посуда, утварь",
+    "hasChildren": false
+  },
+  {
+    "id": 24751,
+    "name": "Детское питание",
+    "hasChildren": false
+  },
+  {
+    "id": 24757,
+    "name": "Корм, лакомства",
+    "hasChildren": false
+  },
+  {
+    "id": 24835,
+    "name": "Мангалы, грили",
+    "hasChildren": false
+  },
+  {
+    "id": 24847,
+    "name": "Кастрюли, ковши, казаны",
+    "hasChildren": false
+  },
+  {
+    "id": 24852,
+    "name": "Тарелки",
+    "hasChildren": false
+  },
+  {
+    "id": 24855,
+    "name": "Молоко, сливки",
+    "hasChildren": false
+  },
+  {
+    "id": 24863,
+    "name": "Фольга, бумага, пленка",
+    "hasChildren": false
+  },
+  {
+    "id": 24867,
+    "name": "Домашний текстиль",
+    "hasChildren": false
+  },
+  {
+    "id": 24873,
+    "name": "Подготовка, измельчение продуктов",
+    "hasChildren": false
+  },
+  {
+    "id": 24876,
+    "name": "Свинина",
+    "hasChildren": false
+  },
+  {
+    "id": 24880,
+    "name": "Свинина",
+    "hasChildren": false
+  },
+  {
+    "id": 24884,
+    "name": "Купаты",
+    "hasChildren": false
+  },
+  {
+    "id": 24888,
+    "name": "Рыба охлажденная, замороженная",
+    "hasChildren": false
+  },
+  {
+    "id": 24892,
+    "name": "Вода",
+    "hasChildren": false
+  },
+  {
+    "id": 24897,
+    "name": "Вино",
+    "hasChildren": false
+  },
+  {
+    "id": 24907,
+    "name": "Хлеб, булочки",
+    "hasChildren": false
+  },
+  {
+    "id": 24910,
+    "name": "Кетчуп, аджика, горчица",
+    "hasChildren": false
+  },
+  {
+    "id": 24914,
+    "name": "Мангалы, коптильни",
+    "hasChildren": false
+  },
+  {
+    "id": 24922,
+    "name": "Защита от солнца",
+    "hasChildren": false
+  },
+  {
+    "id": 24937,
+    "name": "Для кошек",
+    "hasChildren": false
+  },
+  {
+    "id": 24953,
+    "name": "Мангалы, решетки, шампура",
+    "hasChildren": false
+  },
+  {
+    "id": 24954,
+    "name": "Садовая мебель",
+    "hasChildren": false
+  },
+  {
+    "id": 24955,
+    "name": "Защита от солнца",
+    "hasChildren": false
+  },
+  {
+    "id": 24956,
+    "name": "Игры на природе",
+    "hasChildren": false
+  },
+  {
+    "id": 24968,
+    "name": "Конфеты",
+    "hasChildren": false
+  },
+  {
+    "id": 24973,
+    "name": "Рожки, сэндвичи",
+    "hasChildren": false
+  },
+  {
+    "id": 24980,
+    "name": "Гели",
+    "hasChildren": false
+  },
+  {
+    "id": 24983,
+    "name": "Подгузники",
+    "hasChildren": false
+  },
+  {
+    "id": 24987,
+    "name": "Каши, смеси",
+    "hasChildren": false
+  },
+  {
+    "id": 24992,
+    "name": "Игры на природе",
+    "hasChildren": false
+  },
+  {
+    "id": 24996,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 25000,
+    "name": "Нарезка вареных колбас",
+    "hasChildren": false
+  },
+  {
+    "id": 28,
+    "name": "Гречка",
+    "hasChildren": false
+  },
+  {
+    "id": 151,
+    "name": "Огурцы",
+    "hasChildren": false
+  },
+  {
+    "id": 244,
+    "name": "Зерновой",
+    "hasChildren": false
+  },
+  {
+    "id": 369,
+    "name": "Пюре",
+    "hasChildren": false
+  },
+  {
+    "id": 495,
+    "name": "Ряженка",
+    "hasChildren": false
+  },
+  {
+    "id": 513,
+    "name": "Безалкогольное вино",
+    "hasChildren": false
+  },
+  {
+    "id": 580,
+    "name": "Творог 2-5%",
+    "hasChildren": false
+  },
+  {
+    "id": 587,
+    "name": "Пудинги",
+    "hasChildren": false
+  },
+  {
+    "id": 592,
+    "name": "Молочные коктейли",
+    "hasChildren": false
+  },
+  {
+    "id": 612,
+    "name": "Зеленый в пакетиках",
+    "hasChildren": false
+  },
+  {
+    "id": 647,
+    "name": "Говядина на кости",
+    "hasChildren": false
+  },
+  {
+    "id": 649,
+    "name": "Свинина без кости",
+    "hasChildren": false
+  },
+  {
+    "id": 654,
+    "name": "Горячий шоколад",
+    "hasChildren": false
+  },
+  {
+    "id": 664,
+    "name": "Тушка куриная",
+    "hasChildren": false
+  },
+  {
+    "id": 673,
+    "name": "Куриные полуфабрикаты",
+    "hasChildren": false
+  },
+  {
+    "id": 680,
+    "name": "Мясной фарш",
+    "hasChildren": false
+  },
+  {
+    "id": 750,
+    "name": "Мука",
+    "hasChildren": false
+  },
+  {
+    "id": 752,
+    "name": "Каши быстрого приготовления",
+    "hasChildren": false
+  },
+  {
+    "id": 774,
+    "name": "Зельцы, холодцы",
+    "hasChildren": false
+  },
+  {
+    "id": 850,
+    "name": "Овощи",
+    "hasChildren": false
+  },
+  {
+    "id": 854,
+    "name": "Стаканчик",
+    "hasChildren": false
+  },
+  {
+    "id": 863,
+    "name": "Манты, хинкали",
+    "hasChildren": false
+  },
+  {
+    "id": 878,
+    "name": "Яблочный",
+    "hasChildren": false
+  },
+  {
+    "id": 1035,
+    "name": "Зефир классический",
+    "hasChildren": false
+  },
+  {
+    "id": 1047,
+    "name": "Пряники",
+    "hasChildren": false
+  },
+  {
+    "id": 1063,
+    "name": "Конфеты на развес",
+    "hasChildren": false
+  },
+  {
+    "id": 1072,
+    "name": "Для посудомоечных машин",
+    "hasChildren": false
+  },
+  {
+    "id": 1080,
+    "name": "Стиральные порошки",
+    "hasChildren": false
+  },
+  {
+    "id": 1082,
+    "name": "Тряпки",
+    "hasChildren": false
+  },
+  {
+    "id": 1162,
+    "name": "Кальмары, мидии, морские коктейли",
+    "hasChildren": false
+  },
+  {
+    "id": 1170,
+    "name": "Белая",
+    "hasChildren": false
+  },
+  {
+    "id": 1174,
+    "name": "Белая",
+    "hasChildren": false
+  },
+  {
+    "id": 1181,
+    "name": "Красная копченая",
+    "hasChildren": false
+  },
+  {
+    "id": 1202,
+    "name": "Конфеты",
+    "hasChildren": false
+  },
+  {
+    "id": 1222,
+    "name": "Из свинины",
+    "hasChildren": false
+  },
+  {
+    "id": 1231,
+    "name": "Шпроты",
+    "hasChildren": false
+  },
+  {
+    "id": 1278,
+    "name": "Освежающие конфеты",
+    "hasChildren": false
+  },
+  {
+    "id": 1368,
+    "name": "Бумажные полотенца",
+    "hasChildren": false
+  },
+  {
+    "id": 1394,
+    "name": "Уход и восстановление обуви",
+    "hasChildren": false
+  },
+  {
+    "id": 1458,
+    "name": "Ножи, точилки",
+    "hasChildren": false
+  },
+  {
+    "id": 1475,
+    "name": "Лампочки",
+    "hasChildren": false
+  },
+  {
+    "id": 1488,
+    "name": "Свечи, подсвечники",
+    "hasChildren": false
+  },
+  {
+    "id": 1493,
+    "name": "Сковороды",
+    "hasChildren": false
+  },
+  {
+    "id": 1498,
+    "name": "Кружки, чашки",
+    "hasChildren": false
+  },
+  {
+    "id": 1627,
+    "name": "Ливерная",
+    "hasChildren": false
+  },
+  {
+    "id": 2834,
+    "name": "Контейнеры, ланч-боксы",
+    "hasChildren": false
+  },
+  {
+    "id": 2979,
+    "name": "Выдержанные на развес",
+    "hasChildren": false
+  },
+  {
+    "id": 2983,
+    "name": "На развес",
+    "hasChildren": false
+  },
+  {
+    "id": 2987,
+    "name": "В ванночке",
+    "hasChildren": false
+  },
+  {
+    "id": 3012,
+    "name": "Аксессуары для фитнесклуба",
+    "hasChildren": false
+  },
+  {
+    "id": 3222,
+    "name": "Ингредиенты для суши",
+    "hasChildren": false
+  },
+  {
+    "id": 3255,
+    "name": "Протеиновые батончики",
+    "hasChildren": false
+  },
+  {
+    "id": 13609,
+    "name": "Продукты для завтрака",
+    "hasChildren": false
+  },
+  {
+    "id": 13648,
+    "name": "Лососевые",
+    "hasChildren": false
+  },
+  {
+    "id": 13665,
+    "name": "Крабовое мясо",
+    "hasChildren": false
+  },
+  {
+    "id": 13849,
+    "name": "Корица",
+    "hasChildren": false
+  },
+  {
+    "id": 17310,
+    "name": "Другие свежие грибы",
+    "hasChildren": false
+  },
+  {
+    "id": 17381,
+    "name": "Кролик",
+    "hasChildren": false
+  },
+  {
+    "id": 17409,
+    "name": "Горшки, кашпо",
+    "hasChildren": false
+  },
+  {
+    "id": 17416,
+    "name": "Тряпки",
+    "hasChildren": false
+  },
+  {
+    "id": 17432,
+    "name": "Полотенца кухонные",
+    "hasChildren": false
+  },
+  {
+    "id": 17458,
+    "name": "Бумага для запекания",
+    "hasChildren": false
+  },
+  {
+    "id": 17995,
+    "name": "Вода в больших бутылках",
+    "hasChildren": false
+  },
+  {
+    "id": 18001,
+    "name": "Свечи, украшения для стола",
+    "hasChildren": false
+  },
+  {
+    "id": 18013,
+    "name": "Конфеты в коробках",
+    "hasChildren": false
+  },
+  {
+    "id": 18043,
+    "name": "Ручки гелевые",
+    "hasChildren": false
+  },
+  {
+    "id": 18256,
+    "name": "Чернослив",
+    "hasChildren": false
+  },
+  {
+    "id": 18258,
+    "name": "Овощные закуски",
+    "hasChildren": false
+  },
+  {
+    "id": 18264,
+    "name": "Замороженные ягоды, фрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 18269,
+    "name": "Укроп",
+    "hasChildren": false
+  },
+  {
+    "id": 18273,
+    "name": "Голубика",
+    "hasChildren": false
+  },
+  {
+    "id": 18283,
+    "name": "Груши",
+    "hasChildren": false
+  },
+  {
+    "id": 18309,
+    "name": "Полуфабрикаты из свинины",
+    "hasChildren": false
+  },
+  {
+    "id": 18315,
+    "name": "Моцарелла",
+    "hasChildren": false
+  },
+  {
+    "id": 18580,
+    "name": "Средства для мытья полов",
+    "hasChildren": false
+  },
+  {
+    "id": 18608,
+    "name": "Решетки, шампуры",
+    "hasChildren": false
+  },
+  {
+    "id": 18816,
+    "name": "От моли и мух",
+    "hasChildren": false
+  },
+  {
+    "id": 18833,
+    "name": "Автоматические, электрические освежители",
+    "hasChildren": false
+  },
+  {
+    "id": 19340,
+    "name": "Мясо-овощное пюре",
+    "hasChildren": false
+  },
+  {
+    "id": 19347,
+    "name": "Жидкие молочные каши",
+    "hasChildren": false
+  },
+  {
+    "id": 19358,
+    "name": "Детские соки",
+    "hasChildren": false
+  },
+  {
+    "id": 19380,
+    "name": "Детские фруктовые снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 19405,
+    "name": "Сметана 15-20%",
+    "hasChildren": false
+  },
+  {
+    "id": 19412,
+    "name": "Функциональные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 19465,
+    "name": "Яйцо куриное С1",
+    "hasChildren": false
+  },
+  {
+    "id": 19469,
+    "name": "Молоко до 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 19499,
+    "name": "Подгузники-трусики",
+    "hasChildren": false
+  },
+  {
+    "id": 19503,
+    "name": "Гели для подмывания",
+    "hasChildren": false
+  },
+  {
+    "id": 19519,
+    "name": "Гели для стирки",
+    "hasChildren": false
+  },
+  {
+    "id": 19533,
+    "name": "Игрушечный транспорт",
+    "hasChildren": false
+  },
+  {
+    "id": 19557,
+    "name": "Письменные принадлежности",
+    "hasChildren": false
+  },
+  {
+    "id": 20218,
+    "name": "Детские соки",
+    "hasChildren": false
+  },
+  {
+    "id": 20221,
+    "name": "Творожки",
+    "hasChildren": false
+  },
+  {
+    "id": 20268,
+    "name": "Прочие соленые снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 20272,
+    "name": "Семечки тыквы",
+    "hasChildren": false
+  },
+  {
+    "id": 20276,
+    "name": "Злаковые",
+    "hasChildren": false
+  },
+  {
+    "id": 20280,
+    "name": "Попкорн",
+    "hasChildren": false
+  },
+  {
+    "id": 20284,
+    "name": "Арахис",
+    "hasChildren": false
+  },
+  {
+    "id": 20294,
+    "name": "Чернослив",
+    "hasChildren": false
+  },
+  {
+    "id": 20306,
+    "name": "Крекеры",
+    "hasChildren": false
+  },
+  {
+    "id": 20335,
+    "name": "Сладкие пироги",
+    "hasChildren": false
+  },
+  {
+    "id": 20337,
+    "name": "Йогурт ложковый от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 20341,
+    "name": "Молоко от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 20343,
+    "name": "Творожки от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 20673,
+    "name": "Томаты",
+    "hasChildren": false
+  },
+  {
+    "id": 20677,
+    "name": "Кукуруза",
+    "hasChildren": false
+  },
+  {
+    "id": 20681,
+    "name": "Икра овощная",
+    "hasChildren": false
+  },
+  {
+    "id": 20755,
+    "name": "Пшеничный",
+    "hasChildren": false
+  },
+  {
+    "id": 20776,
+    "name": "Багет",
+    "hasChildren": false
+  },
+  {
+    "id": 20785,
+    "name": "Сытная сдоба",
+    "hasChildren": false
+  },
+  {
+    "id": 20794,
+    "name": "Тарталетки",
+    "hasChildren": false
+  },
+  {
+    "id": 20802,
+    "name": "Тесто замороженное",
+    "hasChildren": false
+  },
+  {
+    "id": 20809,
+    "name": "Соломка, сухари, палочки",
+    "hasChildren": false
+  },
+  {
+    "id": 20832,
+    "name": "Подсолнечное нерафинированное",
+    "hasChildren": false
+  },
+  {
+    "id": 20837,
+    "name": "Томатная паста",
+    "hasChildren": false
+  },
+  {
+    "id": 20843,
+    "name": "На перепелином яйце",
+    "hasChildren": false
+  },
+  {
+    "id": 20849,
+    "name": "Соусы для приготовления",
+    "hasChildren": false
+  },
+  {
+    "id": 20864,
+    "name": "Хрен",
+    "hasChildren": false
+  },
+  {
+    "id": 20877,
+    "name": "Тростниковый сахар",
+    "hasChildren": false
+  },
+  {
+    "id": 20891,
+    "name": "Перец",
+    "hasChildren": false
+  },
+  {
+    "id": 20900,
+    "name": "Уксус винный, яблочный, бальзамик",
+    "hasChildren": false
+  },
+  {
+    "id": 21006,
+    "name": "Овощные снеки, супы",
+    "hasChildren": false
+  },
+  {
+    "id": 21101,
+    "name": "Молоко пастеризованное коровье",
+    "hasChildren": false
+  },
+  {
+    "id": 21105,
+    "name": "Сливки 16-25%",
+    "hasChildren": false
+  },
+  {
+    "id": 21132,
+    "name": "Решетки, шампуры",
+    "hasChildren": false
+  },
+  {
+    "id": 21142,
+    "name": "Растительное молоко",
+    "hasChildren": false
+  },
+  {
+    "id": 21150,
+    "name": "Масло сливочное 125-300 гр",
+    "hasChildren": false
+  },
+  {
+    "id": 21190,
+    "name": "Замороженная птица",
+    "hasChildren": false
+  },
+  {
+    "id": 21202,
+    "name": "Креветки",
+    "hasChildren": false
+  },
+  {
+    "id": 21218,
+    "name": "Филе",
+    "hasChildren": false
+  },
+  {
+    "id": 21226,
+    "name": "Икра деликатесная",
+    "hasChildren": false
+  },
+  {
+    "id": 21244,
+    "name": "Грибы с маринадом",
+    "hasChildren": false
+  },
+  {
+    "id": 21258,
+    "name": "Тростниковый сахар",
+    "hasChildren": false
+  },
+  {
+    "id": 21272,
+    "name": "Желе, смеси для десертов",
+    "hasChildren": false
+  },
+  {
+    "id": 21409,
+    "name": "С цветной плесенью",
+    "hasChildren": false
+  },
+  {
+    "id": 21411,
+    "name": "Сыры колбасные",
+    "hasChildren": false
+  },
+  {
+    "id": 21415,
+    "name": "Рикотта",
+    "hasChildren": false
+  },
+  {
+    "id": 21428,
+    "name": "Шоколад темный",
+    "hasChildren": false
+  },
+  {
+    "id": 21436,
+    "name": "Печенье без добавок",
+    "hasChildren": false
+  },
+  {
+    "id": 21449,
+    "name": "Кексы, маффины",
+    "hasChildren": false
+  },
+  {
+    "id": 21455,
+    "name": "Сахаристые",
+    "hasChildren": false
+  },
+  {
+    "id": 21459,
+    "name": "Сладкие леденцы",
+    "hasChildren": false
+  },
+  {
+    "id": 21465,
+    "name": "Варенье, джем",
+    "hasChildren": false
+  },
+  {
+    "id": 21471,
+    "name": "Шоколад",
+    "hasChildren": false
+  },
+  {
+    "id": 21487,
+    "name": "Газированные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 21489,
+    "name": "Холодный кофе",
+    "hasChildren": false
+  },
+  {
+    "id": 21492,
+    "name": "Спортивные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 21519,
+    "name": "Купаты, колбаски, бургеры",
+    "hasChildren": false
+  },
+  {
+    "id": 21524,
+    "name": "Барные принадлежности",
+    "hasChildren": false
+  },
+  {
+    "id": 21547,
+    "name": "Кефир, ряженка",
+    "hasChildren": false
+  },
+  {
+    "id": 21552,
+    "name": "Сладкие леденцы",
+    "hasChildren": false
+  },
+  {
+    "id": 21634,
+    "name": "Сметана, творог, кефир",
+    "hasChildren": false
+  },
+  {
+    "id": 21743,
+    "name": "Лампы светодиодные",
+    "hasChildren": false
+  },
+  {
+    "id": 21929,
+    "name": "Стаканчик",
+    "hasChildren": false
+  },
+  {
+    "id": 21958,
+    "name": "Арахис",
+    "hasChildren": false
+  },
+  {
+    "id": 22290,
+    "name": "Свинина",
+    "hasChildren": false
+  },
+  {
+    "id": 22307,
+    "name": "Птица",
+    "hasChildren": false
+  },
+  {
+    "id": 22309,
+    "name": "Красное шампанское и игристое вино",
+    "hasChildren": false
+  },
+  {
+    "id": 22314,
+    "name": "Маслины без косточки",
+    "hasChildren": false
+  },
+  {
+    "id": 22337,
+    "name": "Диетические",
+    "hasChildren": false
+  },
+  {
+    "id": 22344,
+    "name": "Протеиновое печенье",
+    "hasChildren": false
+  },
+  {
+    "id": 22361,
+    "name": "Садовый инвентарь",
+    "hasChildren": false
+  },
+  {
+    "id": 22543,
+    "name": "Красное",
+    "hasChildren": false
+  },
+  {
+    "id": 22551,
+    "name": "Красное",
+    "hasChildren": false
+  },
+  {
+    "id": 22556,
+    "name": "Основные блюда",
+    "hasChildren": false
+  },
+  {
+    "id": 22566,
+    "name": "Основа для пиццы",
+    "hasChildren": false
+  },
+  {
+    "id": 22570,
+    "name": "Водка",
+    "hasChildren": false
+  },
+  {
+    "id": 22575,
+    "name": "Котлеты, бифштексы",
+    "hasChildren": false
+  },
+  {
+    "id": 22578,
+    "name": "Из рыбы, морепродуктов",
+    "hasChildren": false
+  },
+  {
+    "id": 22583,
+    "name": "Оладьи",
+    "hasChildren": false
+  },
+  {
+    "id": 22588,
+    "name": "Десерты",
+    "hasChildren": false
+  },
+  {
+    "id": 22592,
+    "name": "Коньяк",
+    "hasChildren": false
+  },
+  {
+    "id": 22599,
+    "name": "Вермут",
+    "hasChildren": false
+  },
+  {
+    "id": 22604,
+    "name": "Ром",
+    "hasChildren": false
+  },
+  {
+    "id": 22613,
+    "name": "Темное",
+    "hasChildren": false
+  },
+  {
+    "id": 22622,
+    "name": "Медовуха",
+    "hasChildren": false
+  },
+  {
+    "id": 22625,
+    "name": "Энергетические напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 22628,
+    "name": "Безалкогольное пиво",
+    "hasChildren": false
+  },
+  {
+    "id": 22909,
+    "name": "Кремы, сыворотки",
+    "hasChildren": false
+  },
+  {
+    "id": 22915,
+    "name": "Твердое мыло",
+    "hasChildren": false
+  },
+  {
+    "id": 22917,
+    "name": "Роликовые",
+    "hasChildren": false
+  },
+  {
+    "id": 22919,
+    "name": "Дезодоранты, антиперспиранты",
+    "hasChildren": false
+  },
+  {
+    "id": 22921,
+    "name": "Прокладки гигиенические",
+    "hasChildren": false
+  },
+  {
+    "id": 22925,
+    "name": "Бумажные полотенца",
+    "hasChildren": false
+  },
+  {
+    "id": 22933,
+    "name": "Для мужчин",
+    "hasChildren": false
+  },
+  {
+    "id": 22936,
+    "name": "Кассеты, лезвия",
+    "hasChildren": false
+  },
+  {
+    "id": 22947,
+    "name": "Зубные щетки",
+    "hasChildren": false
+  },
+  {
+    "id": 22981,
+    "name": "Бальзамы, кондиционеры",
+    "hasChildren": false
+  },
+  {
+    "id": 22986,
+    "name": "Уход за руками, ногами",
+    "hasChildren": false
+  },
+  {
+    "id": 22989,
+    "name": "Уход за ногами",
+    "hasChildren": false
+  },
+  {
+    "id": 22994,
+    "name": "Для волос",
+    "hasChildren": false
+  },
+  {
+    "id": 22998,
+    "name": "Кремы, лосьоны",
+    "hasChildren": false
+  },
+  {
+    "id": 23261,
+    "name": "Другие сезонные продукты",
+    "hasChildren": false
+  },
+  {
+    "id": 23326,
+    "name": "Защита от солнца",
+    "hasChildren": false
+  },
+  {
+    "id": 23795,
+    "name": "Торты охлажденные",
+    "hasChildren": false
+  },
+  {
+    "id": 23805,
+    "name": "Суши, роллы",
+    "hasChildren": false
+  },
+  {
+    "id": 23821,
+    "name": "Колготки, чулки, гольфы",
+    "hasChildren": false
+  },
+  {
+    "id": 23844,
+    "name": "Бургеры",
+    "hasChildren": false
+  },
+  {
+    "id": 23849,
+    "name": "Каши",
+    "hasChildren": false
+  },
+  {
+    "id": 23853,
+    "name": "Блюда из говядины",
+    "hasChildren": false
+  },
+  {
+    "id": 23862,
+    "name": "Салаты с растительной заправкой",
+    "hasChildren": false
+  },
+  {
+    "id": 23875,
+    "name": "Молочные коктейли",
+    "hasChildren": false
+  },
+  {
+    "id": 23882,
+    "name": "Влажный корм",
+    "hasChildren": false
+  },
+  {
+    "id": 23886,
+    "name": "Влажный корм",
+    "hasChildren": false
+  },
+  {
+    "id": 23900,
+    "name": "Лотки и аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 23907,
+    "name": "Поводки, ошейники",
+    "hasChildren": false
+  },
+  {
+    "id": 23914,
+    "name": "Игрушки для собак",
+    "hasChildren": false
+  },
+  {
+    "id": 24065,
+    "name": "Сосиски в упаковке",
+    "hasChildren": false
+  },
+  {
+    "id": 24079,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 24108,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 24159,
+    "name": "Кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 24162,
+    "name": "На развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24165,
+    "name": "На развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24169,
+    "name": "На развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24178,
+    "name": "Бекон",
+    "hasChildren": false
+  },
+  {
+    "id": 24292,
+    "name": "Сладкая",
+    "hasChildren": false
+  },
+  {
+    "id": 24338,
+    "name": "Торты охлажденные",
+    "hasChildren": false
+  },
+  {
+    "id": 24370,
+    "name": "Орехи",
+    "hasChildren": false
+  },
+  {
+    "id": 24397,
+    "name": "Виски",
+    "hasChildren": false
+  },
+  {
+    "id": 24418,
+    "name": "Хлебцы, тарталетки, сухари",
+    "hasChildren": false
+  },
+  {
+    "id": 24433,
+    "name": "Шоколад, конфеты",
+    "hasChildren": false
+  },
+  {
+    "id": 24440,
+    "name": "Творог, твороженные массы",
+    "hasChildren": false
+  },
+  {
+    "id": 24455,
+    "name": "Варено-копчёная, полукопченая",
+    "hasChildren": false
+  },
+  {
+    "id": 24465,
+    "name": "Выпечка, тесто",
+    "hasChildren": false
+  },
+  {
+    "id": 24475,
+    "name": "Каши, хлопья, мюсли",
+    "hasChildren": false
+  },
+  {
+    "id": 24487,
+    "name": "Соки, нектары, смузи",
+    "hasChildren": false
+  },
+  {
+    "id": 24493,
+    "name": "Домашний текстиль и декор",
+    "hasChildren": false
+  },
+  {
+    "id": 24512,
+    "name": "Детская гигиена и уход",
+    "hasChildren": false
+  },
+  {
+    "id": 24521,
+    "name": "Наполнители, салфетки, пеленки",
+    "hasChildren": false
+  },
+  {
+    "id": 24640,
+    "name": "Груши",
+    "hasChildren": false
+  },
+  {
+    "id": 24655,
+    "name": "Яблоки",
+    "hasChildren": false
+  },
+  {
+    "id": 24657,
+    "name": "Миски, салатники пластиковые",
+    "hasChildren": false
+  },
+  {
+    "id": 24686,
+    "name": "Пекарня",
+    "hasChildren": false
+  },
+  {
+    "id": 24689,
+    "name": "Фрукты, ягоды",
+    "hasChildren": false
+  },
+  {
+    "id": 24697,
+    "name": "Творог, творожные продукты",
+    "hasChildren": false
+  },
+  {
+    "id": 24704,
+    "name": "Колбасы, сосиски",
+    "hasChildren": false
+  },
+  {
+    "id": 24708,
+    "name": "Полуфабрикаты",
+    "hasChildren": false
+  },
+  {
+    "id": 24712,
+    "name": "Масло, приправы, соусы, майонез",
+    "hasChildren": false
+  },
+  {
+    "id": 24719,
+    "name": "Шоколад, конфеты",
+    "hasChildren": false
+  },
+  {
+    "id": 24728,
+    "name": "Тихие и игристые вина",
+    "hasChildren": false
+  },
+  {
+    "id": 24735,
+    "name": "Хозяйственные товары, хранения",
+    "hasChildren": false
+  },
+  {
+    "id": 24739,
+    "name": "Уход за телом",
+    "hasChildren": false
+  },
+  {
+    "id": 24747,
+    "name": "Текстиль, декор",
+    "hasChildren": false
+  },
+  {
+    "id": 24752,
+    "name": "Товары для кормления, ухода",
+    "hasChildren": false
+  },
+  {
+    "id": 24761,
+    "name": "Для бани, туризма и рыбалки",
+    "hasChildren": false
+  },
+  {
+    "id": 24768,
+    "name": "Садовая мебель, декор, инвентарь",
+    "hasChildren": false
+  },
+  {
+    "id": 24836,
+    "name": "Решетки, шампуры",
+    "hasChildren": false
+  },
+  {
+    "id": 24848,
+    "name": "Сковороды",
+    "hasChildren": false
+  },
+  {
+    "id": 24853,
+    "name": "Кружки, чашки",
+    "hasChildren": false
+  },
+  {
+    "id": 24864,
+    "name": "Контейнеры, емкости",
+    "hasChildren": false
+  },
+  {
+    "id": 24868,
+    "name": "Постельные принадлежности",
+    "hasChildren": false
+  },
+  {
+    "id": 24877,
+    "name": "Говядина, баранина",
+    "hasChildren": false
+  },
+  {
+    "id": 24881,
+    "name": "Говядина, баранина",
+    "hasChildren": false
+  },
+  {
+    "id": 24886,
+    "name": "Колбаски",
+    "hasChildren": false
+  },
+  {
+    "id": 24889,
+    "name": "Креветки, мидии, кальмары",
+    "hasChildren": false
+  },
+  {
+    "id": 24893,
+    "name": "Соки, нектары, морсы",
+    "hasChildren": false
+  },
+  {
+    "id": 24898,
+    "name": "Шампанское, игристые вина",
+    "hasChildren": false
+  },
+  {
+    "id": 24909,
+    "name": "Лаваш, лепешки",
+    "hasChildren": false
+  },
+  {
+    "id": 24911,
+    "name": "Соусы",
+    "hasChildren": false
+  },
+  {
+    "id": 24915,
+    "name": "Решетки, шампура",
+    "hasChildren": false
+  },
+  {
+    "id": 24923,
+    "name": "Средства от насекомых",
+    "hasChildren": false
+  },
+  {
+    "id": 24938,
+    "name": "Для собак",
+    "hasChildren": false
+  },
+  {
+    "id": 24957,
+    "name": "Кухонный инвентарь",
+    "hasChildren": false
+  },
+  {
+    "id": 24962,
+    "name": "Средства от насекомых",
+    "hasChildren": false
+  },
+  {
+    "id": 24963,
+    "name": "Игрушки, игровые наборы",
+    "hasChildren": false
+  },
+  {
+    "id": 24969,
+    "name": "Шоколад",
+    "hasChildren": false
+  },
+  {
+    "id": 24974,
+    "name": "Стаканчики",
+    "hasChildren": false
+  },
+  {
+    "id": 24981,
+    "name": "Капсулы",
+    "hasChildren": false
+  },
+  {
+    "id": 24984,
+    "name": "Подгузники-трусики",
+    "hasChildren": false
+  },
+  {
+    "id": 24993,
+    "name": "Игрушки, игровые наборы",
+    "hasChildren": false
+  },
+  {
+    "id": 24997,
+    "name": "Весовая",
+    "hasChildren": false
+  },
+  {
+    "id": 25001,
+    "name": "Нарезка деликатесов",
+    "hasChildren": false
+  },
+  {
+    "id": 25006,
+    "name": "Мягких сортов",
+    "hasChildren": false
+  },
+  {
+    "id": 29,
+    "name": "Рис",
+    "hasChildren": false
+  },
+  {
+    "id": 245,
+    "name": "Капсульный",
+    "hasChildren": false
+  },
+  {
+    "id": 370,
+    "name": "Супы",
+    "hasChildren": false
+  },
+  {
+    "id": 414,
+    "name": "Конфеты в пакетах",
+    "hasChildren": false
+  },
+  {
+    "id": 581,
+    "name": "Творог от 5%",
+    "hasChildren": false
+  },
+  {
+    "id": 594,
+    "name": "Сывороточные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 607,
+    "name": "Зеленый листовой",
+    "hasChildren": false
+  },
+  {
+    "id": 640,
+    "name": "Молоко топленое",
+    "hasChildren": false
+  },
+  {
+    "id": 645,
+    "name": "Говядина без кости",
+    "hasChildren": false
+  },
+  {
+    "id": 668,
+    "name": "Филе куриное",
+    "hasChildren": false
+  },
+  {
+    "id": 672,
+    "name": "Полуфабрикаты из индейки",
+    "hasChildren": false
+  },
+  {
+    "id": 851,
+    "name": "Овощные смеси",
+    "hasChildren": false
+  },
+  {
+    "id": 858,
+    "name": "Эскимо",
+    "hasChildren": false
+  },
+  {
+    "id": 868,
+    "name": "Негазированная вода",
+    "hasChildren": false
+  },
+  {
+    "id": 874,
+    "name": "Тоники",
+    "hasChildren": false
+  },
+  {
+    "id": 887,
+    "name": "Апельсиновый",
+    "hasChildren": false
+  },
+  {
+    "id": 906,
+    "name": "Перец",
+    "hasChildren": false
+  },
+  {
+    "id": 1078,
+    "name": "Кондиционеры, ополаскиватели",
+    "hasChildren": false
+  },
+  {
+    "id": 1158,
+    "name": "Икра других рыб",
+    "hasChildren": false
+  },
+  {
+    "id": 1164,
+    "name": "Морепродукты в масле, рассоле",
+    "hasChildren": false
+  },
+  {
+    "id": 1178,
+    "name": "Белая слабосоленая",
+    "hasChildren": false
+  },
+  {
+    "id": 1206,
+    "name": "Шоколад",
+    "hasChildren": false
+  },
+  {
+    "id": 1221,
+    "name": "Из птицы",
+    "hasChildren": false
+  },
+  {
+    "id": 1223,
+    "name": "Килька",
+    "hasChildren": false
+  },
+  {
+    "id": 1484,
+    "name": "Вешалки, крючки",
+    "hasChildren": false
+  },
+  {
+    "id": 1487,
+    "name": "Пакеты, рукава для запекания",
+    "hasChildren": false
+  },
+  {
+    "id": 1492,
+    "name": "Крышки, экраны от брызг",
+    "hasChildren": false
+  },
+  {
+    "id": 1512,
+    "name": "Удлинители",
+    "hasChildren": false
+  },
+  {
+    "id": 1556,
+    "name": "Смеси для выпечки",
+    "hasChildren": false
+  },
+  {
+    "id": 2634,
+    "name": "Жевательный мармелад и конфеты",
+    "hasChildren": false
+  },
+  {
+    "id": 2982,
+    "name": "Выдержанные нарезка",
+    "hasChildren": false
+  },
+  {
+    "id": 2986,
+    "name": "Нарезка",
+    "hasChildren": false
+  },
+  {
+    "id": 2988,
+    "name": "В слайсах",
+    "hasChildren": false
+  },
+  {
+    "id": 3224,
+    "name": "Другие продукты восточной кухни",
+    "hasChildren": false
+  },
+  {
+    "id": 3253,
+    "name": "Мучные изделия",
+    "hasChildren": false
+  },
+  {
+    "id": 3258,
+    "name": "Прочие напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 11222,
+    "name": "Уголь, брикеты",
+    "hasChildren": false
+  },
+  {
+    "id": 13614,
+    "name": "Протеиновое печенье",
+    "hasChildren": false
+  },
+  {
+    "id": 13649,
+    "name": "Морепродукты",
+    "hasChildren": false
+  },
+  {
+    "id": 13997,
+    "name": "Изюм",
+    "hasChildren": false
+  },
+  {
+    "id": 16967,
+    "name": "Мандарины",
+    "hasChildren": false
+  },
+  {
+    "id": 17226,
+    "name": "Простыни",
+    "hasChildren": false
+  },
+  {
+    "id": 17415,
+    "name": "Губки, щетки для посуды",
+    "hasChildren": false
+  },
+  {
+    "id": 17452,
+    "name": "Терки, кухонные гаджеты",
+    "hasChildren": false
+  },
+  {
+    "id": 18005,
+    "name": "Упаковочная бумага",
+    "hasChildren": false
+  },
+  {
+    "id": 18263,
+    "name": "Замороженные грибы",
+    "hasChildren": false
+  },
+  {
+    "id": 18274,
+    "name": "Малина",
+    "hasChildren": false
+  },
+  {
+    "id": 18313,
+    "name": "Сыры национальные",
+    "hasChildren": false
+  },
+  {
+    "id": 18815,
+    "name": "От ползающих насекомых",
+    "hasChildren": false
+  },
+  {
+    "id": 18817,
+    "name": "Защита, свежесть, комфорт",
+    "hasChildren": false
+  },
+  {
+    "id": 18826,
+    "name": "Для мытья детской посуды",
+    "hasChildren": false
+  },
+  {
+    "id": 18828,
+    "name": "Для кухни",
+    "hasChildren": false
+  },
+  {
+    "id": 18831,
+    "name": "Губки, щетки для посуды",
+    "hasChildren": false
+  },
+  {
+    "id": 19321,
+    "name": "Торты длительного хранения",
+    "hasChildren": false
+  },
+  {
+    "id": 19330,
+    "name": "Смеси на коровьем молоке",
+    "hasChildren": false
+  },
+  {
+    "id": 19338,
+    "name": "Мясное пюре",
+    "hasChildren": false
+  },
+  {
+    "id": 19346,
+    "name": "Сухие безмолочные каши",
+    "hasChildren": false
+  },
+  {
+    "id": 19360,
+    "name": "Детский чай",
+    "hasChildren": false
+  },
+  {
+    "id": 19381,
+    "name": "Детские хлебцы и палочки",
+    "hasChildren": false
+  },
+  {
+    "id": 19398,
+    "name": "Простокваша, варенец, снежок",
+    "hasChildren": false
+  },
+  {
+    "id": 19406,
+    "name": "Сметана от 20%",
+    "hasChildren": false
+  },
+  {
+    "id": 19466,
+    "name": "Яйцо куриное С2",
+    "hasChildren": false
+  },
+  {
+    "id": 19504,
+    "name": "Пены для купания",
+    "hasChildren": false
+  },
+  {
+    "id": 19520,
+    "name": "Кондиционеры, ополаскиватели",
+    "hasChildren": false
+  },
+  {
+    "id": 19534,
+    "name": "Оружие и экипировка",
+    "hasChildren": false
+  },
+  {
+    "id": 20273,
+    "name": "Очищенные семечки",
+    "hasChildren": false
+  },
+  {
+    "id": 20277,
+    "name": "Протеиновые",
+    "hasChildren": false
+  },
+  {
+    "id": 20286,
+    "name": "Грецкий орех",
+    "hasChildren": false
+  },
+  {
+    "id": 20295,
+    "name": "Изюм",
+    "hasChildren": false
+  },
+  {
+    "id": 20674,
+    "name": "Прочие маринады",
+    "hasChildren": false
+  },
+  {
+    "id": 20678,
+    "name": "Фасоль",
+    "hasChildren": false
+  },
+  {
+    "id": 20756,
+    "name": "Ржаной, ржано-пшеничный",
+    "hasChildren": false
+  },
+  {
+    "id": 20765,
+    "name": "Сытная",
+    "hasChildren": false
+  },
+  {
+    "id": 20777,
+    "name": "Пшеничный",
+    "hasChildren": false
+  },
+  {
+    "id": 20786,
+    "name": "Сдоба без начинки",
+    "hasChildren": false
+  },
+  {
+    "id": 20799,
+    "name": "Торты длительного хранения",
+    "hasChildren": false
+  },
+  {
+    "id": 20833,
+    "name": "Оливковое",
+    "hasChildren": false
+  },
+  {
+    "id": 20844,
+    "name": "Оливковый",
+    "hasChildren": false
+  },
+  {
+    "id": 20850,
+    "name": "Соевый соус",
+    "hasChildren": false
+  },
+  {
+    "id": 20871,
+    "name": "Аджика",
+    "hasChildren": false
+  },
+  {
+    "id": 20878,
+    "name": "Заменители сахара",
+    "hasChildren": false
+  },
+  {
+    "id": 20892,
+    "name": "Паприка",
+    "hasChildren": false
+  },
+  {
+    "id": 20902,
+    "name": "Лимонная кислота, сок",
+    "hasChildren": false
+  },
+  {
+    "id": 21106,
+    "name": "Сливки от 26%",
+    "hasChildren": false
+  },
+  {
+    "id": 21128,
+    "name": "Творожные десерты",
+    "hasChildren": false
+  },
+  {
+    "id": 21134,
+    "name": "Уголь, брикеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21151,
+    "name": "Масло сливочное 301-500 гр",
+    "hasChildren": false
+  },
+  {
+    "id": 21156,
+    "name": "Молоко от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 21184,
+    "name": "Свинина в маринаде",
+    "hasChildren": false
+  },
+  {
+    "id": 21187,
+    "name": "Куриный фарш",
+    "hasChildren": false
+  },
+  {
+    "id": 21191,
+    "name": "Замороженное мясо",
+    "hasChildren": false
+  },
+  {
+    "id": 21203,
+    "name": "Мидии",
+    "hasChildren": false
+  },
+  {
+    "id": 21219,
+    "name": "Филе-кусочки",
+    "hasChildren": false
+  },
+  {
+    "id": 21224,
+    "name": "Замороженные палочки, мясо",
+    "hasChildren": false
+  },
+  {
+    "id": 21242,
+    "name": "Прочие консервы овощные",
+    "hasChildren": false
+  },
+  {
+    "id": 21245,
+    "name": "Сало, шпик",
+    "hasChildren": false
+  },
+  {
+    "id": 21253,
+    "name": "Импорт",
+    "hasChildren": false
+  },
+  {
+    "id": 21257,
+    "name": "Отруби",
+    "hasChildren": false
+  },
+  {
+    "id": 21259,
+    "name": "Заменители сахара",
+    "hasChildren": false
+  },
+  {
+    "id": 21416,
+    "name": "Творожные сыры",
+    "hasChildren": false
+  },
+  {
+    "id": 21429,
+    "name": "Шоколад пористый",
+    "hasChildren": false
+  },
+  {
+    "id": 21437,
+    "name": "Печенье с добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 21445,
+    "name": "Сушки, баранки",
+    "hasChildren": false
+  },
+  {
+    "id": 21450,
+    "name": "Круассаны",
+    "hasChildren": false
+  },
+  {
+    "id": 21456,
+    "name": "Собственное производство",
+    "hasChildren": false
+  },
+  {
+    "id": 21460,
+    "name": "Сладкое драже",
+    "hasChildren": false
+  },
+  {
+    "id": 21466,
+    "name": "Сиропы, топпинги",
+    "hasChildren": false
+  },
+  {
+    "id": 21472,
+    "name": "Мучные кондитерские изделия",
+    "hasChildren": false
+  },
+  {
+    "id": 21493,
+    "name": "Детский чай",
+    "hasChildren": false
+  },
+  {
+    "id": 21534,
+    "name": "Скатерти, салфетки",
+    "hasChildren": false
+  },
+  {
+    "id": 21548,
+    "name": "Йогурт питьевой до 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 21553,
+    "name": "Сладкое драже",
+    "hasChildren": false
+  },
+  {
+    "id": 21556,
+    "name": "Бумажные салфетки, платочки",
+    "hasChildren": false
+  },
+  {
+    "id": 21614,
+    "name": "Пасхальная атрибутика",
+    "hasChildren": false
+  },
+  {
+    "id": 21633,
+    "name": "Йогурты",
+    "hasChildren": false
+  },
+  {
+    "id": 21738,
+    "name": "Разветвители, переходники",
+    "hasChildren": false
+  },
+  {
+    "id": 21766,
+    "name": "Наполнители, аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 21930,
+    "name": "Эскимо",
+    "hasChildren": false
+  },
+  {
+    "id": 21959,
+    "name": "Грецкий орех",
+    "hasChildren": false
+  },
+  {
+    "id": 22111,
+    "name": "Овощные смеси",
+    "hasChildren": false
+  },
+  {
+    "id": 22291,
+    "name": "Говядина",
+    "hasChildren": false
+  },
+  {
+    "id": 22310,
+    "name": "Розовое шампанское и игристое вино",
+    "hasChildren": false
+  },
+  {
+    "id": 22315,
+    "name": "Оливки с косточкой",
+    "hasChildren": false
+  },
+  {
+    "id": 22338,
+    "name": "Протеиновые",
+    "hasChildren": false
+  },
+  {
+    "id": 22544,
+    "name": "Белое",
+    "hasChildren": false
+  },
+  {
+    "id": 22552,
+    "name": "Белое",
+    "hasChildren": false
+  },
+  {
+    "id": 22567,
+    "name": "Пироги, хачапури",
+    "hasChildren": false
+  },
+  {
+    "id": 22571,
+    "name": "Настойки, абсент",
+    "hasChildren": false
+  },
+  {
+    "id": 22579,
+    "name": "Овощные",
+    "hasChildren": false
+  },
+  {
+    "id": 22589,
+    "name": "Выпечка",
+    "hasChildren": false
+  },
+  {
+    "id": 22605,
+    "name": "Джин",
+    "hasChildren": false
+  },
+  {
+    "id": 22614,
+    "name": "Вкусовое",
+    "hasChildren": false
+  },
+  {
+    "id": 22910,
+    "name": "Скрабы, пилинги",
+    "hasChildren": false
+  },
+  {
+    "id": 22918,
+    "name": "Стики",
+    "hasChildren": false
+  },
+  {
+    "id": 22922,
+    "name": "Тампоны, чаши",
+    "hasChildren": false
+  },
+  {
+    "id": 22926,
+    "name": "Бумажные салфетки, платочки",
+    "hasChildren": false
+  },
+  {
+    "id": 22948,
+    "name": "Ополаскиватели, спреи",
+    "hasChildren": false
+  },
+  {
+    "id": 22955,
+    "name": "Ватно-марлевая продукция",
+    "hasChildren": false
+  },
+  {
+    "id": 22990,
+    "name": "Маникюр педикюр",
+    "hasChildren": false
+  },
+  {
+    "id": 22995,
+    "name": "Для рук и ног",
+    "hasChildren": false
+  },
+  {
+    "id": 22999,
+    "name": "Скрабы, пилинги",
+    "hasChildren": false
+  },
+  {
+    "id": 23002,
+    "name": "Уходовые средства",
+    "hasChildren": false
+  },
+  {
+    "id": 23786,
+    "name": "Груши",
+    "hasChildren": false
+  },
+  {
+    "id": 23798,
+    "name": "Торты, коржи",
+    "hasChildren": false
+  },
+  {
+    "id": 23822,
+    "name": "Носки мужские",
+    "hasChildren": false
+  },
+  {
+    "id": 23836,
+    "name": "Ремни, шнурки",
+    "hasChildren": false
+  },
+  {
+    "id": 23838,
+    "name": "Вареники",
+    "hasChildren": false
+  },
+  {
+    "id": 23839,
+    "name": "Снеки, бургеры, чебуреки",
+    "hasChildren": false
+  },
+  {
+    "id": 23842,
+    "name": "Сырники, запеканки",
+    "hasChildren": false
+  },
+  {
+    "id": 23845,
+    "name": "Сэндвичи, бутерброды, роллы",
+    "hasChildren": false
+  },
+  {
+    "id": 23850,
+    "name": "Сырники, запеканка",
+    "hasChildren": false
+  },
+  {
+    "id": 23854,
+    "name": "Блюда из свинины",
+    "hasChildren": false
+  },
+  {
+    "id": 23863,
+    "name": "Корейские салаты",
+    "hasChildren": false
+  },
+  {
+    "id": 23869,
+    "name": "Корейские салаты",
+    "hasChildren": false
+  },
+  {
+    "id": 23942,
+    "name": "Стаканы",
+    "hasChildren": false
+  },
+  {
+    "id": 24008,
+    "name": "Томатный соус",
+    "hasChildren": false
+  },
+  {
+    "id": 24067,
+    "name": "Сосиски на развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24085,
+    "name": "На развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24138,
+    "name": "На развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24160,
+    "name": "На развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24163,
+    "name": "В нарезке",
+    "hasChildren": false
+  },
+  {
+    "id": 24166,
+    "name": "В нарезке",
+    "hasChildren": false
+  },
+  {
+    "id": 24173,
+    "name": "В нарезке",
+    "hasChildren": false
+  },
+  {
+    "id": 24179,
+    "name": "Варено-копченые, полукопченые",
+    "hasChildren": false
+  },
+  {
+    "id": 24189,
+    "name": "Сосиски, сардельки",
+    "hasChildren": false
+  },
+  {
+    "id": 24215,
+    "name": "Пеленки",
+    "hasChildren": false
+  },
+  {
+    "id": 24371,
+    "name": "Сухофрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 24396,
+    "name": "Бренди",
+    "hasChildren": false
+  },
+  {
+    "id": 24398,
+    "name": "Ликеры",
+    "hasChildren": false
+  },
+  {
+    "id": 24410,
+    "name": "Вторые блюда, гарниры",
+    "hasChildren": false
+  },
+  {
+    "id": 24419,
+    "name": "Куличи, кексы",
+    "hasChildren": false
+  },
+  {
+    "id": 24434,
+    "name": "Зефир, пастила, мармелад",
+    "hasChildren": false
+  },
+  {
+    "id": 24441,
+    "name": "Кефир, ряженка, сметана",
+    "hasChildren": false
+  },
+  {
+    "id": 24450,
+    "name": "Рыба, деликатесы",
+    "hasChildren": false
+  },
+  {
+    "id": 24456,
+    "name": "Сырокопченая, сыровяленая",
+    "hasChildren": false
+  },
+  {
+    "id": 24466,
+    "name": "Мясо",
+    "hasChildren": false
+  },
+  {
+    "id": 24476,
+    "name": "Масло, маринады, соусы, майонез",
+    "hasChildren": false
+  },
+  {
+    "id": 24488,
+    "name": "Морсы",
+    "hasChildren": false
+  },
+  {
+    "id": 24494,
+    "name": "Аксессуары для дома",
+    "hasChildren": false
+  },
+  {
+    "id": 24502,
+    "name": "Для тела, душа",
+    "hasChildren": false
+  },
+  {
+    "id": 24513,
+    "name": "Детская бытовая химия",
+    "hasChildren": false
+  },
+  {
+    "id": 24641,
+    "name": "Мандарины",
+    "hasChildren": false
+  },
+  {
+    "id": 24698,
+    "name": "Кисломолочные продукты",
+    "hasChildren": false
+  },
+  {
+    "id": 24705,
+    "name": "Мясные деликатесы, снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 24709,
+    "name": "Мороженое",
+    "hasChildren": false
+  },
+  {
+    "id": 24720,
+    "name": "Мармелад, зефир, пастила",
+    "hasChildren": false
+  },
+  {
+    "id": 24725,
+    "name": "Перекус",
+    "hasChildren": false
+  },
+  {
+    "id": 24762,
+    "name": "Для шашлыка и барбекю",
+    "hasChildren": false
+  },
+  {
+    "id": 24769,
+    "name": "Для шашлыка и барбекю",
+    "hasChildren": false
+  },
+  {
+    "id": 24837,
+    "name": "Уголь, брикеты",
+    "hasChildren": false
+  },
+  {
+    "id": 24849,
+    "name": "Крышки, экраны от брызг",
+    "hasChildren": false
+  },
+  {
+    "id": 24854,
+    "name": "Стаканы",
+    "hasChildren": false
+  },
+  {
+    "id": 24865,
+    "name": "Кухонные инструменты, аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24869,
+    "name": "Хранение, порядок",
+    "hasChildren": false
+  },
+  {
+    "id": 24874,
+    "name": "Приготовление напитков",
+    "hasChildren": false
+  },
+  {
+    "id": 24878,
+    "name": "Птица",
+    "hasChildren": false
+  },
+  {
+    "id": 24882,
+    "name": "Птица",
+    "hasChildren": false
+  },
+  {
+    "id": 24887,
+    "name": "Сосиски",
+    "hasChildren": false
+  },
+  {
+    "id": 24890,
+    "name": "Стейки",
+    "hasChildren": false
+  },
+  {
+    "id": 24894,
+    "name": "Лимонады, тоники",
+    "hasChildren": false
+  },
+  {
+    "id": 24899,
+    "name": "Водка, настойки, бальзамы",
+    "hasChildren": false
+  },
+  {
+    "id": 24912,
+    "name": "Маринады",
+    "hasChildren": false
+  },
+  {
+    "id": 24916,
+    "name": "Кухонный инвентарь",
+    "hasChildren": false
+  },
+  {
+    "id": 24958,
+    "name": "Уголь, розжиг, щепа",
+    "hasChildren": false
+  },
+  {
+    "id": 24961,
+    "name": "Садовый инвентарь, средства",
+    "hasChildren": false
+  },
+  {
+    "id": 24964,
+    "name": "Мыльные пузыри",
+    "hasChildren": false
+  },
+  {
+    "id": 24975,
+    "name": "Эскимо, лакомки",
+    "hasChildren": false
+  },
+  {
+    "id": 24985,
+    "name": "Салфетки, платочки",
+    "hasChildren": false
+  },
+  {
+    "id": 24994,
+    "name": "Мыльные пузыри",
+    "hasChildren": false
+  },
+  {
+    "id": 582,
+    "name": "Зерненый творог",
+    "hasChildren": false
+  },
+  {
+    "id": 665,
+    "name": "Грудка куриная",
+    "hasChildren": false
+  },
+  {
+    "id": 671,
+    "name": "Из другой птицы",
+    "hasChildren": false
+  },
+  {
+    "id": 848,
+    "name": "Замороженные грибы",
+    "hasChildren": false
+  },
+  {
+    "id": 870,
+    "name": "Газированная вода",
+    "hasChildren": false
+  },
+  {
+    "id": 892,
+    "name": "Маринованные грибы",
+    "hasChildren": false
+  },
+  {
+    "id": 1036,
+    "name": "Мармелад классический, в шоколаде",
+    "hasChildren": false
+  },
+  {
+    "id": 1079,
+    "name": "Отбеливатели, пятновыводители",
+    "hasChildren": false
+  },
+  {
+    "id": 1086,
+    "name": "Перчатки резиновые",
+    "hasChildren": false
+  },
+  {
+    "id": 1087,
+    "name": "Для ванной",
+    "hasChildren": false
+  },
+  {
+    "id": 1122,
+    "name": "Соль поваренная",
+    "hasChildren": false
+  },
+  {
+    "id": 1126,
+    "name": "Концентраты, бульоны",
+    "hasChildren": false
+  },
+  {
+    "id": 1159,
+    "name": "Икра имитированная",
+    "hasChildren": false
+  },
+  {
+    "id": 1172,
+    "name": "Полуфабрикаты",
+    "hasChildren": false
+  },
+  {
+    "id": 1179,
+    "name": "Белая копченая",
+    "hasChildren": false
+  },
+  {
+    "id": 1203,
+    "name": "Зефир, мармелад, пастила",
+    "hasChildren": false
+  },
+  {
+    "id": 1229,
+    "name": "Скумбрия",
+    "hasChildren": false
+  },
+  {
+    "id": 1363,
+    "name": "Влажная туалетная бумага",
+    "hasChildren": false
+  },
+  {
+    "id": 1474,
+    "name": "Клеи, герметики",
+    "hasChildren": false
+  },
+  {
+    "id": 1494,
+    "name": "Посуда для выпечки, запекания",
+    "hasChildren": false
+  },
+  {
+    "id": 1766,
+    "name": "Шоколадные батончики",
+    "hasChildren": false
+  },
+  {
+    "id": 1808,
+    "name": "Чайники",
+    "hasChildren": false
+  },
+  {
+    "id": 1881,
+    "name": "Бобовые",
+    "hasChildren": false
+  },
+  {
+    "id": 3006,
+    "name": "Драже",
+    "hasChildren": false
+  },
+  {
+    "id": 3211,
+    "name": "Мюсли, гранола",
+    "hasChildren": false
+  },
+  {
+    "id": 3252,
+    "name": "Хлеб, хлебцы",
+    "hasChildren": false
+  },
+  {
+    "id": 11223,
+    "name": "Средства для розжига",
+    "hasChildren": false
+  },
+  {
+    "id": 13650,
+    "name": "Печень, икра",
+    "hasChildren": false
+  },
+  {
+    "id": 16965,
+    "name": "Апельсины",
+    "hasChildren": false
+  },
+  {
+    "id": 17424,
+    "name": "Перчатки резиновые",
+    "hasChildren": false
+  },
+  {
+    "id": 17459,
+    "name": "Пакеты для хранения",
+    "hasChildren": false
+  },
+  {
+    "id": 17777,
+    "name": "В дрип-пакетах",
+    "hasChildren": false
+  },
+  {
+    "id": 18132,
+    "name": "Кабачки",
+    "hasChildren": false
+  },
+  {
+    "id": 18268,
+    "name": "Кинза",
+    "hasChildren": false
+  },
+  {
+    "id": 18310,
+    "name": "Полуфабрикаты из говядины",
+    "hasChildren": false
+  },
+  {
+    "id": 18312,
+    "name": "Сыры для гриля",
+    "hasChildren": false
+  },
+  {
+    "id": 18834,
+    "name": "Интерьерные ароматизаторы",
+    "hasChildren": false
+  },
+  {
+    "id": 18896,
+    "name": "Из других видов мяса",
+    "hasChildren": false
+  },
+  {
+    "id": 19323,
+    "name": "Торты замороженные",
+    "hasChildren": false
+  },
+  {
+    "id": 19361,
+    "name": "Морсы, компоты, кисели",
+    "hasChildren": false
+  },
+  {
+    "id": 19379,
+    "name": "Детские батончики",
+    "hasChildren": false
+  },
+  {
+    "id": 19390,
+    "name": "Молоко низколактозное",
+    "hasChildren": false
+  },
+  {
+    "id": 19399,
+    "name": "Национальные продукты",
+    "hasChildren": false
+  },
+  {
+    "id": 19474,
+    "name": "Творожки до 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 19508,
+    "name": "Мыло",
+    "hasChildren": false
+  },
+  {
+    "id": 19521,
+    "name": "Пятновыводители, отбеливатели",
+    "hasChildren": false
+  },
+  {
+    "id": 20220,
+    "name": "Детское шампанское",
+    "hasChildren": false
+  },
+  {
+    "id": 20287,
+    "name": "Фундук",
+    "hasChildren": false
+  },
+  {
+    "id": 20682,
+    "name": "Хумус, урбеч",
+    "hasChildren": false
+  },
+  {
+    "id": 20778,
+    "name": "Ржаной, ржано-пшеничный",
+    "hasChildren": false
+  },
+  {
+    "id": 20804,
+    "name": "Песочная сдоба",
+    "hasChildren": false
+  },
+  {
+    "id": 20845,
+    "name": "С добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 20851,
+    "name": "Заправки для салатов",
+    "hasChildren": false
+  },
+  {
+    "id": 20880,
+    "name": "Соль поваренная",
+    "hasChildren": false
+  },
+  {
+    "id": 20893,
+    "name": "Моно специи",
+    "hasChildren": false
+  },
+  {
+    "id": 21107,
+    "name": "Сливки пастеризованные",
+    "hasChildren": false
+  },
+  {
+    "id": 21131,
+    "name": "Каши, сырники, запеканки",
+    "hasChildren": false
+  },
+  {
+    "id": 21136,
+    "name": "Cредства для розжига",
+    "hasChildren": false
+  },
+  {
+    "id": 21148,
+    "name": "Функциональные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 21152,
+    "name": "Масло сливочно-растительное",
+    "hasChildren": false
+  },
+  {
+    "id": 21183,
+    "name": "В нарезке",
+    "hasChildren": false
+  },
+  {
+    "id": 21196,
+    "name": "Экзотическая",
+    "hasChildren": false
+  },
+  {
+    "id": 21204,
+    "name": "Другие морепродукты",
+    "hasChildren": false
+  },
+  {
+    "id": 21239,
+    "name": "Сырокопченые, сыровяленые",
+    "hasChildren": false
+  },
+  {
+    "id": 21249,
+    "name": "Смешанное",
+    "hasChildren": false
+  },
+  {
+    "id": 21262,
+    "name": "Разрыхлители, дрожжи, сода",
+    "hasChildren": false
+  },
+  {
+    "id": 21268,
+    "name": "Соевый соус",
+    "hasChildren": false
+  },
+  {
+    "id": 21283,
+    "name": "Грибы",
+    "hasChildren": false
+  },
+  {
+    "id": 21284,
+    "name": "Лакомка, сэндвич, батончик",
+    "hasChildren": false
+  },
+  {
+    "id": 21287,
+    "name": "Роботы и трансформеры",
+    "hasChildren": false
+  },
+  {
+    "id": 21396,
+    "name": "Маскарпоне",
+    "hasChildren": false
+  },
+  {
+    "id": 21399,
+    "name": "Фермерские сыры",
+    "hasChildren": false
+  },
+  {
+    "id": 21401,
+    "name": "Маасдам кусок",
+    "hasChildren": false
+  },
+  {
+    "id": 21406,
+    "name": "Торты замороженные",
+    "hasChildren": false
+  },
+  {
+    "id": 21417,
+    "name": "Тертые сыры",
+    "hasChildren": false
+  },
+  {
+    "id": 21438,
+    "name": "Печенье овсяное",
+    "hasChildren": false
+  },
+  {
+    "id": 21446,
+    "name": "Сухари, тарталетки, другие бараночные изделия",
+    "hasChildren": false
+  },
+  {
+    "id": 21451,
+    "name": "Пироги",
+    "hasChildren": false
+  },
+  {
+    "id": 21461,
+    "name": "Шоколадная паста",
+    "hasChildren": false
+  },
+  {
+    "id": 21473,
+    "name": "Прочие  кондитерские изделия",
+    "hasChildren": false
+  },
+  {
+    "id": 21481,
+    "name": "Мультифрукт",
+    "hasChildren": false
+  },
+  {
+    "id": 21532,
+    "name": "Подушки для стульев",
+    "hasChildren": false
+  },
+  {
+    "id": 21543,
+    "name": "Сухие молочные каши",
+    "hasChildren": false
+  },
+  {
+    "id": 21549,
+    "name": "Йогурт питьевой от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 21554,
+    "name": "Шоколадная паста",
+    "hasChildren": false
+  },
+  {
+    "id": 21605,
+    "name": "Другая атрибутика",
+    "hasChildren": false
+  },
+  {
+    "id": 21635,
+    "name": "Сырки, десерты, мороженое",
+    "hasChildren": false
+  },
+  {
+    "id": 21641,
+    "name": "Смеси из орехов и сухофруктов",
+    "hasChildren": false
+  },
+  {
+    "id": 21739,
+    "name": "Сетевые фильтры",
+    "hasChildren": false
+  },
+  {
+    "id": 21931,
+    "name": "Лакомка, сэндвич, батончик",
+    "hasChildren": false
+  },
+  {
+    "id": 21960,
+    "name": "Фундук",
+    "hasChildren": false
+  },
+  {
+    "id": 22112,
+    "name": "Ягоды",
+    "hasChildren": false
+  },
+  {
+    "id": 22114,
+    "name": "Крабовые палочки и мясо",
+    "hasChildren": false
+  },
+  {
+    "id": 22311,
+    "name": "Безалкогольное шампанское и игристые вина",
+    "hasChildren": false
+  },
+  {
+    "id": 22316,
+    "name": "Оливки без косточки",
+    "hasChildren": false
+  },
+  {
+    "id": 22368,
+    "name": "Клеи, герметики",
+    "hasChildren": false
+  },
+  {
+    "id": 22545,
+    "name": "Розовое",
+    "hasChildren": false
+  },
+  {
+    "id": 22553,
+    "name": "Розовое",
+    "hasChildren": false
+  },
+  {
+    "id": 22572,
+    "name": "Бальзамы",
+    "hasChildren": false
+  },
+  {
+    "id": 22580,
+    "name": "Растительные",
+    "hasChildren": false
+  },
+  {
+    "id": 22606,
+    "name": "Текила",
+    "hasChildren": false
+  },
+  {
+    "id": 22616,
+    "name": "Крафтовое",
+    "hasChildren": false
+  },
+  {
+    "id": 22911,
+    "name": "Маски, полоски",
+    "hasChildren": false
+  },
+  {
+    "id": 22923,
+    "name": "Средства для интимной гигиены",
+    "hasChildren": false
+  },
+  {
+    "id": 22927,
+    "name": "Влажная туалетная бумага",
+    "hasChildren": false
+  },
+  {
+    "id": 22938,
+    "name": "Средства для бритья",
+    "hasChildren": false
+  },
+  {
+    "id": 22940,
+    "name": "Средства для бритья",
+    "hasChildren": false
+  },
+  {
+    "id": 22949,
+    "name": "Специальный уход",
+    "hasChildren": false
+  },
+  {
+    "id": 22952,
+    "name": "Для детей",
+    "hasChildren": false
+  },
+  {
+    "id": 22956,
+    "name": "Пластыри",
+    "hasChildren": false
+  },
+  {
+    "id": 23000,
+    "name": "Пена, соль для ванн",
+    "hasChildren": false
+  },
+  {
+    "id": 23262,
+    "name": "Средства для укладки",
+    "hasChildren": false
+  },
+  {
+    "id": 23273,
+    "name": "Другие цитрусовые",
+    "hasChildren": false
+  },
+  {
+    "id": 23796,
+    "name": "Сгущеное молоко",
+    "hasChildren": false
+  },
+  {
+    "id": 23851,
+    "name": "Блины, оладьи, вафли",
+    "hasChildren": false
+  },
+  {
+    "id": 23855,
+    "name": "Блюда из рыбы",
+    "hasChildren": false
+  },
+  {
+    "id": 23944,
+    "name": "Бокалы, фужеры",
+    "hasChildren": false
+  },
+  {
+    "id": 23978,
+    "name": "Длинные",
+    "hasChildren": false
+  },
+  {
+    "id": 24068,
+    "name": "Сардельки в упаковке",
+    "hasChildren": false
+  },
+  {
+    "id": 24098,
+    "name": "В нарезке",
+    "hasChildren": false
+  },
+  {
+    "id": 24157,
+    "name": "В нарезке",
+    "hasChildren": false
+  },
+  {
+    "id": 24399,
+    "name": "Соджу, аперитивы",
+    "hasChildren": false
+  },
+  {
+    "id": 24411,
+    "name": "Салаты, закуски",
+    "hasChildren": false
+  },
+  {
+    "id": 24420,
+    "name": "Сладкая выпечка",
+    "hasChildren": false
+  },
+  {
+    "id": 24435,
+    "name": "Печенье, пряники, вафли",
+    "hasChildren": false
+  },
+  {
+    "id": 24442,
+    "name": "Йогурты, десерты, сырки",
+    "hasChildren": false
+  },
+  {
+    "id": 24451,
+    "name": "Для шашлыка и барбекю",
+    "hasChildren": false
+  },
+  {
+    "id": 24458,
+    "name": "Ветчина",
+    "hasChildren": false
+  },
+  {
+    "id": 24477,
+    "name": "Сахар, соль, сахарозаменители",
+    "hasChildren": false
+  },
+  {
+    "id": 24489,
+    "name": "Лимонады",
+    "hasChildren": false
+  },
+  {
+    "id": 24495,
+    "name": "Хозяйственные товары и хранение",
+    "hasChildren": false
+  },
+  {
+    "id": 24503,
+    "name": "Бритье, депиляция",
+    "hasChildren": false
+  },
+  {
+    "id": 24514,
+    "name": "Игрушки, игры, гаджеты",
+    "hasChildren": false
+  },
+  {
+    "id": 24642,
+    "name": "Апельсины",
+    "hasChildren": false
+  },
+  {
+    "id": 24699,
+    "name": "Йогурты, десерты, коктейли",
+    "hasChildren": false
+  },
+  {
+    "id": 24714,
+    "name": "Соль,сахар, смеси",
+    "hasChildren": false
+  },
+  {
+    "id": 24721,
+    "name": "Снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 24730,
+    "name": "Крепкий алкоголь",
+    "hasChildren": false
+  },
+  {
+    "id": 24741,
+    "name": "Для полости рта",
+    "hasChildren": false
+  },
+  {
+    "id": 24838,
+    "name": "Cредства для розжига",
+    "hasChildren": false
+  },
+  {
+    "id": 24850,
+    "name": "Посуда для выпечки, запекания",
+    "hasChildren": false
+  },
+  {
+    "id": 24856,
+    "name": "Бокалы, фужеры",
+    "hasChildren": false
+  },
+  {
+    "id": 24866,
+    "name": "Батарейки, лампочки, удлинители",
+    "hasChildren": false
+  },
+  {
+    "id": 24879,
+    "name": "Стейки",
+    "hasChildren": false
+  },
+  {
+    "id": 24895,
+    "name": "Квас, холодный чай и кофе",
+    "hasChildren": false
+  },
+  {
+    "id": 24900,
+    "name": "Коньяк, бренди",
+    "hasChildren": false
+  },
+  {
+    "id": 24913,
+    "name": "Приправы, смеси, соль",
+    "hasChildren": false
+  },
+  {
+    "id": 24917,
+    "name": "Одноразовая посуда, контейнеры",
+    "hasChildren": false
+  },
+  {
+    "id": 24976,
+    "name": "Лед, десерты",
+    "hasChildren": false
+  },
+  {
+    "id": 24990,
+    "name": "Напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 39,
+    "name": "Сухие завтраки, хлопья",
+    "hasChildren": false
+  },
+  {
+    "id": 585,
+    "name": "Творог мягкий",
+    "hasChildren": false
+  },
+  {
+    "id": 588,
+    "name": "Молочные снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 639,
+    "name": "Сливки порционные",
+    "hasChildren": false
+  },
+  {
+    "id": 644,
+    "name": "Кофейные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 667,
+    "name": "Крыло куриное",
+    "hasChildren": false
+  },
+  {
+    "id": 749,
+    "name": "Добавки для выпечки",
+    "hasChildren": false
+  },
+  {
+    "id": 852,
+    "name": "Ягоды, фрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 857,
+    "name": "Большая упаковка",
+    "hasChildren": false
+  },
+  {
+    "id": 871,
+    "name": "Премиальная и импортная вода",
+    "hasChildren": false
+  },
+  {
+    "id": 879,
+    "name": "Другие вкусы",
+    "hasChildren": false
+  },
+  {
+    "id": 1003,
+    "name": "Шоколадные яйца, фигурки",
+    "hasChildren": false
+  },
+  {
+    "id": 1077,
+    "name": "Капсулы для стирки",
+    "hasChildren": false
+  },
+  {
+    "id": 1090,
+    "name": "Швабры, щетки, веники",
+    "hasChildren": false
+  },
+  {
+    "id": 1183,
+    "name": "Сельдь",
+    "hasChildren": false
+  },
+  {
+    "id": 1198,
+    "name": "Джем, варенье, паста",
+    "hasChildren": false
+  },
+  {
+    "id": 1211,
+    "name": "Диетические батончики",
+    "hasChildren": false
+  },
+  {
+    "id": 1224,
+    "name": "Лосось",
+    "hasChildren": false
+  },
+  {
+    "id": 1453,
+    "name": "Разделочные доски",
+    "hasChildren": false
+  },
+  {
+    "id": 1886,
+    "name": "Пшено",
+    "hasChildren": false
+  },
+  {
+    "id": 3223,
+    "name": "Мексиканская кухня",
+    "hasChildren": false
+  },
+  {
+    "id": 11224,
+    "name": "Наборы, аксессуары для пикника",
+    "hasChildren": false
+  },
+  {
+    "id": 13651,
+    "name": "Сайра",
+    "hasChildren": false
+  },
+  {
+    "id": 17426,
+    "name": "Швабры, щетки, веники",
+    "hasChildren": false
+  },
+  {
+    "id": 17457,
+    "name": "Пищевая пленка",
+    "hasChildren": false
+  },
+  {
+    "id": 18007,
+    "name": "Открытки, конверты",
+    "hasChildren": false
+  },
+  {
+    "id": 18131,
+    "name": "Баклажаны",
+    "hasChildren": false
+  },
+  {
+    "id": 18220,
+    "name": "Жидкости омывателя",
+    "hasChildren": false
+  },
+  {
+    "id": 18260,
+    "name": "Маринованные грибы",
+    "hasChildren": false
+  },
+  {
+    "id": 18275,
+    "name": "Другие ягоды, миксы",
+    "hasChildren": false
+  },
+  {
+    "id": 18290,
+    "name": "Лимоны, лаймы",
+    "hasChildren": false
+  },
+  {
+    "id": 18317,
+    "name": "Мясные паштеты",
+    "hasChildren": false
+  },
+  {
+    "id": 18655,
+    "name": "Маргарин",
+    "hasChildren": false
+  },
+  {
+    "id": 18827,
+    "name": "Универсальные средства",
+    "hasChildren": false
+  },
+  {
+    "id": 19352,
+    "name": "Функциональные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 19362,
+    "name": "Детское шампанское",
+    "hasChildren": false
+  },
+  {
+    "id": 19389,
+    "name": "Молоко козье, овечье",
+    "hasChildren": false
+  },
+  {
+    "id": 19464,
+    "name": "Яйцо куриное СВ",
+    "hasChildren": false
+  },
+  {
+    "id": 19505,
+    "name": "Уход за кожей ребенка",
+    "hasChildren": false
+  },
+  {
+    "id": 19522,
+    "name": "Мытье посуды, уборка",
+    "hasChildren": false
+  },
+  {
+    "id": 20288,
+    "name": "Миндаль",
+    "hasChildren": false
+  },
+  {
+    "id": 20757,
+    "name": "Рустикальный",
+    "hasChildren": false
+  },
+  {
+    "id": 20787,
+    "name": "Слоеная выпечка",
+    "hasChildren": false
+  },
+  {
+    "id": 20846,
+    "name": "Майонезный соус",
+    "hasChildren": false
+  },
+  {
+    "id": 20883,
+    "name": "Соль морская",
+    "hasChildren": false
+  },
+  {
+    "id": 20894,
+    "name": "Корица",
+    "hasChildren": false
+  },
+  {
+    "id": 20946,
+    "name": "Семечки весовые",
+    "hasChildren": false
+  },
+  {
+    "id": 20960,
+    "name": "Средства по уходу за тканями",
+    "hasChildren": false
+  },
+  {
+    "id": 21003,
+    "name": "Салаты и закуски по-корейски",
+    "hasChildren": false
+  },
+  {
+    "id": 21013,
+    "name": "Кубики фруктовые",
+    "hasChildren": false
+  },
+  {
+    "id": 21138,
+    "name": "Наборы, аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 21147,
+    "name": "Йогурт и десерты",
+    "hasChildren": false
+  },
+  {
+    "id": 21157,
+    "name": "Творожки от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 21185,
+    "name": "Говядина в маринаде",
+    "hasChildren": false
+  },
+  {
+    "id": 21205,
+    "name": "Морской коктейль",
+    "hasChildren": false
+  },
+  {
+    "id": 21222,
+    "name": "Икра деликатесная",
+    "hasChildren": false
+  },
+  {
+    "id": 21241,
+    "name": "Деликатесы из птицы",
+    "hasChildren": false
+  },
+  {
+    "id": 21260,
+    "name": "Соль морская",
+    "hasChildren": false
+  },
+  {
+    "id": 21265,
+    "name": "Каши",
+    "hasChildren": false
+  },
+  {
+    "id": 21288,
+    "name": "Наборы для мальчиков",
+    "hasChildren": false
+  },
+  {
+    "id": 21370,
+    "name": "Постельное белье",
+    "hasChildren": false
+  },
+  {
+    "id": 21397,
+    "name": "Рикотта",
+    "hasChildren": false
+  },
+  {
+    "id": 21402,
+    "name": "Маасдам на развес",
+    "hasChildren": false
+  },
+  {
+    "id": 21430,
+    "name": "Леденцы",
+    "hasChildren": false
+  },
+  {
+    "id": 21433,
+    "name": "Желе, мармелад на развес",
+    "hasChildren": false
+  },
+  {
+    "id": 21439,
+    "name": "Бисквитное печенье",
+    "hasChildren": false
+  },
+  {
+    "id": 21452,
+    "name": "Рулеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21462,
+    "name": "Яйца шоколадные",
+    "hasChildren": false
+  },
+  {
+    "id": 21468,
+    "name": "Шоколадная паста",
+    "hasChildren": false
+  },
+  {
+    "id": 21494,
+    "name": "Другие детские напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 21545,
+    "name": "Зонты",
+    "hasChildren": false
+  },
+  {
+    "id": 21555,
+    "name": "Яйца шоколадные",
+    "hasChildren": false
+  },
+  {
+    "id": 21557,
+    "name": "Влажные салфетки",
+    "hasChildren": false
+  },
+  {
+    "id": 21606,
+    "name": "Товары сезонных праздников",
+    "hasChildren": false
+  },
+  {
+    "id": 21620,
+    "name": "Ролики, щетки для одежды",
+    "hasChildren": false
+  },
+  {
+    "id": 21622,
+    "name": "Специальные материалы",
+    "hasChildren": false
+  },
+  {
+    "id": 21624,
+    "name": "Текстиль",
+    "hasChildren": false
+  },
+  {
+    "id": 21648,
+    "name": "Соки, смузи",
+    "hasChildren": false
+  },
+  {
+    "id": 21740,
+    "name": "Удлинители, катушки",
+    "hasChildren": false
+  },
+  {
+    "id": 21932,
+    "name": "Большая упаковка",
+    "hasChildren": false
+  },
+  {
+    "id": 21961,
+    "name": "Миндаль",
+    "hasChildren": false
+  },
+  {
+    "id": 22285,
+    "name": "Полуфабрикаты охлажденные из птицы",
+    "hasChildren": false
+  },
+  {
+    "id": 22317,
+    "name": "Оливки с добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 22318,
+    "name": "В пакетиках вкусовой",
+    "hasChildren": false
+  },
+  {
+    "id": 22369,
+    "name": "Специальные материалы",
+    "hasChildren": false
+  },
+  {
+    "id": 22546,
+    "name": "Крепленое",
+    "hasChildren": false
+  },
+  {
+    "id": 22617,
+    "name": "Импортное",
+    "hasChildren": false
+  },
+  {
+    "id": 22912,
+    "name": "Для кожи вокруг глаз",
+    "hasChildren": false
+  },
+  {
+    "id": 22928,
+    "name": "Влажные салфетки, полотенца",
+    "hasChildren": false
+  },
+  {
+    "id": 22939,
+    "name": "Средства после бритья",
+    "hasChildren": false
+  },
+  {
+    "id": 22941,
+    "name": "Средства после бритья",
+    "hasChildren": false
+  },
+  {
+    "id": 22944,
+    "name": "Средства для окрашивания",
+    "hasChildren": false
+  },
+  {
+    "id": 22957,
+    "name": "Средства для дезинфекции",
+    "hasChildren": false
+  },
+  {
+    "id": 22978,
+    "name": "Для беременных и кормящих",
+    "hasChildren": false
+  },
+  {
+    "id": 23001,
+    "name": "Мочалки, губки",
+    "hasChildren": false
+  },
+  {
+    "id": 23274,
+    "name": "Авокадо",
+    "hasChildren": false
+  },
+  {
+    "id": 23847,
+    "name": "Шаурма",
+    "hasChildren": false
+  },
+  {
+    "id": 23856,
+    "name": "Самостоятельные блюда",
+    "hasChildren": false
+  },
+  {
+    "id": 23864,
+    "name": "Закуски",
+    "hasChildren": false
+  },
+  {
+    "id": 23947,
+    "name": "Стопки, рюмки",
+    "hasChildren": false
+  },
+  {
+    "id": 23986,
+    "name": "Короткие",
+    "hasChildren": false
+  },
+  {
+    "id": 24007,
+    "name": "Другое масло",
+    "hasChildren": false
+  },
+  {
+    "id": 24036,
+    "name": "Маринады",
+    "hasChildren": false
+  },
+  {
+    "id": 24069,
+    "name": "Сардельки на развес",
+    "hasChildren": false
+  },
+  {
+    "id": 24287,
+    "name": "Другие сухофрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 24330,
+    "name": "Тостовый",
+    "hasChildren": false
+  },
+  {
+    "id": 24412,
+    "name": "Бургеры, шаурма, сэндвичи",
+    "hasChildren": false
+  },
+  {
+    "id": 24429,
+    "name": "Сытная выпечка",
+    "hasChildren": false
+  },
+  {
+    "id": 24436,
+    "name": "Восточные сладости",
+    "hasChildren": false
+  },
+  {
+    "id": 24443,
+    "name": "Тофу, сыр",
+    "hasChildren": false
+  },
+  {
+    "id": 24460,
+    "name": "Мясные деликатесы, снеки",
+    "hasChildren": false
+  },
+  {
+    "id": 24468,
+    "name": "Рыба, деликатесы",
+    "hasChildren": false
+  },
+  {
+    "id": 24478,
+    "name": "Специи, смеси",
+    "hasChildren": false
+  },
+  {
+    "id": 24496,
+    "name": "Бытовая химия",
+    "hasChildren": false
+  },
+  {
+    "id": 24515,
+    "name": "Одежда, аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24540,
+    "name": "Садовые инвентарь, инструменты",
+    "hasChildren": false
+  },
+  {
+    "id": 24643,
+    "name": "Другие цитрусовые",
+    "hasChildren": false
+  },
+  {
+    "id": 24715,
+    "name": "Чай, кофе, какао",
+    "hasChildren": false
+  },
+  {
+    "id": 24731,
+    "name": "Пиво, сидр, медовуха",
+    "hasChildren": false
+  },
+  {
+    "id": 24742,
+    "name": "Личная гигиена",
+    "hasChildren": false
+  },
+  {
+    "id": 24755,
+    "name": "Игрушки, канцтовары",
+    "hasChildren": false
+  },
+  {
+    "id": 24839,
+    "name": "Наборы, аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24857,
+    "name": "Стопки, рюмки",
+    "hasChildren": false
+  },
+  {
+    "id": 24871,
+    "name": "Инвентарь для уборки",
+    "hasChildren": false
+  },
+  {
+    "id": 24896,
+    "name": "Энергетические напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 24901,
+    "name": "Виски",
+    "hasChildren": false
+  },
+  {
+    "id": 24918,
+    "name": "Уголь, розжиг, щепа",
+    "hasChildren": false
+  },
+  {
+    "id": 24977,
+    "name": "Большие упаковки",
+    "hasChildren": false
+  },
+  {
+    "id": 149,
+    "name": "Картофель",
+    "hasChildren": false
+  },
+  {
+    "id": 584,
+    "name": "Творожная масса",
+    "hasChildren": false
+  },
+  {
+    "id": 636,
+    "name": "Сливки взбитые",
+    "hasChildren": false
+  },
+  {
+    "id": 869,
+    "name": "Вода с добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 900,
+    "name": "Наборы зелени",
+    "hasChildren": false
+  },
+  {
+    "id": 1001,
+    "name": "Шоколадная паста",
+    "hasChildren": false
+  },
+  {
+    "id": 1037,
+    "name": "Суфле",
+    "hasChildren": false
+  },
+  {
+    "id": 1176,
+    "name": "Полуфабрикаты в маринаде",
+    "hasChildren": false
+  },
+  {
+    "id": 1204,
+    "name": "Мучные изделия",
+    "hasChildren": false
+  },
+  {
+    "id": 1227,
+    "name": "Сайра",
+    "hasChildren": false
+  },
+  {
+    "id": 2711,
+    "name": "Подушки",
+    "hasChildren": false
+  },
+  {
+    "id": 2864,
+    "name": "Аксессуары для телефонов",
+    "hasChildren": false
+  },
+  {
+    "id": 3243,
+    "name": "Карамель",
+    "hasChildren": false
+  },
+  {
+    "id": 4138,
+    "name": "Соленья",
+    "hasChildren": false
+  },
+  {
+    "id": 13612,
+    "name": "Злаковые батончики",
+    "hasChildren": false
+  },
+  {
+    "id": 13652,
+    "name": "Сельдь",
+    "hasChildren": false
+  },
+  {
+    "id": 17378,
+    "name": "Голень куриная",
+    "hasChildren": false
+  },
+  {
+    "id": 17428,
+    "name": "Ведра, тазы",
+    "hasChildren": false
+  },
+  {
+    "id": 17433,
+    "name": "Пледы, покрывала",
+    "hasChildren": false
+  },
+  {
+    "id": 18015,
+    "name": "Косметические наборы",
+    "hasChildren": false
+  },
+  {
+    "id": 18259,
+    "name": "Овощные соусы, пасты",
+    "hasChildren": false
+  },
+  {
+    "id": 18291,
+    "name": "Другие цитрусовые",
+    "hasChildren": false
+  },
+  {
+    "id": 18311,
+    "name": "Колбаски, котлеты, купаты",
+    "hasChildren": false
+  },
+  {
+    "id": 18557,
+    "name": "Холодного копчения",
+    "hasChildren": false
+  },
+  {
+    "id": 18636,
+    "name": "Товары для копчения",
+    "hasChildren": false
+  },
+  {
+    "id": 18819,
+    "name": "Ролики, щетки для одежды",
+    "hasChildren": false
+  },
+  {
+    "id": 18823,
+    "name": "Специальные добавки для стирки",
+    "hasChildren": false
+  },
+  {
+    "id": 18829,
+    "name": "Для стекол, зеркал",
+    "hasChildren": false
+  },
+  {
+    "id": 18835,
+    "name": "Блоки для унитаза",
+    "hasChildren": false
+  },
+  {
+    "id": 19388,
+    "name": "Яйцо",
+    "hasChildren": false
+  },
+  {
+    "id": 19506,
+    "name": "Зубные щетки",
+    "hasChildren": false
+  },
+  {
+    "id": 19532,
+    "name": "Куклы, пупсы",
+    "hasChildren": false
+  },
+  {
+    "id": 20289,
+    "name": "Кешью",
+    "hasChildren": false
+  },
+  {
+    "id": 20758,
+    "name": "С добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 20768,
+    "name": "Национальная",
+    "hasChildren": false
+  },
+  {
+    "id": 20779,
+    "name": "С добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 20788,
+    "name": "Кексы, пончики",
+    "hasChildren": false
+  },
+  {
+    "id": 20858,
+    "name": "Сезонные блюда",
+    "hasChildren": false
+  },
+  {
+    "id": 20885,
+    "name": "Соль с добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 20895,
+    "name": "Мельницы",
+    "hasChildren": false
+  },
+  {
+    "id": 20957,
+    "name": "Ведра, тазы",
+    "hasChildren": false
+  },
+  {
+    "id": 21139,
+    "name": "Товары для копчения",
+    "hasChildren": false
+  },
+  {
+    "id": 21153,
+    "name": "Спред",
+    "hasChildren": false
+  },
+  {
+    "id": 21155,
+    "name": "Яйцо фермерское",
+    "hasChildren": false
+  },
+  {
+    "id": 21194,
+    "name": "Субпродукты замороженные",
+    "hasChildren": false
+  },
+  {
+    "id": 21223,
+    "name": "Икра весовая",
+    "hasChildren": false
+  },
+  {
+    "id": 21254,
+    "name": "Овсяная",
+    "hasChildren": false
+  },
+  {
+    "id": 21261,
+    "name": "Соль с добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 21263,
+    "name": "Желирующие продукты",
+    "hasChildren": false
+  },
+  {
+    "id": 21285,
+    "name": "Сорбет, лед",
+    "hasChildren": false
+  },
+  {
+    "id": 21325,
+    "name": "Сыры творожные",
+    "hasChildren": false
+  },
+  {
+    "id": 21403,
+    "name": "Маасдам нарезка",
+    "hasChildren": false
+  },
+  {
+    "id": 21483,
+    "name": "Вишневый",
+    "hasChildren": false
+  },
+  {
+    "id": 21529,
+    "name": "Кондитерские принадлежности",
+    "hasChildren": false
+  },
+  {
+    "id": 21558,
+    "name": "Детская бумага, салфетки",
+    "hasChildren": false
+  },
+  {
+    "id": 21575,
+    "name": "Эко-средства",
+    "hasChildren": false
+  },
+  {
+    "id": 21632,
+    "name": "Напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 21933,
+    "name": "Сорбет, лед",
+    "hasChildren": false
+  },
+  {
+    "id": 21962,
+    "name": "Кешью",
+    "hasChildren": false
+  },
+  {
+    "id": 22287,
+    "name": "Полуфабрикаты охлажденные из мяса",
+    "hasChildren": false
+  },
+  {
+    "id": 22319,
+    "name": "Листовой вкусовой",
+    "hasChildren": false
+  },
+  {
+    "id": 22547,
+    "name": "Плодово-ягодное",
+    "hasChildren": false
+  },
+  {
+    "id": 22618,
+    "name": "Безалкогольное",
+    "hasChildren": false
+  },
+  {
+    "id": 22913,
+    "name": "Средства для губ",
+    "hasChildren": false
+  },
+  {
+    "id": 22929,
+    "name": "Ватные диски, палочки",
+    "hasChildren": false
+  },
+  {
+    "id": 22942,
+    "name": "Кассеты, лезвия",
+    "hasChildren": false
+  },
+  {
+    "id": 22945,
+    "name": "Урологические товары",
+    "hasChildren": false
+  },
+  {
+    "id": 22979,
+    "name": "Солнцезащитные средства",
+    "hasChildren": false
+  },
+  {
+    "id": 23276,
+    "name": "Киви",
+    "hasChildren": false
+  },
+  {
+    "id": 23884,
+    "name": "Лакомства",
+    "hasChildren": false
+  },
+  {
+    "id": 23888,
+    "name": "Лакомства",
+    "hasChildren": false
+  },
+  {
+    "id": 24000,
+    "name": "Мелкие",
+    "hasChildren": false
+  },
+  {
+    "id": 24005,
+    "name": "Кукурузные палочки",
+    "hasChildren": false
+  },
+  {
+    "id": 24288,
+    "name": "Сухофрукты и смеси весовые",
+    "hasChildren": false
+  },
+  {
+    "id": 24341,
+    "name": "Прочие сухофрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 24437,
+    "name": "Мороженое",
+    "hasChildren": false
+  },
+  {
+    "id": 24444,
+    "name": "Масло, спред",
+    "hasChildren": false
+  },
+  {
+    "id": 24461,
+    "name": "Сосиски, сардельки",
+    "hasChildren": false
+  },
+  {
+    "id": 24469,
+    "name": "Овощи, грибы",
+    "hasChildren": false
+  },
+  {
+    "id": 24479,
+    "name": "Для выпечки и декора",
+    "hasChildren": false
+  },
+  {
+    "id": 24497,
+    "name": "Одноразовая посуда, салфетки",
+    "hasChildren": false
+  },
+  {
+    "id": 24644,
+    "name": "Ягоды",
+    "hasChildren": false
+  },
+  {
+    "id": 24716,
+    "name": "Консервация",
+    "hasChildren": false
+  },
+  {
+    "id": 24840,
+    "name": "Товары для копчения",
+    "hasChildren": false
+  },
+  {
+    "id": 24902,
+    "name": "Вермут, ликеры, аперитивы",
+    "hasChildren": false
+  },
+  {
+    "id": 24919,
+    "name": "Салфетки, скатерти",
+    "hasChildren": false
+  },
+  {
+    "id": 24978,
+    "name": "Безлактозное и ЗОЖ",
+    "hasChildren": false
+  },
+  {
+    "id": 30,
+    "name": "Отруби",
+    "hasChildren": false
+  },
+  {
+    "id": 148,
+    "name": "Капуста",
+    "hasChildren": false
+  },
+  {
+    "id": 618,
+    "name": "Травяной в пакетиках",
+    "hasChildren": false
+  },
+  {
+    "id": 746,
+    "name": "Продукты для декорирования",
+    "hasChildren": false
+  },
+  {
+    "id": 881,
+    "name": "Томатный",
+    "hasChildren": false
+  },
+  {
+    "id": 1084,
+    "name": "Мешки, контейнеры для мусора",
+    "hasChildren": false
+  },
+  {
+    "id": 1089,
+    "name": "Чистящие порошки",
+    "hasChildren": false
+  },
+  {
+    "id": 1228,
+    "name": "Сельдь",
+    "hasChildren": false
+  },
+  {
+    "id": 1464,
+    "name": "Сушилки, аксессуары для стирки",
+    "hasChildren": false
+  },
+  {
+    "id": 1846,
+    "name": "Весы кухонные",
+    "hasChildren": false
+  },
+  {
+    "id": 13653,
+    "name": "Скумбрия",
+    "hasChildren": false
+  },
+  {
+    "id": 16963,
+    "name": "Виноград",
+    "hasChildren": false
+  },
+  {
+    "id": 17315,
+    "name": "Шоколад без сахара",
+    "hasChildren": false
+  },
+  {
+    "id": 17425,
+    "name": "Мешки, контейнеры для мусора",
+    "hasChildren": false
+  },
+  {
+    "id": 18081,
+    "name": "Газеты, журналы",
+    "hasChildren": false
+  },
+  {
+    "id": 18236,
+    "name": "Яйцо перепелиное",
+    "hasChildren": false
+  },
+  {
+    "id": 18308,
+    "name": "Орехи и сухофрукты в глазури",
+    "hasChildren": false
+  },
+  {
+    "id": 18558,
+    "name": "Горячего копчения",
+    "hasChildren": false
+  },
+  {
+    "id": 18824,
+    "name": "Мыло хозяйственное",
+    "hasChildren": false
+  },
+  {
+    "id": 19402,
+    "name": "Функциональные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 19507,
+    "name": "Зубные пасты, ополаскиватели",
+    "hasChildren": false
+  },
+  {
+    "id": 19536,
+    "name": "Мягкие игрушки",
+    "hasChildren": false
+  },
+  {
+    "id": 20769,
+    "name": "Кексы, пончики",
+    "hasChildren": false
+  },
+  {
+    "id": 20896,
+    "name": "Смеси для вторых блюд",
+    "hasChildren": false
+  },
+  {
+    "id": 20989,
+    "name": "Средства индивидуальной защиты",
+    "hasChildren": false
+  },
+  {
+    "id": 21135,
+    "name": "Фруктовое желе",
+    "hasChildren": false
+  },
+  {
+    "id": 21158,
+    "name": "Йогурты ложковые от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 21286,
+    "name": "Полезное мороженое",
+    "hasChildren": false
+  },
+  {
+    "id": 21423,
+    "name": "Миксы из орехов и сухофруктов",
+    "hasChildren": false
+  },
+  {
+    "id": 21434,
+    "name": "Суфле, зефир, пастила на развес",
+    "hasChildren": false
+  },
+  {
+    "id": 21441,
+    "name": "Печенье большая упаковка",
+    "hasChildren": false
+  },
+  {
+    "id": 21650,
+    "name": "Сумки хозяйственные, пакеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21934,
+    "name": "Полезное мороженое",
+    "hasChildren": false
+  },
+  {
+    "id": 22288,
+    "name": "Фарш",
+    "hasChildren": false
+  },
+  {
+    "id": 22371,
+    "name": "Средства индивидуальной защиты",
+    "hasChildren": false
+  },
+  {
+    "id": 22529,
+    "name": "Фермерские сыры",
+    "hasChildren": false
+  },
+  {
+    "id": 22548,
+    "name": "Безалкогольное",
+    "hasChildren": false
+  },
+  {
+    "id": 22943,
+    "name": "Бритвы, станки",
+    "hasChildren": false
+  },
+  {
+    "id": 22960,
+    "name": "Прочая фармацевтика",
+    "hasChildren": false
+  },
+  {
+    "id": 23961,
+    "name": "Блюда, салатники, миски",
+    "hasChildren": false
+  },
+  {
+    "id": 24001,
+    "name": "Гнёзда",
+    "hasChildren": false
+  },
+  {
+    "id": 24286,
+    "name": "Орехи весовые",
+    "hasChildren": false
+  },
+  {
+    "id": 24291,
+    "name": "Бездрожжевой, без глютена",
+    "hasChildren": false
+  },
+  {
+    "id": 24331,
+    "name": "Бездрожжевой, без глютена",
+    "hasChildren": false
+  },
+  {
+    "id": 24346,
+    "name": "Сухофрукты и смеси сухофруктов весовые",
+    "hasChildren": false
+  },
+  {
+    "id": 24368,
+    "name": "Орехи весовые",
+    "hasChildren": false
+  },
+  {
+    "id": 24445,
+    "name": "Яйца",
+    "hasChildren": false
+  },
+  {
+    "id": 24462,
+    "name": "Паштет, холодец, сало",
+    "hasChildren": false
+  },
+  {
+    "id": 24470,
+    "name": "Ягоды, фрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 24480,
+    "name": "Чай, кофе, какао",
+    "hasChildren": false
+  },
+  {
+    "id": 24498,
+    "name": "Техника, аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24506,
+    "name": "Личная гигиена",
+    "hasChildren": false
+  },
+  {
+    "id": 24532,
+    "name": "Товары для шашлыка и барбекю",
+    "hasChildren": false
+  },
+  {
+    "id": 24645,
+    "name": "Авокадо",
+    "hasChildren": false
+  },
+  {
+    "id": 24675,
+    "name": "Стейки",
+    "hasChildren": false
+  },
+  {
+    "id": 24676,
+    "name": "Стейки",
+    "hasChildren": false
+  },
+  {
+    "id": 24744,
+    "name": "Аксессуары, аптека, контрацепция",
+    "hasChildren": false
+  },
+  {
+    "id": 24780,
+    "name": "Кухни мира",
+    "hasChildren": false
+  },
+  {
+    "id": 24830,
+    "name": "Термосы, посуда",
+    "hasChildren": false
+  },
+  {
+    "id": 24841,
+    "name": "Одноразовая посуда",
+    "hasChildren": false
+  },
+  {
+    "id": 24859,
+    "name": "Блюда, салатники, миски",
+    "hasChildren": false
+  },
+  {
+    "id": 616,
+    "name": "Травяной листовой",
+    "hasChildren": false
+  },
+  {
+    "id": 882,
+    "name": "Ананасовый",
+    "hasChildren": false
+  },
+  {
+    "id": 1226,
+    "name": "Печень, икра",
+    "hasChildren": false
+  },
+  {
+    "id": 1454,
+    "name": "Другая кухонная утварь",
+    "hasChildren": false
+  },
+  {
+    "id": 13608,
+    "name": "Продукты для завтрака",
+    "hasChildren": false
+  },
+  {
+    "id": 13654,
+    "name": "Тунец",
+    "hasChildren": false
+  },
+  {
+    "id": 17376,
+    "name": "Бедро куриное",
+    "hasChildren": false
+  },
+  {
+    "id": 18082,
+    "name": "Раскраски, активити, комиксы",
+    "hasChildren": false
+  },
+  {
+    "id": 18305,
+    "name": "Морковь",
+    "hasChildren": false
+  },
+  {
+    "id": 18728,
+    "name": "Авокадо",
+    "hasChildren": false
+  },
+  {
+    "id": 18822,
+    "name": "Для стирки детского белья",
+    "hasChildren": false
+  },
+  {
+    "id": 19415,
+    "name": "Другое масло",
+    "hasChildren": false
+  },
+  {
+    "id": 19472,
+    "name": "Йогурты питьевые до 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 19510,
+    "name": "Туалетная бумага, салфетки, палочки",
+    "hasChildren": false
+  },
+  {
+    "id": 20760,
+    "name": "Булочки",
+    "hasChildren": false
+  },
+  {
+    "id": 20781,
+    "name": "Рустикальный",
+    "hasChildren": false
+  },
+  {
+    "id": 20790,
+    "name": "Замороженная выпечка",
+    "hasChildren": false
+  },
+  {
+    "id": 20897,
+    "name": "Универсальные приправы",
+    "hasChildren": false
+  },
+  {
+    "id": 21015,
+    "name": "Миксы из орехов и сухофруктов",
+    "hasChildren": false
+  },
+  {
+    "id": 21137,
+    "name": "Полезные десерты",
+    "hasChildren": false
+  },
+  {
+    "id": 21255,
+    "name": "Другие крупы",
+    "hasChildren": false
+  },
+  {
+    "id": 21289,
+    "name": "Наборы для девочек",
+    "hasChildren": false
+  },
+  {
+    "id": 21369,
+    "name": "Брелоки",
+    "hasChildren": false
+  },
+  {
+    "id": 21404,
+    "name": "Сыры с добавками",
+    "hasChildren": false
+  },
+  {
+    "id": 21431,
+    "name": "Конфеты без сахара",
+    "hasChildren": false
+  },
+  {
+    "id": 21498,
+    "name": "Сезонная продукция",
+    "hasChildren": false
+  },
+  {
+    "id": 21559,
+    "name": "Блоки для унитаза",
+    "hasChildren": false
+  },
+  {
+    "id": 21618,
+    "name": "Пледы",
+    "hasChildren": false
+  },
+  {
+    "id": 21623,
+    "name": "Ящики, стремянки, стеллажи",
+    "hasChildren": false
+  },
+  {
+    "id": 22289,
+    "name": "Субпродукты",
+    "hasChildren": false
+  },
+  {
+    "id": 22327,
+    "name": "Лазанья",
+    "hasChildren": false
+  },
+  {
+    "id": 22372,
+    "name": "Ящики, стремянки, стеллажи",
+    "hasChildren": false
+  },
+  {
+    "id": 23857,
+    "name": "Гарниры",
+    "hasChildren": false
+  },
+  {
+    "id": 24294,
+    "name": "Пицца",
+    "hasChildren": false
+  },
+  {
+    "id": 24414,
+    "name": "Напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 24446,
+    "name": "Растительные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 24471,
+    "name": "Пельмени, вареники",
+    "hasChildren": false
+  },
+  {
+    "id": 24481,
+    "name": "Сиропы, топпинги, сгущенка",
+    "hasChildren": false
+  },
+  {
+    "id": 24507,
+    "name": "Бумажная и ватная продукция",
+    "hasChildren": false
+  },
+  {
+    "id": 24533,
+    "name": "Сумки, чемоданы, аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24646,
+    "name": "Киви",
+    "hasChildren": false
+  },
+  {
+    "id": 24904,
+    "name": "Сидры, медовуха, коктейли",
+    "hasChildren": false
+  },
+  {
+    "id": 372,
+    "name": "Смеси круп, гарниры",
+    "hasChildren": false
+  },
+  {
+    "id": 902,
+    "name": "Пряная зелень",
+    "hasChildren": false
+  },
+  {
+    "id": 13655,
+    "name": "Шпроты",
+    "hasChildren": false
+  },
+  {
+    "id": 18304,
+    "name": "Свекла",
+    "hasChildren": false
+  },
+  {
+    "id": 18579,
+    "name": "Для прочистки труб",
+    "hasChildren": false
+  },
+  {
+    "id": 18685,
+    "name": "Прочий куриный разруб",
+    "hasChildren": false
+  },
+  {
+    "id": 18825,
+    "name": "Аксессуары для стирки",
+    "hasChildren": false
+  },
+  {
+    "id": 20291,
+    "name": "Миксы из орехов и сухофруктов",
+    "hasChildren": false
+  },
+  {
+    "id": 20761,
+    "name": "Лаваш, лепешки",
+    "hasChildren": false
+  },
+  {
+    "id": 20782,
+    "name": "Булочки",
+    "hasChildren": false
+  },
+  {
+    "id": 20898,
+    "name": "Концентраты, бульоны, супы",
+    "hasChildren": false
+  },
+  {
+    "id": 20993,
+    "name": "Гранат",
+    "hasChildren": false
+  },
+  {
+    "id": 21159,
+    "name": "Йогурты питьевые от 3 лет",
+    "hasChildren": false
+  },
+  {
+    "id": 21405,
+    "name": "Сыры Healthy food",
+    "hasChildren": false
+  },
+  {
+    "id": 21484,
+    "name": "Грейпфрутовый",
+    "hasChildren": false
+  },
+  {
+    "id": 21531,
+    "name": "Спички, зажигалки",
+    "hasChildren": false
+  },
+  {
+    "id": 21604,
+    "name": "Календари",
+    "hasChildren": false
+  },
+  {
+    "id": 21619,
+    "name": "Декоративные подушки, наволочки",
+    "hasChildren": false
+  },
+  {
+    "id": 21639,
+    "name": "Яйца",
+    "hasChildren": false
+  },
+  {
+    "id": 21965,
+    "name": "Миксы из орехов и сухофруктов",
+    "hasChildren": false
+  },
+  {
+    "id": 22125,
+    "name": "Защита от солнца",
+    "hasChildren": false
+  },
+  {
+    "id": 22320,
+    "name": "Чай в стиках",
+    "hasChildren": false
+  },
+  {
+    "id": 23794,
+    "name": "Собственное производство",
+    "hasChildren": false
+  },
+  {
+    "id": 23965,
+    "name": "Столовые аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24002,
+    "name": "Фигурные",
+    "hasChildren": false
+  },
+  {
+    "id": 24295,
+    "name": "Торты, пирожные",
+    "hasChildren": false
+  },
+  {
+    "id": 24378,
+    "name": "Термосы, посуда",
+    "hasChildren": false
+  },
+  {
+    "id": 24472,
+    "name": "Мороженое",
+    "hasChildren": false
+  },
+  {
+    "id": 24482,
+    "name": "Варенье, мед, пасты",
+    "hasChildren": false
+  },
+  {
+    "id": 24483,
+    "name": "Консервация",
+    "hasChildren": false
+  },
+  {
+    "id": 24508,
+    "name": "Аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24534,
+    "name": "Автотовары",
+    "hasChildren": false
+  },
+  {
+    "id": 24861,
+    "name": "Столовые аксессуары",
+    "hasChildren": false
+  },
+  {
+    "id": 24905,
+    "name": "Пиво",
+    "hasChildren": false
+  },
+  {
+    "id": 253,
+    "name": "Другие сорта чая",
+    "hasChildren": false
+  },
+  {
+    "id": 663,
+    "name": "Индейка",
+    "hasChildren": true
+  },
+  {
+    "id": 901,
+    "name": "Микрозелень",
+    "hasChildren": false
+  },
+  {
+    "id": 1088,
+    "name": "Для ковров, мебели",
+    "hasChildren": false
+  },
+  {
+    "id": 18293,
+    "name": "Экзотические фрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 18300,
+    "name": "Лук репчатый",
+    "hasChildren": false
+  },
+  {
+    "id": 18318,
+    "name": "Рыбные паштеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21160,
+    "name": "Биолакты",
+    "hasChildren": false
+  },
+  {
+    "id": 21227,
+    "name": "Прочие консервы",
+    "hasChildren": false
+  },
+  {
+    "id": 21279,
+    "name": "Другая выпечка",
+    "hasChildren": false
+  },
+  {
+    "id": 21485,
+    "name": "Виноградный",
+    "hasChildren": false
+  },
+  {
+    "id": 24003,
+    "name": "Лапша",
+    "hasChildren": false
+  },
+  {
+    "id": 24296,
+    "name": "Печенье, сухари, вафли",
+    "hasChildren": false
+  },
+  {
+    "id": 24484,
+    "name": "Снеки, орехи, сухофрукты",
+    "hasChildren": false
+  },
+  {
+    "id": 24552,
+    "name": "Сумки, чемоданы",
+    "hasChildren": false
+  },
+  {
+    "id": 24906,
+    "name": "Безалкогольные напитки",
+    "hasChildren": false
+  },
+  {
+    "id": 908,
+    "name": "Бананы",
+    "hasChildren": false
+  },
+  {
+    "id": 1225,
+    "name": "Морепродукты",
+    "hasChildren": false
+  },
+  {
+    "id": 18266,
+    "name": "Кочанные салаты",
+    "hasChildren": false
+  },
+  {
+    "id": 18301,
+    "name": "Чеснок",
+    "hasChildren": false
+  },
+  {
+    "id": 19471,
+    "name": "Кефир, ряженка",
+    "hasChildren": false
+  },
+  {
+    "id": 20292,
+    "name": "Персиковый",
+    "hasChildren": false
+  },
+  {
+    "id": 21229,
+    "name": "Паштеты",
+    "hasChildren": false
+  },
+  {
+    "id": 21290,
+    "name": "Наборы для исследований, творчества",
+    "hasChildren": false
+  },
+  {
+    "id": 24004,
+    "name": "Прочие",
+    "hasChildren": false
+  },
+  {
+    "id": 662,
+    "name": "Субпродукты",
+    "hasChildren": false
+  },
+  {
+    "id": 18265,
+    "name": "Салаты в упаковках",
+    "hasChildren": false
+  },
+  {
+    "id": 18306,
+    "name": "Редис",
+    "hasChildren": false
+  },
+  {
+    "id": 19512,
+    "name": "Средства для беременных и комящих",
+    "hasChildren": false
+  },
+  {
+    "id": 19537,
+    "name": "Слаймы, игры антистресс",
+    "hasChildren": false
+  },
+  {
+    "id": 21642,
+    "name": "Соки холодного хранения, смузи",
+    "hasChildren": false
+  },
+  {
+    "id": 24061,
+    "name": "Молочные коктейли",
+    "hasChildren": false
+  },
+  {
+    "id": 903,
+    "name": "Салаты в горшочках",
+    "hasChildren": false
+  },
+  {
+    "id": 19540,
+    "name": "Настольные игры, пазлы",
+    "hasChildren": false
+  },
+  {
+    "id": 147,
+    "name": "Другие овощи",
+    "hasChildren": false
+  },
+  {
+    "id": 19541,
+    "name": "Летние игры, игрушки",
+    "hasChildren": false
+  },
+  {
+    "id": 20992,
+    "name": "Для быстрого приготовления",
+    "hasChildren": false
+  },
+  {
+    "id": 18288,
+    "name": "Персики, нектарины",
+    "hasChildren": false
+  },
+  {
+    "id": 18289,
+    "name": "Сливы, алыча",
+    "hasChildren": false
+  },
+  {
+    "id": 18684,
+    "name": "Тушка/разруб индейки",
+    "hasChildren": false
+  }
+]

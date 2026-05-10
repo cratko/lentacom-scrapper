@@ -1,0 +1,2704 @@
+[
+  {
+    "id": 11230,
+    "name": "Бананы, весовые",
+    "brand": "",
+    "slug": "banany-ves",
+    "prices": {
+      "price": 14999,
+      "priceRegular": 14999
+    },
+    "images": [
+      {
+        "id": 11230,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11230/c9da385d-3cf5-4222-98e4-602931daf5e4.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11230/c9da385d-3cf5-4222-98e4-602931daf5e4.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11230/c9da385d-3cf5-4222-98e4-602931daf5e4.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.9,
+      "votes": 94241
+    },
+    "url": "https://lenta.com/product/banany-ves-11230/"
+  },
+  {
+    "id": 94429,
+    "name": "Лимоны, весовые",
+    "brand": "",
+    "slug": "limony-ves",
+    "prices": {
+      "price": 5200,
+      "priceRegular": 5200
+    },
+    "images": [
+      {
+        "id": 94429,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/94429/b6a3716a-44a9-43d5-9417-2171bf0661c1.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/94429/b6a3716a-44a9-43d5-9417-2171bf0661c1.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/94429/b6a3716a-44a9-43d5-9417-2171bf0661c1.png",
+        "small": ""
+      },
+      {
+        "id": 94429,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/94429/bc845a90-75f8-4ef7-bca6-467155408cc4.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/94429/bc845a90-75f8-4ef7-bca6-467155408cc4.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/94429/bc845a90-75f8-4ef7-bca6-467155408cc4.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 12861
+    },
+    "url": "https://lenta.com/product/limony-ves-94429/"
+  },
+  {
+    "id": 11225,
+    "name": "Апельсины, весовые",
+    "brand": "",
+    "slug": "apelsiny-ves",
+    "prices": {
+      "price": 5599,
+      "priceRegular": 5599
+    },
+    "images": [
+      {
+        "id": 11225,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11225/3692ad93-75e1-4f52-b7f2-6c37dea61525.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11225/3692ad93-75e1-4f52-b7f2-6c37dea61525.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11225/3692ad93-75e1-4f52-b7f2-6c37dea61525.png",
+        "small": ""
+      },
+      {
+        "id": 11225,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11225/2376c68a-51aa-4b1c-a018-3171d1de636a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11225/2376c68a-51aa-4b1c-a018-3171d1de636a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11225/2376c68a-51aa-4b1c-a018-3171d1de636a.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 13394
+    },
+    "url": "https://lenta.com/product/apelsiny-ves-11225/"
+  },
+  {
+    "id": 305270,
+    "name": "Яблоки Гала, весовые",
+    "brand": "",
+    "slug": "yabloki-gala-ves-1kg",
+    "prices": {
+      "price": 12599,
+      "priceRegular": 12599
+    },
+    "images": [
+      {
+        "id": 305270,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/305270/a6114947-66d6-4f40-ab00-17e21f4fdb26.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/305270/a6114947-66d6-4f40-ab00-17e21f4fdb26.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/305270/a6114947-66d6-4f40-ab00-17e21f4fdb26.png",
+        "small": ""
+      },
+      {
+        "id": 305270,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/305270/f04ad403-8e7c-4111-a5f1-18743100edf2.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/305270/f04ad403-8e7c-4111-a5f1-18743100edf2.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/305270/f04ad403-8e7c-4111-a5f1-18743100edf2.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 6727
+    },
+    "url": "https://lenta.com/product/yabloki-gala-ves-1kg-305270/"
+  },
+  {
+    "id": 19377,
+    "name": "Киви, весовое",
+    "brand": "",
+    "slug": "kivi-ves",
+    "prices": {
+      "price": 10000,
+      "priceRegular": 10000
+    },
+    "images": [
+      {
+        "id": 19377,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/19377/catalog-image/5507a595-99d7-4bd0-8de6-b871a9a096e4.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/19377/catalog-image/5507a595-99d7-4bd0-8de6-b871a9a096e4.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/19377/catalog-image/5507a595-99d7-4bd0-8de6-b871a9a096e4.png",
+        "small": ""
+      },
+      {
+        "id": 19377,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/19377/catalog-image/b79d4493-034e-4d33-b453-792436e7d1cc.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/19377/catalog-image/b79d4493-034e-4d33-b453-792436e7d1cc.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/19377/catalog-image/b79d4493-034e-4d33-b453-792436e7d1cc.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 5764
+    },
+    "url": "https://lenta.com/product/kivi-ves-19377/"
+  },
+  {
+    "id": 44185,
+    "name": "Груши Конференц, весовые",
+    "brand": "",
+    "slug": "grusha-konferenc-ves",
+    "prices": {
+      "price": 20999,
+      "priceRegular": 20999
+    },
+    "images": [
+      {
+        "id": 44185,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/44185/77c92a25-5311-4e42-8236-85e74e2c4f9b.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/44185/77c92a25-5311-4e42-8236-85e74e2c4f9b.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/44185/77c92a25-5311-4e42-8236-85e74e2c4f9b.png",
+        "small": ""
+      },
+      {
+        "id": 44185,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/44185/13134f49-8763-4677-a49f-54267b5eccdd.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/44185/13134f49-8763-4677-a49f-54267b5eccdd.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/44185/13134f49-8763-4677-a49f-54267b5eccdd.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 3538
+    },
+    "url": "https://lenta.com/product/grusha-konferenc-ves-44185/"
+  },
+  {
+    "id": 722872,
+    "name": "Мандарины Надоркотт, весовые",
+    "brand": "",
+    "slug": "mandariny-nadorkott-ves",
+    "prices": {
+      "price": 17999,
+      "priceRegular": 19999
+    },
+    "images": [
+      {
+        "id": 722872,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/722872/b0c044e6-1077-4abc-95b0-58f3e192f2c6.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/722872/b0c044e6-1077-4abc-95b0-58f3e192f2c6.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/722872/b0c044e6-1077-4abc-95b0-58f3e192f2c6.png",
+        "small": ""
+      },
+      {
+        "id": 722872,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/722872/f77225d4-4db8-41cd-8acc-2fd4a7b1a74a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/722872/f77225d4-4db8-41cd-8acc-2fd4a7b1a74a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/722872/f77225d4-4db8-41cd-8acc-2fd4a7b1a74a.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 4010
+    },
+    "url": "https://lenta.com/product/mandariny-nadorkott-ves-722872/"
+  },
+  {
+    "id": 68115,
+    "name": "Яблоки Гольден, весовые",
+    "brand": "",
+    "slug": "yabloki-golden-ves-1kg",
+    "prices": {
+      "price": 12599,
+      "priceRegular": 12599
+    },
+    "images": [
+      {
+        "id": 68115,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/68115/7869aee3-193b-43f4-942b-fff8e1b8bdfb.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/68115/7869aee3-193b-43f4-942b-fff8e1b8bdfb.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/68115/7869aee3-193b-43f4-942b-fff8e1b8bdfb.png",
+        "small": ""
+      },
+      {
+        "id": 68115,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/68115/42a9a87e-8462-4872-aac5-a4f8b5314eab.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/68115/42a9a87e-8462-4872-aac5-a4f8b5314eab.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/68115/42a9a87e-8462-4872-aac5-a4f8b5314eab.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 5018
+    },
+    "url": "https://lenta.com/product/yabloki-golden-ves-1kg-68115/"
+  },
+  {
+    "id": 111129,
+    "name": "Яблоки Гренни Смит, весовые",
+    "brand": "",
+    "slug": "yabloki-grenni-smit-ves-1kg",
+    "prices": {
+      "price": 12599,
+      "priceRegular": 12599
+    },
+    "images": [
+      {
+        "id": 111129,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/111129/45bed20c-9d0c-4312-af9b-7c13feea5a6f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/111129/45bed20c-9d0c-4312-af9b-7c13feea5a6f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/111129/45bed20c-9d0c-4312-af9b-7c13feea5a6f.png",
+        "small": ""
+      },
+      {
+        "id": 111129,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/111129/5d9b9c0d-71c5-45de-9e9b-f3de1d565198.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/111129/5d9b9c0d-71c5-45de-9e9b-f3de1d565198.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/111129/5d9b9c0d-71c5-45de-9e9b-f3de1d565198.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 3379
+    },
+    "url": "https://lenta.com/product/yabloki-grenni-smit-ves-1kg-111129/"
+  },
+  {
+    "id": 685234,
+    "name": "Виноград Киш-миш зеленый, весовой",
+    "brand": "",
+    "slug": "vinograd-kish-mish-zelenyjj-ves",
+    "prices": {
+      "price": 12000,
+      "priceRegular": 15000
+    },
+    "images": [
+      {
+        "id": 685234,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/685234/363ca785-2bf4-4d14-8b9c-b69fe1eaafff.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/685234/363ca785-2bf4-4d14-8b9c-b69fe1eaafff.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/685234/363ca785-2bf4-4d14-8b9c-b69fe1eaafff.png",
+        "small": ""
+      },
+      {
+        "id": 685234,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/685234/541ab2a2-1039-4a42-bb71-9e5bfb01a669.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/685234/541ab2a2-1039-4a42-bb71-9e5bfb01a669.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/685234/541ab2a2-1039-4a42-bb71-9e5bfb01a669.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 1329
+    },
+    "url": "https://lenta.com/product/vinograd-kish-mish-zelenyjj-ves-685234/"
+  },
+  {
+    "id": 422721,
+    "name": "Груши Аббат, весовые",
+    "brand": "",
+    "slug": "grusha-abbat-ves",
+    "prices": {
+      "price": 9000,
+      "priceRegular": 11000
+    },
+    "images": [
+      {
+        "id": 422721,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/422721/f90d5a19-85e0-4fb2-b125-f9a2fda4c3fc.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/422721/f90d5a19-85e0-4fb2-b125-f9a2fda4c3fc.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/422721/f90d5a19-85e0-4fb2-b125-f9a2fda4c3fc.png",
+        "small": ""
+      },
+      {
+        "id": 422721,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/422721/2bb89e66-071b-4dc7-82ec-85acb2b339e8.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/422721/2bb89e66-071b-4dc7-82ec-85acb2b339e8.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/422721/2bb89e66-071b-4dc7-82ec-85acb2b339e8.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 650
+    },
+    "url": "https://lenta.com/product/grusha-abbat-ves-422721/"
+  },
+  {
+    "id": 904350,
+    "name": "Папайя Азия, шт",
+    "brand": "",
+    "slug": "papajjya-aziya-1-sht",
+    "prices": {
+      "price": 69999,
+      "priceRegular": 69999
+    },
+    "images": [],
+    "rating": {
+      "rate": 0,
+      "votes": 0
+    },
+    "url": "https://lenta.com/product/papajjya-aziya-1-sht-904350/"
+  },
+  {
+    "id": 770954,
+    "name": "Авокадо ЛЕНТА FRESH Хасс ready to eat, 2шт",
+    "brand": "",
+    "slug": "avokado-hass-ready-to-eat-2sht",
+    "prices": {
+      "price": 17999,
+      "priceRegular": 27999
+    },
+    "images": [
+      {
+        "id": 770954,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770954/catalog-image/ff320353-670a-44b0-903b-fc392b309de2.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770954/catalog-image/ff320353-670a-44b0-903b-fc392b309de2.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770954/catalog-image/ff320353-670a-44b0-903b-fc392b309de2.png",
+        "small": ""
+      },
+      {
+        "id": 770954,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770954/catalog-image/40c3bebd-d179-4899-9060-3509ea919fb6.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770954/catalog-image/40c3bebd-d179-4899-9060-3509ea919fb6.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770954/catalog-image/40c3bebd-d179-4899-9060-3509ea919fb6.png",
+        "small": ""
+      },
+      {
+        "id": 770954,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770954/catalog-image/89cb4360-e7ce-4928-a97e-1f64e49f49d6.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770954/catalog-image/89cb4360-e7ce-4928-a97e-1f64e49f49d6.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770954/catalog-image/89cb4360-e7ce-4928-a97e-1f64e49f49d6.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 2092
+    },
+    "url": "https://lenta.com/product/avokado-hass-ready-to-eat-2sht-770954/"
+  },
+  {
+    "id": 606622,
+    "name": "Мандарины Муркотт, весовые",
+    "brand": "",
+    "slug": "mandariny-murkott-ves",
+    "prices": {
+      "price": 12599,
+      "priceRegular": 12599
+    },
+    "images": [
+      {
+        "id": 606622,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/606622/56811c1e-4fd5-4b4d-be93-9a3e1084385d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/606622/56811c1e-4fd5-4b4d-be93-9a3e1084385d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/606622/56811c1e-4fd5-4b4d-be93-9a3e1084385d.png",
+        "small": ""
+      },
+      {
+        "id": 606622,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/606622/2192a965-a989-40db-a04f-e6f9bbbedfd9.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/606622/2192a965-a989-40db-a04f-e6f9bbbedfd9.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/606622/2192a965-a989-40db-a04f-e6f9bbbedfd9.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 4851
+    },
+    "url": "https://lenta.com/product/mandariny-murkott-ves-606622/"
+  },
+  {
+    "id": 48419,
+    "name": "Апельсины красные, с красной мякотью, весовые",
+    "brand": "",
+    "slug": "apelsiny-krasnye-s-krasnojj-myak-ves-1-kg",
+    "prices": {
+      "price": 12000,
+      "priceRegular": 12000
+    },
+    "images": [
+      {
+        "id": 48419,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/48419/3299d9e8-484f-4e0d-b531-774080a1cff0.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/48419/3299d9e8-484f-4e0d-b531-774080a1cff0.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/48419/3299d9e8-484f-4e0d-b531-774080a1cff0.png",
+        "small": ""
+      },
+      {
+        "id": 48419,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/48419/69c016bf-0d61-4b51-86a7-0fbdc71f362e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/48419/69c016bf-0d61-4b51-86a7-0fbdc71f362e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/48419/69c016bf-0d61-4b51-86a7-0fbdc71f362e.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 738
+    },
+    "url": "https://lenta.com/product/apelsiny-krasnye-s-krasnojj-myak-ves-1-kg-48419/"
+  },
+  {
+    "id": 43027,
+    "name": "Яблоки Айдаред, весовые",
+    "brand": "",
+    "slug": "yabloki-ajjdared-ves",
+    "prices": {
+      "price": 11199,
+      "priceRegular": 13299
+    },
+    "images": [
+      {
+        "id": 43027,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/43027/52333567-a5b3-4560-95cc-685001af2a1c.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/43027/52333567-a5b3-4560-95cc-685001af2a1c.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/43027/52333567-a5b3-4560-95cc-685001af2a1c.png",
+        "small": ""
+      },
+      {
+        "id": 43027,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/43027/d4440db5-39b7-4299-88fc-58b7ea19ca85.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/43027/d4440db5-39b7-4299-88fc-58b7ea19ca85.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/43027/d4440db5-39b7-4299-88fc-58b7ea19ca85.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 3341
+    },
+    "url": "https://lenta.com/product/yabloki-ajjdared-ves-43027/"
+  },
+  {
+    "id": 611182,
+    "name": "Апельсины отборные Навел, весовые",
+    "brand": "",
+    "slug": "apelsiny-navel-otbornye-ves",
+    "prices": {
+      "price": 10499,
+      "priceRegular": 11899
+    },
+    "images": [
+      {
+        "id": 611182,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/611182/1c833148-052e-4330-a944-9409a6177b18.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/611182/1c833148-052e-4330-a944-9409a6177b18.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/611182/1c833148-052e-4330-a944-9409a6177b18.png",
+        "small": ""
+      },
+      {
+        "id": 611182,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/611182/3e3b206d-30ff-44ce-ad9e-7983e0ccf434.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/611182/3e3b206d-30ff-44ce-ad9e-7983e0ccf434.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/611182/3e3b206d-30ff-44ce-ad9e-7983e0ccf434.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 2164
+    },
+    "url": "https://lenta.com/product/apelsiny-navel-otbornye-ves-611182/"
+  },
+  {
+    "id": 11461,
+    "name": "Грейпфруты, весовые",
+    "brand": "",
+    "slug": "grejjpfruty-ves",
+    "prices": {
+      "price": 11199,
+      "priceRegular": 11199
+    },
+    "images": [
+      {
+        "id": 11461,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11461/d5c501e5-d7e5-4f92-a563-4d63c560a4a3.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11461/d5c501e5-d7e5-4f92-a563-4d63c560a4a3.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11461/d5c501e5-d7e5-4f92-a563-4d63c560a4a3.png",
+        "small": ""
+      },
+      {
+        "id": 11461,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11461/0a2147fe-0e68-43ba-902c-664ef4448c08.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11461/0a2147fe-0e68-43ba-902c-664ef4448c08.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11461/0a2147fe-0e68-43ba-902c-664ef4448c08.png",
+        "small": ""
+      },
+      {
+        "id": 11461,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11461/1d90808c-49d8-4f2b-88ef-f8d003d7d6d2.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11461/1d90808c-49d8-4f2b-88ef-f8d003d7d6d2.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11461/1d90808c-49d8-4f2b-88ef-f8d003d7d6d2.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 3005
+    },
+    "url": "https://lenta.com/product/grejjpfruty-ves-11461/"
+  },
+  {
+    "id": 54795,
+    "name": "Виноград Дамский пальчик, весовой",
+    "brand": "",
+    "slug": "vinograd-damskijj-palchik-ves",
+    "prices": {
+      "price": 20999,
+      "priceRegular": 20999
+    },
+    "images": [
+      {
+        "id": 54795,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/54795/5d448eff-c632-439e-acf2-6a8e4b2c5954.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/54795/5d448eff-c632-439e-acf2-6a8e4b2c5954.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/54795/5d448eff-c632-439e-acf2-6a8e4b2c5954.png",
+        "small": ""
+      },
+      {
+        "id": 54795,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/54795/82010b27-2bf5-401e-83c9-7c54e906a8cd.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/54795/82010b27-2bf5-401e-83c9-7c54e906a8cd.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/54795/82010b27-2bf5-401e-83c9-7c54e906a8cd.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 648
+    },
+    "url": "https://lenta.com/product/vinograd-damskijj-palchik-ves-54795/"
+  },
+  {
+    "id": 11458,
+    "name": "Мандарины, весовые",
+    "brand": "",
+    "slug": "mandariny-ves",
+    "prices": {
+      "price": 6500,
+      "priceRegular": 6500
+    },
+    "images": [
+      {
+        "id": 11458,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11458/catalog-image/692a659c-d5e1-4ca1-bd9f-50d2b78be44f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11458/catalog-image/692a659c-d5e1-4ca1-bd9f-50d2b78be44f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11458/catalog-image/692a659c-d5e1-4ca1-bd9f-50d2b78be44f.png",
+        "small": ""
+      },
+      {
+        "id": 11458,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/11458/catalog-image/4e87d02f-230c-4873-a27e-eaa1b99fbba0.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/11458/catalog-image/4e87d02f-230c-4873-a27e-eaa1b99fbba0.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/11458/catalog-image/4e87d02f-230c-4873-a27e-eaa1b99fbba0.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 13141
+    },
+    "url": "https://lenta.com/product/mandariny-ves-11458/"
+  },
+  {
+    "id": 368105,
+    "name": "Яблоки Роял Гала новый урожай, весовые",
+    "brand": "",
+    "slug": "yabloki-royal-gala-novyjj-urozhajj-ves",
+    "prices": {
+      "price": 17499,
+      "priceRegular": 17499
+    },
+    "images": [
+      {
+        "id": 368105,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/368105/b9a25c2c-5c3b-4e94-82dc-2252ec7da0f4.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/368105/b9a25c2c-5c3b-4e94-82dc-2252ec7da0f4.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/368105/b9a25c2c-5c3b-4e94-82dc-2252ec7da0f4.png",
+        "small": ""
+      },
+      {
+        "id": 368105,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/368105/3c37c3f1-f8e7-4e0c-bdeb-98b84044bc97.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/368105/3c37c3f1-f8e7-4e0c-bdeb-98b84044bc97.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/368105/3c37c3f1-f8e7-4e0c-bdeb-98b84044bc97.png",
+        "small": ""
+      },
+      {
+        "id": 368105,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/368105/60c0d8a494a4d4d8.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/368105/60c0d8a494a4d4d8.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/368105/60c0d8a494a4d4d8.png",
+        "small": ""
+      },
+      {
+        "id": 368105,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/368105/60e098b0e0e2e664.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/368105/60e098b0e0e2e664.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/368105/60e098b0e0e2e664.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 319
+    },
+    "url": "https://lenta.com/product/yabloki-royal-gala-novyjj-urozhajj-ves-368105/"
+  },
+  {
+    "id": 164979,
+    "name": "Груши Ред Бартлетт, весовые",
+    "brand": "",
+    "slug": "grusha-red-bartlett-ves",
+    "prices": {
+      "price": 11000,
+      "priceRegular": 11000
+    },
+    "images": [
+      {
+        "id": 164979,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/164979/c8373683-eb26-4a49-80ea-a277b30eceff.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/164979/c8373683-eb26-4a49-80ea-a277b30eceff.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/164979/c8373683-eb26-4a49-80ea-a277b30eceff.png",
+        "small": ""
+      },
+      {
+        "id": 164979,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/164979/c413dce2-ca89-4d33-96a5-21a7772f5e03.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/164979/c413dce2-ca89-4d33-96a5-21a7772f5e03.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/164979/c413dce2-ca89-4d33-96a5-21a7772f5e03.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 434
+    },
+    "url": "https://lenta.com/product/grusha-red-bartlett-ves-164979/"
+  },
+  {
+    "id": 770510,
+    "name": "Апельсины ЛЕНТА FRESH отборные, фасованные, весовые",
+    "brand": "",
+    "slug": "apelsiny-otbornye-fas-ves-1kg",
+    "prices": {
+      "price": 23799,
+      "priceRegular": 23799
+    },
+    "images": [
+      {
+        "id": 770510,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770510/catalog-image/f9bfa304-f894-4eb3-8f0e-ba78b789c234.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770510/catalog-image/f9bfa304-f894-4eb3-8f0e-ba78b789c234.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770510/catalog-image/f9bfa304-f894-4eb3-8f0e-ba78b789c234.png",
+        "small": ""
+      },
+      {
+        "id": 770510,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770510/catalog-image/10d11801-de16-48ce-bb97-fe33d21f08fb.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770510/catalog-image/10d11801-de16-48ce-bb97-fe33d21f08fb.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770510/catalog-image/10d11801-de16-48ce-bb97-fe33d21f08fb.png",
+        "small": ""
+      },
+      {
+        "id": 770510,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770510/catalog-image/b4272b80-ee60-4f0c-92ba-dceda3e81fb6.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770510/catalog-image/b4272b80-ee60-4f0c-92ba-dceda3e81fb6.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770510/catalog-image/b4272b80-ee60-4f0c-92ba-dceda3e81fb6.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 402
+    },
+    "url": "https://lenta.com/product/apelsiny-otbornye-fas-ves-1kg-770510/"
+  },
+  {
+    "id": 771024,
+    "name": "Авокадо ЛЕНТА FRESH Хасс, шт",
+    "brand": "",
+    "slug": "avokado-hass-1sht",
+    "prices": {
+      "price": 11999,
+      "priceRegular": 13999
+    },
+    "images": [
+      {
+        "id": 771024,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/771024/catalog-image/ced86e62-b475-4f9e-9af7-cece99cc0c84.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/771024/catalog-image/ced86e62-b475-4f9e-9af7-cece99cc0c84.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/771024/catalog-image/ced86e62-b475-4f9e-9af7-cece99cc0c84.png",
+        "small": ""
+      },
+      {
+        "id": 771024,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/771024/catalog-image/bd462e23-5f9e-4fbd-b6ac-dcbb38666d2f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/771024/catalog-image/bd462e23-5f9e-4fbd-b6ac-dcbb38666d2f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/771024/catalog-image/bd462e23-5f9e-4fbd-b6ac-dcbb38666d2f.png",
+        "small": ""
+      },
+      {
+        "id": 771024,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/771024/catalog-image/503e3a1d-5809-4935-a544-d7e9ca81d23f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/771024/catalog-image/503e3a1d-5809-4935-a544-d7e9ca81d23f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/771024/catalog-image/503e3a1d-5809-4935-a544-d7e9ca81d23f.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 1120
+    },
+    "url": "https://lenta.com/product/avokado-hass-1sht-771024/"
+  },
+  {
+    "id": 898890,
+    "name": "Манго королевское, шт",
+    "brand": "",
+    "slug": "mango-korolevskoe-avia-1sht",
+    "prices": {
+      "price": 49999,
+      "priceRegular": 89999
+    },
+    "images": [
+      {
+        "id": 898890,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/898890/catalog-image/8c6c940b-7033-455b-aa12-3f1073bdb7d6.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/898890/catalog-image/8c6c940b-7033-455b-aa12-3f1073bdb7d6.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/898890/catalog-image/8c6c940b-7033-455b-aa12-3f1073bdb7d6.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 5,
+      "votes": 1
+    },
+    "url": "https://lenta.com/product/mango-korolevskoe-avia-1sht-898890/"
+  },
+  {
+    "id": 422675,
+    "name": "Груши Форель, весовые",
+    "brand": "",
+    "slug": "grusha-forel-ves",
+    "prices": {
+      "price": 15000,
+      "priceRegular": 15000
+    },
+    "images": [
+      {
+        "id": 422675,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/422675/ef0c9159-8942-4e73-9996-a41f013778fb.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/422675/ef0c9159-8942-4e73-9996-a41f013778fb.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/422675/ef0c9159-8942-4e73-9996-a41f013778fb.png",
+        "small": ""
+      },
+      {
+        "id": 422675,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/422675/98c0ed7f-ad47-4b54-8f76-e97f81a092d9.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/422675/98c0ed7f-ad47-4b54-8f76-e97f81a092d9.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/422675/98c0ed7f-ad47-4b54-8f76-e97f81a092d9.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.6,
+      "votes": 470
+    },
+    "url": "https://lenta.com/product/grusha-forel-ves-422675/"
+  },
+  {
+    "id": 731125,
+    "name": "Яблоки Малинка, весовые",
+    "brand": "",
+    "slug": "yabloki-malinka-ves",
+    "prices": {
+      "price": 18899,
+      "priceRegular": 18899
+    },
+    "images": [
+      {
+        "id": 731125,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/731125/75dfeefa-f927-4f39-9bc7-5e46ccd88c59.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/731125/75dfeefa-f927-4f39-9bc7-5e46ccd88c59.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/731125/75dfeefa-f927-4f39-9bc7-5e46ccd88c59.png",
+        "small": ""
+      },
+      {
+        "id": 731125,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/731125/3f9cebaf-f91b-494a-89ff-5fa74a8371d9.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/731125/3f9cebaf-f91b-494a-89ff-5fa74a8371d9.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/731125/3f9cebaf-f91b-494a-89ff-5fa74a8371d9.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.6,
+      "votes": 236
+    },
+    "url": "https://lenta.com/product/yabloki-malinka-ves-731125/"
+  },
+  {
+    "id": 638739,
+    "name": "Авокадо, весовой",
+    "brand": "",
+    "slug": "avokado-ves",
+    "prices": {
+      "price": 14400,
+      "priceRegular": 14400
+    },
+    "images": [
+      {
+        "id": 638739,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/638739/a3ec5328-1c9b-43eb-b66a-184cfd447d79.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/638739/a3ec5328-1c9b-43eb-b66a-184cfd447d79.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/638739/a3ec5328-1c9b-43eb-b66a-184cfd447d79.png",
+        "small": ""
+      },
+      {
+        "id": 638739,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/638739/fea61381-b01f-4c78-bda4-addf7166b8a2.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/638739/fea61381-b01f-4c78-bda4-addf7166b8a2.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/638739/fea61381-b01f-4c78-bda4-addf7166b8a2.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 2999
+    },
+    "url": "https://lenta.com/product/avokado-ves-638739/"
+  },
+  {
+    "id": 116797,
+    "name": "Кокос молочный питьевой, шт",
+    "brand": "",
+    "slug": "kokos-pitevojj-molochnyjj-1sht",
+    "prices": {
+      "price": 37999,
+      "priceRegular": 37999
+    },
+    "images": [
+      {
+        "id": 116797,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/116797/catalog-image/389b8d4c-8246-4426-8066-2ed1871d7e06.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/116797/catalog-image/389b8d4c-8246-4426-8066-2ed1871d7e06.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/116797/catalog-image/389b8d4c-8246-4426-8066-2ed1871d7e06.png",
+        "small": ""
+      },
+      {
+        "id": 116797,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/116797/catalog-image/0106c632-7124-46d7-ad7d-2fe482208f0d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/116797/catalog-image/0106c632-7124-46d7-ad7d-2fe482208f0d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/116797/catalog-image/0106c632-7124-46d7-ad7d-2fe482208f0d.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 3.5,
+      "votes": 134
+    },
+    "url": "https://lenta.com/product/kokos-pitevojj-molochnyjj-1sht-116797/"
+  },
+  {
+    "id": 656870,
+    "name": "Питахайя красная с белой мякотью, весовая",
+    "brand": "",
+    "slug": "pitahajjya-krasnaya-s-belojj-myakotyu-ves",
+    "prices": {
+      "price": 17500,
+      "priceRegular": 26500
+    },
+    "images": [
+      {
+        "id": 656870,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/656870/6acf3a97-c0a9-439d-9b07-a16a6bd916a3.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/656870/6acf3a97-c0a9-439d-9b07-a16a6bd916a3.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/656870/6acf3a97-c0a9-439d-9b07-a16a6bd916a3.png",
+        "small": ""
+      },
+      {
+        "id": 656870,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/656870/d951ba1c-23e0-48b3-abc6-5737ec4c9789.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/656870/d951ba1c-23e0-48b3-abc6-5737ec4c9789.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/656870/d951ba1c-23e0-48b3-abc6-5737ec4c9789.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 995
+    },
+    "url": "https://lenta.com/product/pitahajjya-krasnaya-s-belojj-myakotyu-ves-656870/"
+  },
+  {
+    "id": 94430,
+    "name": "Яблоки Пинк Леди, весовые",
+    "brand": "",
+    "slug": "yabloki-pink-ledi-ves",
+    "prices": {
+      "price": 12000,
+      "priceRegular": 15000
+    },
+    "images": [
+      {
+        "id": 94430,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/94430/ab7897c3-bd56-41b0-9d0e-c31e53d02644.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/94430/ab7897c3-bd56-41b0-9d0e-c31e53d02644.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/94430/ab7897c3-bd56-41b0-9d0e-c31e53d02644.png",
+        "small": ""
+      },
+      {
+        "id": 94430,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/94430/ea19732d-aaaf-4833-8150-c7f1929b08ce.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/94430/ea19732d-aaaf-4833-8150-c7f1929b08ce.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/94430/ea19732d-aaaf-4833-8150-c7f1929b08ce.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 586
+    },
+    "url": "https://lenta.com/product/yabloki-pink-ledi-ves-94430/"
+  },
+  {
+    "id": 525353,
+    "name": "Лимоны, 2шт",
+    "brand": "",
+    "slug": "limony-2sht",
+    "prices": {
+      "price": 14999,
+      "priceRegular": 14999
+    },
+    "images": [
+      {
+        "id": 525353,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/525353/a0d7d61f-e859-41ed-8bc4-bc6c44c68291.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/525353/a0d7d61f-e859-41ed-8bc4-bc6c44c68291.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/525353/a0d7d61f-e859-41ed-8bc4-bc6c44c68291.png",
+        "small": ""
+      },
+      {
+        "id": 525353,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/525353/9e14b938-1be2-42e7-a428-7b6e87563e56.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/525353/9e14b938-1be2-42e7-a428-7b6e87563e56.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/525353/9e14b938-1be2-42e7-a428-7b6e87563e56.png",
+        "small": ""
+      },
+      {
+        "id": 525353,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/525353/7c40ad0f-8b5d-460b-8582-633b24ba93df.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/525353/7c40ad0f-8b5d-460b-8582-633b24ba93df.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/525353/7c40ad0f-8b5d-460b-8582-633b24ba93df.png",
+        "small": ""
+      },
+      {
+        "id": 525353,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/525353/342a3cf8-918b-4a6f-a00d-35df8f760de9.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/525353/342a3cf8-918b-4a6f-a00d-35df8f760de9.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/525353/342a3cf8-918b-4a6f-a00d-35df8f760de9.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 660
+    },
+    "url": "https://lenta.com/product/limony-2sht-525353/"
+  },
+  {
+    "id": 603308,
+    "name": "Маракуйя желтая, шт",
+    "brand": "",
+    "slug": "marakujjya-zheltaya-1sht",
+    "prices": {
+      "price": 14999,
+      "priceRegular": 14999
+    },
+    "images": [
+      {
+        "id": 603308,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/603308/f19a2fa2-04a5-4bf4-b40f-e14eee33eeb0.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/603308/f19a2fa2-04a5-4bf4-b40f-e14eee33eeb0.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/603308/f19a2fa2-04a5-4bf4-b40f-e14eee33eeb0.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 5,
+      "votes": 1
+    },
+    "url": "https://lenta.com/product/marakujjya-zheltaya-1sht-603308/"
+  },
+  {
+    "id": 56213,
+    "name": "Яблоки Богатырь, весовые",
+    "brand": "",
+    "slug": "yabloki-bogatyr-ves-1-kg",
+    "prices": {
+      "price": 9500,
+      "priceRegular": 11500
+    },
+    "images": [
+      {
+        "id": 56213,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/56213/f0aacdd9-3859-4226-aa5e-c06b5a194826.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/56213/f0aacdd9-3859-4226-aa5e-c06b5a194826.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/56213/f0aacdd9-3859-4226-aa5e-c06b5a194826.png",
+        "small": ""
+      },
+      {
+        "id": 56213,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/56213/dfc0c0a2-8ecf-4946-841f-af2dd1be987f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/56213/dfc0c0a2-8ecf-4946-841f-af2dd1be987f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/56213/dfc0c0a2-8ecf-4946-841f-af2dd1be987f.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.6,
+      "votes": 629
+    },
+    "url": "https://lenta.com/product/yabloki-bogatyr-ves-1-kg-56213/"
+  },
+  {
+    "id": 53007,
+    "name": "Слива круглая, весовая",
+    "brand": "",
+    "slug": "sliva-kruglaya-ves",
+    "prices": {
+      "price": 15000,
+      "priceRegular": 15000
+    },
+    "images": [
+      {
+        "id": 53007,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/53007/d012db03-8f99-434e-a5ee-e7766311de5a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/53007/d012db03-8f99-434e-a5ee-e7766311de5a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/53007/d012db03-8f99-434e-a5ee-e7766311de5a.png",
+        "small": ""
+      },
+      {
+        "id": 53007,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/53007/d780d843-42f9-4c86-b583-1ba7346b62f4.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/53007/d780d843-42f9-4c86-b583-1ba7346b62f4.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/53007/d780d843-42f9-4c86-b583-1ba7346b62f4.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.3,
+      "votes": 1138
+    },
+    "url": "https://lenta.com/product/sliva-kruglaya-ves-53007/"
+  },
+  {
+    "id": 31746,
+    "name": "Бананы бэби, весовые",
+    "brand": "",
+    "slug": "banany-bebi-ves",
+    "prices": {
+      "price": 14000,
+      "priceRegular": 14000
+    },
+    "images": [
+      {
+        "id": 31746,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/31746/d90ed1d2-bf09-45ba-87cf-dfa8ab5927ca.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/31746/d90ed1d2-bf09-45ba-87cf-dfa8ab5927ca.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/31746/d90ed1d2-bf09-45ba-87cf-dfa8ab5927ca.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.6,
+      "votes": 600
+    },
+    "url": "https://lenta.com/product/banany-bebi-ves-31746/"
+  },
+  {
+    "id": 595243,
+    "name": "Яблоки Гала, фасованные, весовые",
+    "brand": "",
+    "slug": "yabloki-gala-fas-un-ves",
+    "prices": {
+      "price": 22799,
+      "priceRegular": 22799
+    },
+    "images": [
+      {
+        "id": 595243,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595243/fbdd2e1b-12ec-4a34-be31-f41f60c64487.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595243/fbdd2e1b-12ec-4a34-be31-f41f60c64487.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595243/fbdd2e1b-12ec-4a34-be31-f41f60c64487.png",
+        "small": ""
+      },
+      {
+        "id": 595243,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595243/82f86d69-cbb8-4829-ae3f-3012ec2868ea.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595243/82f86d69-cbb8-4829-ae3f-3012ec2868ea.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595243/82f86d69-cbb8-4829-ae3f-3012ec2868ea.png",
+        "small": ""
+      },
+      {
+        "id": 595243,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595243/903be3f7-753a-4c88-b06a-264af29d6034.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595243/903be3f7-753a-4c88-b06a-264af29d6034.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595243/903be3f7-753a-4c88-b06a-264af29d6034.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 1613
+    },
+    "url": "https://lenta.com/product/yabloki-gala-fas-un-ves-595243/"
+  },
+  {
+    "id": 641465,
+    "name": "Физалис АРТФРУТ очищенный, 170г",
+    "brand": "",
+    "slug": "fizalis-ochishchennyjj-170g",
+    "prices": {
+      "price": 29999,
+      "priceRegular": 29999
+    },
+    "images": [
+      {
+        "id": 641465,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641465/catalog-image/94e3e55c-8c65-404d-a3ce-4a83b1bdc1de.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641465/catalog-image/94e3e55c-8c65-404d-a3ce-4a83b1bdc1de.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641465/catalog-image/94e3e55c-8c65-404d-a3ce-4a83b1bdc1de.png",
+        "small": ""
+      },
+      {
+        "id": 641465,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641465/84b5cfcb-5628-47f4-abda-e6dcef80c187.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641465/84b5cfcb-5628-47f4-abda-e6dcef80c187.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641465/84b5cfcb-5628-47f4-abda-e6dcef80c187.png",
+        "small": ""
+      },
+      {
+        "id": 641465,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641465/95d2cf4a-478d-40a2-8963-7fed7c3de4b1.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641465/95d2cf4a-478d-40a2-8963-7fed7c3de4b1.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641465/95d2cf4a-478d-40a2-8963-7fed7c3de4b1.png",
+        "small": ""
+      },
+      {
+        "id": 641465,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641465/6a5319e3-1773-4fc1-8bbb-38feb7111ffa.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641465/6a5319e3-1773-4fc1-8bbb-38feb7111ffa.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641465/6a5319e3-1773-4fc1-8bbb-38feb7111ffa.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.1,
+      "votes": 19
+    },
+    "url": "https://lenta.com/product/fizalis-ochishchennyjj-170g-641465/"
+  },
+  {
+    "id": 82812,
+    "name": "Яблоки Фуджи, весовые",
+    "brand": "",
+    "slug": "yabloki-fudzhi-ves",
+    "prices": {
+      "price": 20999,
+      "priceRegular": 20999
+    },
+    "images": [
+      {
+        "id": 82812,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/82812/c0208847-46f8-46c8-b8f9-d7b3bef96cea.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/82812/c0208847-46f8-46c8-b8f9-d7b3bef96cea.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/82812/c0208847-46f8-46c8-b8f9-d7b3bef96cea.png",
+        "small": ""
+      },
+      {
+        "id": 82812,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/82812/e07fc910-e969-4770-9318-92605c759925.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/82812/e07fc910-e969-4770-9318-92605c759925.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/82812/e07fc910-e969-4770-9318-92605c759925.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 539
+    },
+    "url": "https://lenta.com/product/yabloki-fudzhi-ves-82812/"
+  },
+  {
+    "id": 599958,
+    "name": "Яблоки Гала Дарк Барон, 4шт",
+    "brand": "",
+    "slug": "yabloki-gala-dark-baron-rossiya-4sht",
+    "prices": {
+      "price": 18999,
+      "priceRegular": 19999
+    },
+    "images": [
+      {
+        "id": 599958,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/599958/catalog-image/59d69a25-309b-42f7-a3f3-fee24641eacb.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/599958/catalog-image/59d69a25-309b-42f7-a3f3-fee24641eacb.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/599958/catalog-image/59d69a25-309b-42f7-a3f3-fee24641eacb.png",
+        "small": ""
+      },
+      {
+        "id": 599958,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/599958/28f97a8a-a6ca-4e1d-b0e5-55581268589a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/599958/28f97a8a-a6ca-4e1d-b0e5-55581268589a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/599958/28f97a8a-a6ca-4e1d-b0e5-55581268589a.png",
+        "small": ""
+      },
+      {
+        "id": 599958,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/599958/catalog-image/31d2707f-2183-4d3e-b45f-b7e19768ba21.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/599958/catalog-image/31d2707f-2183-4d3e-b45f-b7e19768ba21.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/599958/catalog-image/31d2707f-2183-4d3e-b45f-b7e19768ba21.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 16
+    },
+    "url": "https://lenta.com/product/yabloki-gala-dark-baron-rossiya-4sht-599958/"
+  },
+  {
+    "id": 671379,
+    "name": "Питахайя АРТФРУТ желтая, шт",
+    "brand": "",
+    "slug": "pitahajjya-zheltaya-1sht",
+    "prices": {
+      "price": 49999,
+      "priceRegular": 49999
+    },
+    "images": [
+      {
+        "id": 671379,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/671379/e401ffa3-8b4e-416e-8736-8f414281b77a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/671379/e401ffa3-8b4e-416e-8736-8f414281b77a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/671379/e401ffa3-8b4e-416e-8736-8f414281b77a.png",
+        "small": ""
+      },
+      {
+        "id": 671379,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/671379/2b0d8d3c-0483-48dc-a4b1-923aa00ab9c7.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/671379/2b0d8d3c-0483-48dc-a4b1-923aa00ab9c7.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/671379/2b0d8d3c-0483-48dc-a4b1-923aa00ab9c7.png",
+        "small": ""
+      },
+      {
+        "id": 671379,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/671379/162ecb34-48e2-459e-9717-30f546339bde.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/671379/162ecb34-48e2-459e-9717-30f546339bde.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/671379/162ecb34-48e2-459e-9717-30f546339bde.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 5,
+      "votes": 2
+    },
+    "url": "https://lenta.com/product/pitahajjya-zheltaya-1sht-671379/"
+  },
+  {
+    "id": 641532,
+    "name": "Манго АРТФРУТ спелое, шт",
+    "brand": "",
+    "slug": "mango-speloe-1sht",
+    "prices": {
+      "price": 29999,
+      "priceRegular": 29999
+    },
+    "images": [
+      {
+        "id": 641532,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641532/catalog-image/1707e504-6d18-4ed1-b437-141fabee56b1.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641532/catalog-image/1707e504-6d18-4ed1-b437-141fabee56b1.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641532/catalog-image/1707e504-6d18-4ed1-b437-141fabee56b1.png",
+        "small": ""
+      },
+      {
+        "id": 641532,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641532/4bda9a98-4659-46b2-9ec1-d2dd40c51bb5.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641532/4bda9a98-4659-46b2-9ec1-d2dd40c51bb5.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641532/4bda9a98-4659-46b2-9ec1-d2dd40c51bb5.png",
+        "small": ""
+      },
+      {
+        "id": 641532,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641532/11845c57-1667-4111-a498-b95c74335ef9.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641532/11845c57-1667-4111-a498-b95c74335ef9.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641532/11845c57-1667-4111-a498-b95c74335ef9.png",
+        "small": ""
+      },
+      {
+        "id": 641532,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641532/0abb9c16-40a4-4bd2-a9b5-405500519ebb.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641532/0abb9c16-40a4-4bd2-a9b5-405500519ebb.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641532/0abb9c16-40a4-4bd2-a9b5-405500519ebb.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 3.7,
+      "votes": 40
+    },
+    "url": "https://lenta.com/product/mango-speloe-1sht-641532/"
+  },
+  {
+    "id": 696229,
+    "name": "Яблоки Ред чиф/Ред делишес, весовые",
+    "brand": "",
+    "slug": "yabloki-red-chifred-delishes-ves",
+    "prices": {
+      "price": 13999,
+      "priceRegular": 13999
+    },
+    "images": [
+      {
+        "id": 696229,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/696229/ba988396-0e60-46a9-81a4-b0ae46714163.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/696229/ba988396-0e60-46a9-81a4-b0ae46714163.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/696229/ba988396-0e60-46a9-81a4-b0ae46714163.png",
+        "small": ""
+      },
+      {
+        "id": 696229,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/696229/30f6d78a-5de2-4653-9a46-60c8185d64e7.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/696229/30f6d78a-5de2-4653-9a46-60c8185d64e7.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/696229/30f6d78a-5de2-4653-9a46-60c8185d64e7.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 2136
+    },
+    "url": "https://lenta.com/product/yabloki-red-chifred-delishes-ves-696229/"
+  },
+  {
+    "id": 595359,
+    "name": "Яблоки Гольден, фасованные, весовые",
+    "brand": "",
+    "slug": "yabloki-golden-fas-un-ves-rossiya",
+    "prices": {
+      "price": 22799,
+      "priceRegular": 22799
+    },
+    "images": [
+      {
+        "id": 595359,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595359/d10fa6c6-6344-4d6a-be07-742b6e709d10.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595359/d10fa6c6-6344-4d6a-be07-742b6e709d10.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595359/d10fa6c6-6344-4d6a-be07-742b6e709d10.png",
+        "small": ""
+      },
+      {
+        "id": 595359,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595359/c519d0b9-fe91-4a3d-813c-6b7f48b43783.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595359/c519d0b9-fe91-4a3d-813c-6b7f48b43783.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595359/c519d0b9-fe91-4a3d-813c-6b7f48b43783.png",
+        "small": ""
+      },
+      {
+        "id": 595359,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595359/58b02527-9e98-46de-bc4a-063e1e2e1957.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595359/58b02527-9e98-46de-bc4a-063e1e2e1957.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595359/58b02527-9e98-46de-bc4a-063e1e2e1957.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 1590
+    },
+    "url": "https://lenta.com/product/yabloki-golden-fas-un-ves-rossiya-595359/"
+  },
+  {
+    "id": 82882,
+    "name": "Гранаты отборные, весовые",
+    "brand": "",
+    "slug": "granaty-otbornye-ves",
+    "prices": {
+      "price": 47999,
+      "priceRegular": 55999
+    },
+    "images": [
+      {
+        "id": 82882,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/82882/catalog-image/0502da98-d61b-4d85-a773-a8faa6f0c0e6.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/82882/catalog-image/0502da98-d61b-4d85-a773-a8faa6f0c0e6.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/82882/catalog-image/0502da98-d61b-4d85-a773-a8faa6f0c0e6.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4,
+      "votes": 69
+    },
+    "url": "https://lenta.com/product/granaty-otbornye-ves-82882/"
+  },
+  {
+    "id": 770952,
+    "name": "Авокадо ЛЕНТА FRESH Хасс, 700г",
+    "brand": "",
+    "slug": "avokado-hass-700g",
+    "prices": {
+      "price": 42999,
+      "priceRegular": 52999
+    },
+    "images": [
+      {
+        "id": 770952,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770952/catalog-image/fa0bec19-ebba-47bd-bb43-eb7641e453db.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770952/catalog-image/fa0bec19-ebba-47bd-bb43-eb7641e453db.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770952/catalog-image/fa0bec19-ebba-47bd-bb43-eb7641e453db.png",
+        "small": ""
+      },
+      {
+        "id": 770952,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770952/catalog-image/f9a06e27-7e56-482a-9dd9-848009327a7e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770952/catalog-image/f9a06e27-7e56-482a-9dd9-848009327a7e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770952/catalog-image/f9a06e27-7e56-482a-9dd9-848009327a7e.png",
+        "small": ""
+      },
+      {
+        "id": 770952,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/770952/catalog-image/d221ce22-9f3f-48ee-81b1-e0dae88e999a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/770952/catalog-image/d221ce22-9f3f-48ee-81b1-e0dae88e999a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/770952/catalog-image/d221ce22-9f3f-48ee-81b1-e0dae88e999a.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 814
+    },
+    "url": "https://lenta.com/product/avokado-hass-700g-770952/"
+  },
+  {
+    "id": 554708,
+    "name": "Яблоки Медовый хруст, весовые",
+    "brand": "",
+    "slug": "yabloko-medovyjj-hrust-ves",
+    "prices": {
+      "price": 18399,
+      "priceRegular": 21599
+    },
+    "images": [
+      {
+        "id": 554708,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/554708/catalog-image/e1a24fba-f0c8-490a-8943-dbc57104fe41.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/554708/catalog-image/e1a24fba-f0c8-490a-8943-dbc57104fe41.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/554708/catalog-image/e1a24fba-f0c8-490a-8943-dbc57104fe41.png",
+        "small": ""
+      },
+      {
+        "id": 554708,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/554708/catalog-image/f4525021-6e8c-4bcd-880d-ee1eb799b50e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/554708/catalog-image/f4525021-6e8c-4bcd-880d-ee1eb799b50e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/554708/catalog-image/f4525021-6e8c-4bcd-880d-ee1eb799b50e.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 869
+    },
+    "url": "https://lenta.com/product/yabloko-medovyjj-hrust-ves-554708/"
+  },
+  {
+    "id": 689273,
+    "name": "Яблоки красные, фасованные, весовые",
+    "brand": "",
+    "slug": "yabloko-krasnoe-fas-ves",
+    "prices": {
+      "price": 22799,
+      "priceRegular": 22799
+    },
+    "images": [
+      {
+        "id": 689273,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/689273/6649e68e-0bd1-445c-a58d-f7e65492fb6f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/689273/6649e68e-0bd1-445c-a58d-f7e65492fb6f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/689273/6649e68e-0bd1-445c-a58d-f7e65492fb6f.png",
+        "small": ""
+      },
+      {
+        "id": 689273,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/689273/380849d7-c0b0-4c05-816a-1665a5fe1cee.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/689273/380849d7-c0b0-4c05-816a-1665a5fe1cee.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/689273/380849d7-c0b0-4c05-816a-1665a5fe1cee.png",
+        "small": ""
+      },
+      {
+        "id": 689273,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/689273/5dd67328-d410-4b63-9547-49c8883d29de.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/689273/5dd67328-d410-4b63-9547-49c8883d29de.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/689273/5dd67328-d410-4b63-9547-49c8883d29de.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 243
+    },
+    "url": "https://lenta.com/product/yabloko-krasnoe-fas-ves-689273/"
+  },
+  {
+    "id": 667597,
+    "name": "Гранадилла АРТФРУТ свежая, 1шт",
+    "brand": "",
+    "slug": "granadilla-svezhaya-1sht",
+    "prices": {
+      "price": 27999,
+      "priceRegular": 27999
+    },
+    "images": [
+      {
+        "id": 667597,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/667597/catalog-image/36fddccd-ca0e-4e11-b4a8-83a579e50770.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/667597/catalog-image/36fddccd-ca0e-4e11-b4a8-83a579e50770.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/667597/catalog-image/36fddccd-ca0e-4e11-b4a8-83a579e50770.png",
+        "small": ""
+      },
+      {
+        "id": 667597,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/667597/f6b8f474-e5de-457f-b250-d408cd531543.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/667597/f6b8f474-e5de-457f-b250-d408cd531543.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/667597/f6b8f474-e5de-457f-b250-d408cd531543.png",
+        "small": ""
+      },
+      {
+        "id": 667597,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/667597/e63c9fb1-7ca2-4207-95c1-edb08b723716.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/667597/e63c9fb1-7ca2-4207-95c1-edb08b723716.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/667597/e63c9fb1-7ca2-4207-95c1-edb08b723716.png",
+        "small": ""
+      },
+      {
+        "id": 667597,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/667597/6fa0e1d9-7aa8-4217-8c33-0915f4584f1f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/667597/6fa0e1d9-7aa8-4217-8c33-0915f4584f1f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/667597/6fa0e1d9-7aa8-4217-8c33-0915f4584f1f.png",
+        "small": ""
+      },
+      {
+        "id": 667597,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/667597/1dbd5b65-c8a6-4166-91d4-c9f216992070.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/667597/1dbd5b65-c8a6-4166-91d4-c9f216992070.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/667597/1dbd5b65-c8a6-4166-91d4-c9f216992070.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.9,
+      "votes": 22
+    },
+    "url": "https://lenta.com/product/granadilla-svezhaya-1sht-667597/"
+  },
+  {
+    "id": 896405,
+    "name": "Ананас АРТФРУТ спелый, шт",
+    "brand": "",
+    "slug": "ananas-spelyjj-kosta-rika-1sht",
+    "prices": {
+      "price": 69999,
+      "priceRegular": 69999
+    },
+    "images": [
+      {
+        "id": 896405,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/896405/catalog-image/d4504c84-ba65-4f77-a0d1-07477e5f9197.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/896405/catalog-image/d4504c84-ba65-4f77-a0d1-07477e5f9197.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/896405/catalog-image/d4504c84-ba65-4f77-a0d1-07477e5f9197.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 5,
+      "votes": 1
+    },
+    "url": "https://lenta.com/product/ananas-spelyjj-kosta-rika-1sht-896405/"
+  },
+  {
+    "id": 595314,
+    "name": "Яблоки Гренни Смит, фасованные, весовые",
+    "brand": "",
+    "slug": "yabloki-grenni-smit-fas-un-ves",
+    "prices": {
+      "price": 22799,
+      "priceRegular": 22799
+    },
+    "images": [
+      {
+        "id": 595314,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595314/13884cc6-eecb-4f04-bac4-15f92898a785.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595314/13884cc6-eecb-4f04-bac4-15f92898a785.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595314/13884cc6-eecb-4f04-bac4-15f92898a785.png",
+        "small": ""
+      },
+      {
+        "id": 595314,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595314/71149a70-0641-4ba6-8805-6bc9eecc6203.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595314/71149a70-0641-4ba6-8805-6bc9eecc6203.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595314/71149a70-0641-4ba6-8805-6bc9eecc6203.png",
+        "small": ""
+      },
+      {
+        "id": 595314,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595314/eda66ecd-19d2-43fd-adba-aa263a37424b.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595314/eda66ecd-19d2-43fd-adba-aa263a37424b.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595314/eda66ecd-19d2-43fd-adba-aa263a37424b.png",
+        "small": ""
+      },
+      {
+        "id": 595314,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/595314/595314_1.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/595314/595314_1.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/595314/595314_1.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 813
+    },
+    "url": "https://lenta.com/product/yabloki-grenni-smit-fas-un-ves-595314/"
+  },
+  {
+    "id": 20709,
+    "name": "Помело, весовое",
+    "brand": "",
+    "slug": "pomelo-ves",
+    "prices": {
+      "price": 23999,
+      "priceRegular": 23999
+    },
+    "images": [
+      {
+        "id": 20709,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/20709/32e391c3-5e6e-4ca4-9e3c-a0f696a8a7d5.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/20709/32e391c3-5e6e-4ca4-9e3c-a0f696a8a7d5.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/20709/32e391c3-5e6e-4ca4-9e3c-a0f696a8a7d5.png",
+        "small": ""
+      },
+      {
+        "id": 20709,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/20709/a510ca75-8ce2-4eb2-871b-8a309186b3ec.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/20709/a510ca75-8ce2-4eb2-871b-8a309186b3ec.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/20709/a510ca75-8ce2-4eb2-871b-8a309186b3ec.png",
+        "small": ""
+      },
+      {
+        "id": 20709,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/20709/16ce132e-fdaf-469f-b91f-809281187958.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/20709/16ce132e-fdaf-469f-b91f-809281187958.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/20709/16ce132e-fdaf-469f-b91f-809281187958.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.4,
+      "votes": 1997
+    },
+    "url": "https://lenta.com/product/pomelo-ves-20709/"
+  },
+  {
+    "id": 742345,
+    "name": "Манго спелое Палмер, весовое",
+    "brand": "",
+    "slug": "mango-speloe-palmer-ves",
+    "prices": {
+      "price": 30399,
+      "priceRegular": 39999
+    },
+    "images": [
+      {
+        "id": 742345,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/742345/catalog-image/02e457ef-0ff8-49b3-a843-88be52b2ee53.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/742345/catalog-image/02e457ef-0ff8-49b3-a843-88be52b2ee53.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/742345/catalog-image/02e457ef-0ff8-49b3-a843-88be52b2ee53.png",
+        "small": ""
+      },
+      {
+        "id": 742345,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/742345/catalog-image/efd2729e-fbe8-4277-b3a2-aa3a26f2345b.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/742345/catalog-image/efd2729e-fbe8-4277-b3a2-aa3a26f2345b.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/742345/catalog-image/efd2729e-fbe8-4277-b3a2-aa3a26f2345b.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.3,
+      "votes": 136
+    },
+    "url": "https://lenta.com/product/mango-speloe-palmer-ves-742345/"
+  },
+  {
+    "id": 771025,
+    "name": "Лайм ЛЕНТА FRESH, 3шт",
+    "brand": "",
+    "slug": "lajjm-3sht",
+    "prices": {
+      "price": 14999,
+      "priceRegular": 14999
+    },
+    "images": [
+      {
+        "id": 771025,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/771025/catalog-image/fb9fa9e2-20dc-4c9c-b26b-01a5a21f0a9f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/771025/catalog-image/fb9fa9e2-20dc-4c9c-b26b-01a5a21f0a9f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/771025/catalog-image/fb9fa9e2-20dc-4c9c-b26b-01a5a21f0a9f.png",
+        "small": ""
+      },
+      {
+        "id": 771025,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/771025/catalog-image/fac6c3e5-9335-4e10-991b-897321f9b302.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/771025/catalog-image/fac6c3e5-9335-4e10-991b-897321f9b302.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/771025/catalog-image/fac6c3e5-9335-4e10-991b-897321f9b302.png",
+        "small": ""
+      },
+      {
+        "id": 771025,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/771025/catalog-image/e030a48e-ecf4-43ce-8149-ed33c447420e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/771025/catalog-image/e030a48e-ecf4-43ce-8149-ed33c447420e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/771025/catalog-image/e030a48e-ecf4-43ce-8149-ed33c447420e.png",
+        "small": ""
+      },
+      {
+        "id": 771025,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/771025/catalog-image/5c4cecbb-69c4-440b-8508-52b13ddf687e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/771025/catalog-image/5c4cecbb-69c4-440b-8508-52b13ddf687e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/771025/catalog-image/5c4cecbb-69c4-440b-8508-52b13ddf687e.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.9,
+      "votes": 315
+    },
+    "url": "https://lenta.com/product/lajjm-3sht-771025/"
+  },
+  {
+    "id": 373877,
+    "name": "Яблоки Криппс Пинк, весовые",
+    "brand": "",
+    "slug": "yabloki-kripps-pink-ves",
+    "prices": {
+      "price": 11500,
+      "priceRegular": 11500
+    },
+    "images": [
+      {
+        "id": 373877,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/373877/21c5501e-5773-4dcf-bd3c-e48c28969b0a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/373877/21c5501e-5773-4dcf-bd3c-e48c28969b0a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/373877/21c5501e-5773-4dcf-bd3c-e48c28969b0a.png",
+        "small": ""
+      },
+      {
+        "id": 373877,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/373877/589f8300-eff1-4432-9ba4-734c935bf115.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/373877/589f8300-eff1-4432-9ba4-734c935bf115.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/373877/589f8300-eff1-4432-9ba4-734c935bf115.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 467
+    },
+    "url": "https://lenta.com/product/yabloki-kripps-pink-ves-373877/"
+  },
+  {
+    "id": 641531,
+    "name": "Авокадо АРТФРУТ, 700г",
+    "brand": "",
+    "slug": "avokado-700g",
+    "prices": {
+      "price": 54999,
+      "priceRegular": 67999
+    },
+    "images": [
+      {
+        "id": 641531,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641531/catalog-image/0da8175f-0ab8-4599-90ae-8aa69fbc74db.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641531/catalog-image/0da8175f-0ab8-4599-90ae-8aa69fbc74db.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641531/catalog-image/0da8175f-0ab8-4599-90ae-8aa69fbc74db.png",
+        "small": ""
+      },
+      {
+        "id": 641531,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641531/e7320270-9d9a-4249-83b0-d6b09e9f5275.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641531/e7320270-9d9a-4249-83b0-d6b09e9f5275.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641531/e7320270-9d9a-4249-83b0-d6b09e9f5275.png",
+        "small": ""
+      },
+      {
+        "id": 641531,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641531/22676143-5ea3-4408-a032-68c3308c545a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641531/22676143-5ea3-4408-a032-68c3308c545a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641531/22676143-5ea3-4408-a032-68c3308c545a.png",
+        "small": ""
+      },
+      {
+        "id": 641531,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641531/076f6d9b-8476-47fc-a3d5-f1653c540d22.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641531/076f6d9b-8476-47fc-a3d5-f1653c540d22.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641531/076f6d9b-8476-47fc-a3d5-f1653c540d22.png",
+        "small": ""
+      },
+      {
+        "id": 641531,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641531/ef36acbc-3cb3-4157-af52-a02765d69c5d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641531/ef36acbc-3cb3-4157-af52-a02765d69c5d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641531/ef36acbc-3cb3-4157-af52-a02765d69c5d.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 3.7,
+      "votes": 171
+    },
+    "url": "https://lenta.com/product/avokado-700g-641531/"
+  },
+  {
+    "id": 326275,
+    "name": "Ананас Gold, весовой",
+    "brand": "",
+    "slug": "ananas-gold-ves",
+    "prices": {
+      "price": 51998,
+      "priceRegular": 59998
+    },
+    "images": [
+      {
+        "id": 326275,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/326275/catalog-image/ee3ffab2-6589-4afc-98bb-2c5ea7ec7efd.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/326275/catalog-image/ee3ffab2-6589-4afc-98bb-2c5ea7ec7efd.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/326275/catalog-image/ee3ffab2-6589-4afc-98bb-2c5ea7ec7efd.png",
+        "small": ""
+      },
+      {
+        "id": 326275,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/326275/368f8df4-2d46-43dc-84e9-216398fe1f26.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/326275/368f8df4-2d46-43dc-84e9-216398fe1f26.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/326275/368f8df4-2d46-43dc-84e9-216398fe1f26.png",
+        "small": ""
+      },
+      {
+        "id": 326275,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/326275/a5e3ab71-3747-435e-8356-d373a6222349.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/326275/a5e3ab71-3747-435e-8356-d373a6222349.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/326275/a5e3ab71-3747-435e-8356-d373a6222349.png",
+        "small": ""
+      },
+      {
+        "id": 326275,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/326275/ba8dc921-6d69-4ace-8f91-f502132e4810.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/326275/ba8dc921-6d69-4ace-8f91-f502132e4810.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/326275/ba8dc921-6d69-4ace-8f91-f502132e4810.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.2,
+      "votes": 483
+    },
+    "url": "https://lenta.com/product/ananas-gold-ves-326275/"
+  },
+  {
+    "id": 641551,
+    "name": "Авокадо АРТФРУТ, 2шт",
+    "brand": "",
+    "slug": "avokado-2sht",
+    "prices": {
+      "price": 29999,
+      "priceRegular": 29999
+    },
+    "images": [
+      {
+        "id": 641551,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641551/catalog-image/537733ba-a90c-4fab-a9d1-a899cc1cbf7c.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641551/catalog-image/537733ba-a90c-4fab-a9d1-a899cc1cbf7c.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641551/catalog-image/537733ba-a90c-4fab-a9d1-a899cc1cbf7c.png",
+        "small": ""
+      },
+      {
+        "id": 641551,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641551/catalog-image/5106544e-0930-42ce-965f-fac7a7b24075.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641551/catalog-image/5106544e-0930-42ce-965f-fac7a7b24075.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641551/catalog-image/5106544e-0930-42ce-965f-fac7a7b24075.png",
+        "small": ""
+      },
+      {
+        "id": 641551,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641551/catalog-image/e569e8cf-cbb3-48f8-a680-c27fa93da1e7.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641551/catalog-image/e569e8cf-cbb3-48f8-a680-c27fa93da1e7.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641551/catalog-image/e569e8cf-cbb3-48f8-a680-c27fa93da1e7.png",
+        "small": ""
+      },
+      {
+        "id": 641551,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641551/catalog-image/1667f588-7586-4674-a419-83ecbed54c8a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641551/catalog-image/1667f588-7586-4674-a419-83ecbed54c8a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641551/catalog-image/1667f588-7586-4674-a419-83ecbed54c8a.png",
+        "small": ""
+      },
+      {
+        "id": 641551,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641551/catalog-image/c5ed8dfc-2445-497e-8b9f-5d44a1762473.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641551/catalog-image/c5ed8dfc-2445-497e-8b9f-5d44a1762473.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641551/catalog-image/c5ed8dfc-2445-497e-8b9f-5d44a1762473.png",
+        "small": ""
+      },
+      {
+        "id": 641551,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/641551/catalog-image/5850116a-0c06-4b63-a4ae-873d9ec6f023.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/641551/catalog-image/5850116a-0c06-4b63-a4ae-873d9ec6f023.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/641551/catalog-image/5850116a-0c06-4b63-a4ae-873d9ec6f023.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.2,
+      "votes": 202
+    },
+    "url": "https://lenta.com/product/avokado-2sht-641551/"
+  },
+  {
+    "id": 516106,
+    "name": "Фруктовый десерт СИЛА ТРАДИЦИИ Манго, 4х100г",
+    "brand": "",
+    "slug": "fruktovyjj-desert-mango-rossiya-4100g",
+    "prices": {
+      "price": 17999,
+      "priceRegular": 17999
+    },
+    "images": [
+      {
+        "id": 516106,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516106/0bc2d02c-e14a-497b-9151-311d9fdedef8.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516106/0bc2d02c-e14a-497b-9151-311d9fdedef8.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516106/0bc2d02c-e14a-497b-9151-311d9fdedef8.png",
+        "small": ""
+      },
+      {
+        "id": 516106,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516106/ccccf8f2beaeeacc.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516106/ccccf8f2beaeeacc.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516106/ccccf8f2beaeeacc.png",
+        "small": ""
+      },
+      {
+        "id": 516106,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516106/bbb7c98e-5a37-4baf-bc34-8ae3085974c0.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516106/bbb7c98e-5a37-4baf-bc34-8ae3085974c0.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516106/bbb7c98e-5a37-4baf-bc34-8ae3085974c0.png",
+        "small": ""
+      },
+      {
+        "id": 516106,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516106/f8f8f0e6caf07464.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516106/f8f8f0e6caf07464.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516106/f8f8f0e6caf07464.png",
+        "small": ""
+      },
+      {
+        "id": 516106,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516106/7b30a92e-a33f-41ef-8b2a-8b59b4cbaa64.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516106/7b30a92e-a33f-41ef-8b2a-8b59b4cbaa64.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516106/7b30a92e-a33f-41ef-8b2a-8b59b4cbaa64.png",
+        "small": ""
+      },
+      {
+        "id": 516106,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516106/513b6067-aecc-4089-a9ee-0339553aa365.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516106/513b6067-aecc-4089-a9ee-0339553aa365.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516106/513b6067-aecc-4089-a9ee-0339553aa365.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.1,
+      "votes": 163
+    },
+    "url": "https://lenta.com/product/fruktovyjj-desert-mango-rossiya-4100g-516106/"
+  },
+  {
+    "id": 640200,
+    "name": "Лайм АРТФРУТ, 3шт",
+    "brand": "",
+    "slug": "lajjm-3sht",
+    "prices": {
+      "price": 12999,
+      "priceRegular": 15999
+    },
+    "images": [
+      {
+        "id": 640200,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/640200/catalog-image/feb969ea-c668-494a-9bdd-227da6a7e1c4.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/640200/catalog-image/feb969ea-c668-494a-9bdd-227da6a7e1c4.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/640200/catalog-image/feb969ea-c668-494a-9bdd-227da6a7e1c4.png",
+        "small": ""
+      },
+      {
+        "id": 640200,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/640200/47b69e67-688a-45e2-88b8-eb86a7f43571.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/640200/47b69e67-688a-45e2-88b8-eb86a7f43571.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/640200/47b69e67-688a-45e2-88b8-eb86a7f43571.png",
+        "small": ""
+      },
+      {
+        "id": 640200,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/640200/c57e91cf-2fdc-4dce-8cb2-03fe43b8c3c3.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/640200/c57e91cf-2fdc-4dce-8cb2-03fe43b8c3c3.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/640200/c57e91cf-2fdc-4dce-8cb2-03fe43b8c3c3.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 27
+    },
+    "url": "https://lenta.com/product/lajjm-3sht-640200/"
+  },
+  {
+    "id": 559108,
+    "name": "Десерт фруктовый СИЛА ТРАДИЦИИ Клубника, 4х100г",
+    "brand": "",
+    "slug": "fruktovyjj-desert-klubnika-rossiya-4100g",
+    "prices": {
+      "price": 17999,
+      "priceRegular": 17999
+    },
+    "images": [
+      {
+        "id": 559108,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/559108/afe226fd-0515-47de-8333-3bcf5962746e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/559108/afe226fd-0515-47de-8333-3bcf5962746e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/559108/afe226fd-0515-47de-8333-3bcf5962746e.png",
+        "small": ""
+      },
+      {
+        "id": 559108,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/559108/a2276644-e01c-42c4-8e95-bb7b3caa2a6d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/559108/a2276644-e01c-42c4-8e95-bb7b3caa2a6d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/559108/a2276644-e01c-42c4-8e95-bb7b3caa2a6d.png",
+        "small": ""
+      },
+      {
+        "id": 559108,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/559108/0af76a8a-5cc1-44f8-acc2-b2114b14b095.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/559108/0af76a8a-5cc1-44f8-acc2-b2114b14b095.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/559108/0af76a8a-5cc1-44f8-acc2-b2114b14b095.png",
+        "small": ""
+      },
+      {
+        "id": 559108,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/559108/bf6b5958-c2c7-4b4a-bbf0-b51c1ecf1724.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/559108/bf6b5958-c2c7-4b4a-bbf0-b51c1ecf1724.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/559108/bf6b5958-c2c7-4b4a-bbf0-b51c1ecf1724.png",
+        "small": ""
+      },
+      {
+        "id": 559108,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/559108/04b530f8-a08d-411b-8e4d-d44563c70593.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/559108/04b530f8-a08d-411b-8e4d-d44563c70593.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/559108/04b530f8-a08d-411b-8e4d-d44563c70593.png",
+        "small": ""
+      },
+      {
+        "id": 559108,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/559108/3763d9f8-f10a-4cbb-b12f-8a4494f3b183.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/559108/3763d9f8-f10a-4cbb-b12f-8a4494f3b183.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/559108/3763d9f8-f10a-4cbb-b12f-8a4494f3b183.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 85
+    },
+    "url": "https://lenta.com/product/fruktovyjj-desert-klubnika-rossiya-4100g-559108/"
+  },
+  {
+    "id": 301596,
+    "name": "Виноград Шайн Мускат, весовой",
+    "brand": "",
+    "slug": "vinograd-shajjn-muskat-ves",
+    "prices": {
+      "price": 83999,
+      "priceRegular": 83999
+    },
+    "images": [
+      {
+        "id": 301596,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/301596/80febda7-ad79-4d8d-b6c3-76efd4ca99a3.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/301596/80febda7-ad79-4d8d-b6c3-76efd4ca99a3.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/301596/80febda7-ad79-4d8d-b6c3-76efd4ca99a3.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.6,
+      "votes": 2380
+    },
+    "url": "https://lenta.com/product/vinograd-shajjn-muskat-ves-301596/"
+  },
+  {
+    "id": 639926,
+    "name": "Маракуйя АРТФРУТ Пассифлора, 2шт",
+    "brand": "",
+    "slug": "marakujjya-passiflora-2sht",
+    "prices": {
+      "price": 19999,
+      "priceRegular": 19999
+    },
+    "images": [
+      {
+        "id": 639926,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/639926/catalog-image/dab9f339-5451-4339-9d32-4060268ad978.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/639926/catalog-image/dab9f339-5451-4339-9d32-4060268ad978.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/639926/catalog-image/dab9f339-5451-4339-9d32-4060268ad978.png",
+        "small": ""
+      },
+      {
+        "id": 639926,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/639926/1affb585-9ec6-4798-ad6a-c1555e5bf371.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/639926/1affb585-9ec6-4798-ad6a-c1555e5bf371.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/639926/1affb585-9ec6-4798-ad6a-c1555e5bf371.png",
+        "small": ""
+      },
+      {
+        "id": 639926,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/639926/23fbbcde-61ad-484d-88f1-98df02e2160f.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/639926/23fbbcde-61ad-484d-88f1-98df02e2160f.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/639926/23fbbcde-61ad-484d-88f1-98df02e2160f.png",
+        "small": ""
+      },
+      {
+        "id": 639926,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/639926/catalog-image/a972130b-94df-4869-914c-a41ce22611f3.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/639926/catalog-image/a972130b-94df-4869-914c-a41ce22611f3.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/639926/catalog-image/a972130b-94df-4869-914c-a41ce22611f3.png",
+        "small": ""
+      },
+      {
+        "id": 639926,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/639926/0a9ff423-d359-478b-a779-db0ea2debb6c.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/639926/0a9ff423-d359-478b-a779-db0ea2debb6c.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/639926/0a9ff423-d359-478b-a779-db0ea2debb6c.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 50
+    },
+    "url": "https://lenta.com/product/marakujjya-passiflora-2sht-639926/"
+  },
+  {
+    "id": 603213,
+    "name": "Маракуйя (пассифлора), 2шт",
+    "brand": "",
+    "slug": "marakujjya-passiflora-2sht",
+    "prices": {
+      "price": 15999,
+      "priceRegular": 15999
+    },
+    "images": [
+      {
+        "id": 603213,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/603213/8f10b5a9-c373-4da0-995e-ecda28bc3779.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/603213/8f10b5a9-c373-4da0-995e-ecda28bc3779.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/603213/8f10b5a9-c373-4da0-995e-ecda28bc3779.png",
+        "small": ""
+      },
+      {
+        "id": 603213,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/603213/3515d042-9e2e-4ea6-be65-d557d80da495.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/603213/3515d042-9e2e-4ea6-be65-d557d80da495.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/603213/3515d042-9e2e-4ea6-be65-d557d80da495.png",
+        "small": ""
+      },
+      {
+        "id": 603213,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/603213/01facdb1-0095-4990-a148-1186926a0512.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/603213/01facdb1-0095-4990-a148-1186926a0512.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/603213/01facdb1-0095-4990-a148-1186926a0512.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.2,
+      "votes": 128
+    },
+    "url": "https://lenta.com/product/marakujjya-passiflora-2sht-603213/"
+  },
+  {
+    "id": 703204,
+    "name": "Яблоки Гала, 4шт",
+    "brand": "",
+    "slug": "yabloki-gala-rossiya-4sht",
+    "prices": {
+      "price": 16999,
+      "priceRegular": 19999
+    },
+    "images": [
+      {
+        "id": 703204,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/703204/5bdcc2ce-8820-4f09-87c3-f49588362c24.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/703204/5bdcc2ce-8820-4f09-87c3-f49588362c24.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/703204/5bdcc2ce-8820-4f09-87c3-f49588362c24.png",
+        "small": ""
+      },
+      {
+        "id": 703204,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/703204/44ec6799-9b63-4a0c-a183-e121363d3bd7.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/703204/44ec6799-9b63-4a0c-a183-e121363d3bd7.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/703204/44ec6799-9b63-4a0c-a183-e121363d3bd7.png",
+        "small": ""
+      },
+      {
+        "id": 703204,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/703204/adb0680d-2837-4489-bafa-b9bac8b80e8a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/703204/adb0680d-2837-4489-bafa-b9bac8b80e8a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/703204/adb0680d-2837-4489-bafa-b9bac8b80e8a.png",
+        "small": ""
+      },
+      {
+        "id": 703204,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/703204/09aa7d8a-cb3b-48d4-a634-eb4e45ffd860.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/703204/09aa7d8a-cb3b-48d4-a634-eb4e45ffd860.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/703204/09aa7d8a-cb3b-48d4-a634-eb4e45ffd860.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.6,
+      "votes": 48
+    },
+    "url": "https://lenta.com/product/yabloki-gala-rossiya-4sht-703204/"
+  },
+  {
+    "id": 637737,
+    "name": "Лимоны, Узбекистан, 2шт",
+    "brand": "",
+    "slug": "limon-uzbekistan-2sht",
+    "prices": {
+      "price": 27999,
+      "priceRegular": 27999
+    },
+    "images": [
+      {
+        "id": 637737,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/637737/cba48f9d-4f4c-41ec-9289-0907713aba8e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/637737/cba48f9d-4f4c-41ec-9289-0907713aba8e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/637737/cba48f9d-4f4c-41ec-9289-0907713aba8e.png",
+        "small": ""
+      },
+      {
+        "id": 637737,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/637737/5b40fc13-1bad-4289-af11-aa58216f3d2e.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/637737/5b40fc13-1bad-4289-af11-aa58216f3d2e.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/637737/5b40fc13-1bad-4289-af11-aa58216f3d2e.png",
+        "small": ""
+      },
+      {
+        "id": 637737,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/637737/434bde04-faa0-4091-b811-5408c8904c0b.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/637737/434bde04-faa0-4091-b811-5408c8904c0b.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/637737/434bde04-faa0-4091-b811-5408c8904c0b.png",
+        "small": ""
+      },
+      {
+        "id": 637737,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/637737/b9b3dee3-d526-4b57-8a32-bec9779972b0.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/637737/b9b3dee3-d526-4b57-8a32-bec9779972b0.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/637737/b9b3dee3-d526-4b57-8a32-bec9779972b0.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.8,
+      "votes": 132
+    },
+    "url": "https://lenta.com/product/limon-uzbekistan-2sht-637737/"
+  },
+  {
+    "id": 687674,
+    "name": "Киви АРТФРУТ Грин, 6шт",
+    "brand": "",
+    "slug": "kivi-grin-6sht",
+    "prices": {
+      "price": 29999,
+      "priceRegular": 37999
+    },
+    "images": [
+      {
+        "id": 687674,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/687674/catalog-image/3452aba1-ad02-4911-ab05-1bb27e2d9433.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/687674/catalog-image/3452aba1-ad02-4911-ab05-1bb27e2d9433.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/687674/catalog-image/3452aba1-ad02-4911-ab05-1bb27e2d9433.png",
+        "small": ""
+      },
+      {
+        "id": 687674,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/687674/72efb8e0-e6e5-47e4-ab84-bf6726b68448.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/687674/72efb8e0-e6e5-47e4-ab84-bf6726b68448.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/687674/72efb8e0-e6e5-47e4-ab84-bf6726b68448.png",
+        "small": ""
+      },
+      {
+        "id": 687674,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/687674/f990cc6e-cec2-4f96-ae1a-9c91aff7463c.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/687674/f990cc6e-cec2-4f96-ae1a-9c91aff7463c.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/687674/f990cc6e-cec2-4f96-ae1a-9c91aff7463c.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.5,
+      "votes": 71
+    },
+    "url": "https://lenta.com/product/kivi-grin-6sht-687674/"
+  },
+  {
+    "id": 697883,
+    "name": "Киви, 500г",
+    "brand": "",
+    "slug": "kivi-500g",
+    "prices": {
+      "price": 15999,
+      "priceRegular": 15999
+    },
+    "images": [
+      {
+        "id": 697883,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/697883/d61a48ac-d5f7-4948-9735-428fce94442d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/697883/d61a48ac-d5f7-4948-9735-428fce94442d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/697883/d61a48ac-d5f7-4948-9735-428fce94442d.png",
+        "small": ""
+      },
+      {
+        "id": 697883,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/697883/5e2a3b08-ef40-488b-ba75-8eaad56ce272.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/697883/5e2a3b08-ef40-488b-ba75-8eaad56ce272.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/697883/5e2a3b08-ef40-488b-ba75-8eaad56ce272.png",
+        "small": ""
+      },
+      {
+        "id": 697883,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/697883/ca0b7dbf-4d88-483f-bf1d-5d7bfa5fc509.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/697883/ca0b7dbf-4d88-483f-bf1d-5d7bfa5fc509.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/697883/ca0b7dbf-4d88-483f-bf1d-5d7bfa5fc509.png",
+        "small": ""
+      },
+      {
+        "id": 697883,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/697883/ca034c45-8c7c-4681-a2b0-f7c7daf94f0c.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/697883/ca034c45-8c7c-4681-a2b0-f7c7daf94f0c.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/697883/ca034c45-8c7c-4681-a2b0-f7c7daf94f0c.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.2,
+      "votes": 292
+    },
+    "url": "https://lenta.com/product/kivi-500g-697883/"
+  },
+  {
+    "id": 895385,
+    "name": "Яблоки Лебедянские, фасованные, весовые",
+    "brand": "",
+    "slug": "yabloki-lebedyanskie-fas-ves",
+    "prices": {
+      "price": 17999,
+      "priceRegular": 17999
+    },
+    "images": [
+      {
+        "id": 895385,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/895385/catalog-image/1243b9a2-46ca-4629-83e1-5571d81a5d62.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/895385/catalog-image/1243b9a2-46ca-4629-83e1-5571d81a5d62.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/895385/catalog-image/1243b9a2-46ca-4629-83e1-5571d81a5d62.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 109
+    },
+    "url": "https://lenta.com/product/yabloki-lebedyanskie-fas-ves-895385/"
+  },
+  {
+    "id": 709201,
+    "name": "Манго желтое спелое, весовое",
+    "brand": "",
+    "slug": "mango-zheltoe-speloe-ves",
+    "prices": {
+      "price": 15600,
+      "priceRegular": 20000
+    },
+    "images": [
+      {
+        "id": 709201,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/709201/c1408b72-f47a-415a-8d8d-9aaf4968b84a.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/709201/c1408b72-f47a-415a-8d8d-9aaf4968b84a.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/709201/c1408b72-f47a-415a-8d8d-9aaf4968b84a.png",
+        "small": ""
+      },
+      {
+        "id": 709201,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/709201/2dfe0350-991e-487b-a4d6-f027128ac2c9.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/709201/2dfe0350-991e-487b-a4d6-f027128ac2c9.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/709201/2dfe0350-991e-487b-a4d6-f027128ac2c9.png",
+        "small": ""
+      },
+      {
+        "id": 709201,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/709201/0dea9d0f-b43a-4ebd-8abe-ecff02eeaf5b.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/709201/0dea9d0f-b43a-4ebd-8abe-ecff02eeaf5b.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/709201/0dea9d0f-b43a-4ebd-8abe-ecff02eeaf5b.png",
+        "small": ""
+      },
+      {
+        "id": 709201,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/709201/a1bc17e0-e76b-4dde-8b60-401ac6de4055.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/709201/a1bc17e0-e76b-4dde-8b60-401ac6de4055.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/709201/a1bc17e0-e76b-4dde-8b60-401ac6de4055.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.1,
+      "votes": 889
+    },
+    "url": "https://lenta.com/product/mango-zheltoe-speloe-ves-709201/"
+  },
+  {
+    "id": 607326,
+    "name": "Яблоки Хоней Крисп, 4шт",
+    "brand": "",
+    "slug": "yabloki-honejj-krisp-rossiya-4sht",
+    "prices": {
+      "price": 21999,
+      "priceRegular": 24999
+    },
+    "images": [
+      {
+        "id": 607326,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/607326/catalog-image/cf9a45fd-26aa-4566-afbf-2ad3dfe0dfeb.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/607326/catalog-image/cf9a45fd-26aa-4566-afbf-2ad3dfe0dfeb.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/607326/catalog-image/cf9a45fd-26aa-4566-afbf-2ad3dfe0dfeb.png",
+        "small": ""
+      },
+      {
+        "id": 607326,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/607326/catalog-image/e2d0ce2b-dcbf-43fd-a282-3120daacee51.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/607326/catalog-image/e2d0ce2b-dcbf-43fd-a282-3120daacee51.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/607326/catalog-image/e2d0ce2b-dcbf-43fd-a282-3120daacee51.png",
+        "small": ""
+      },
+      {
+        "id": 607326,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/607326/catalog-image/a2e42776-ffe1-460b-b4a3-90b49a9793c9.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/607326/catalog-image/a2e42776-ffe1-460b-b4a3-90b49a9793c9.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/607326/catalog-image/a2e42776-ffe1-460b-b4a3-90b49a9793c9.png",
+        "small": ""
+      },
+      {
+        "id": 607326,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/607326/607326_4.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/607326/607326_4.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/607326/607326_4.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.3,
+      "votes": 6
+    },
+    "url": "https://lenta.com/product/yabloki-honejj-krisp-rossiya-4sht-607326/"
+  },
+  {
+    "id": 516107,
+    "name": "Фруктовый десерт СИЛА ТРАДИЦИИ Клубника и Манго, 4х100г",
+    "brand": "",
+    "slug": "fruktovyjj-desert-klubnika-i-mango-rossiya-4100g",
+    "prices": {
+      "price": 17999,
+      "priceRegular": 17999
+    },
+    "images": [
+      {
+        "id": 516107,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516107/e32d4cc2-8b75-4eb0-a79f-2e76f08a8783.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516107/e32d4cc2-8b75-4eb0-a79f-2e76f08a8783.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516107/e32d4cc2-8b75-4eb0-a79f-2e76f08a8783.png",
+        "small": ""
+      },
+      {
+        "id": 516107,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516107/c8d8e8e29ab2bacc.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516107/c8d8e8e29ab2bacc.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516107/c8d8e8e29ab2bacc.png",
+        "small": ""
+      },
+      {
+        "id": 516107,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516107/44ab10bd-1430-462e-845b-72bf87a190b0.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516107/44ab10bd-1430-462e-845b-72bf87a190b0.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516107/44ab10bd-1430-462e-845b-72bf87a190b0.png",
+        "small": ""
+      },
+      {
+        "id": 516107,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516107/f0e0f0ecd8d8f830.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516107/f0e0f0ecd8d8f830.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516107/f0e0f0ecd8d8f830.png",
+        "small": ""
+      },
+      {
+        "id": 516107,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516107/10b1edb8-7512-470e-a5da-1c12554474b0.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516107/10b1edb8-7512-470e-a5da-1c12554474b0.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516107/10b1edb8-7512-470e-a5da-1c12554474b0.png",
+        "small": ""
+      },
+      {
+        "id": 516107,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516107/f0f0e2e4e4e4e470.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516107/f0f0e2e4e4e4e470.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516107/f0f0e2e4e4e4e470.png",
+        "small": ""
+      },
+      {
+        "id": 516107,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/516107/90297b3a-4222-4dfd-9bf0-cc2556c7a56d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/516107/90297b3a-4222-4dfd-9bf0-cc2556c7a56d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/516107/90297b3a-4222-4dfd-9bf0-cc2556c7a56d.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 140
+    },
+    "url": "https://lenta.com/product/fruktovyjj-desert-klubnika-i-mango-rossiya-4100g-516107/"
+  },
+  {
+    "id": 525380,
+    "name": "Виноград без косточек зеленый, 500г",
+    "brand": "",
+    "slug": "vinograd-zelenyjj-bk-500g",
+    "prices": {
+      "price": 35999,
+      "priceRegular": 39999
+    },
+    "images": [
+      {
+        "id": 525380,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/525380/1c3874f6d486c2c6.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/525380/1c3874f6d486c2c6.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/525380/1c3874f6d486c2c6.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 3.8,
+      "votes": 45
+    },
+    "url": "https://lenta.com/product/vinograd-zelenyjj-bk-500g-525380/"
+  },
+  {
+    "id": 23671,
+    "name": "Яблоки, весовые",
+    "brand": "",
+    "slug": "yabloki-ves",
+    "prices": {
+      "price": 8399,
+      "priceRegular": 8399
+    },
+    "images": [
+      {
+        "id": 23671,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/23671/ba9fb2de-7454-4134-9a99-7be7d4c82f9d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/23671/ba9fb2de-7454-4134-9a99-7be7d4c82f9d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/23671/ba9fb2de-7454-4134-9a99-7be7d4c82f9d.png",
+        "small": ""
+      },
+      {
+        "id": 23671,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/23671/3ff32177-3528-459a-85bf-9d8ec84cdaae.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/23671/3ff32177-3528-459a-85bf-9d8ec84cdaae.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/23671/3ff32177-3528-459a-85bf-9d8ec84cdaae.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.7,
+      "votes": 5141
+    },
+    "url": "https://lenta.com/product/yabloki-ves-23671/"
+  },
+  {
+    "id": 50069,
+    "name": "Нектарины, весовые",
+    "brand": "",
+    "slug": "nektariny-ves",
+    "prices": {
+      "price": 20000,
+      "priceRegular": 20000
+    },
+    "images": [
+      {
+        "id": 50069,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/50069/d18c8677-f56e-4f37-af44-efea1643c7eb.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/50069/d18c8677-f56e-4f37-af44-efea1643c7eb.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/50069/d18c8677-f56e-4f37-af44-efea1643c7eb.png",
+        "small": ""
+      },
+      {
+        "id": 50069,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/50069/b1bf548c-3794-4eb4-8102-d1b17228338d.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/50069/b1bf548c-3794-4eb4-8102-d1b17228338d.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/50069/b1bf548c-3794-4eb4-8102-d1b17228338d.png",
+        "small": ""
+      },
+      {
+        "id": 50069,
+        "original": "https://cdn.api.lenta.com/resample/webp/0x0/photo/50069/catalog-image/132e1da0-cef6-4844-953f-2a6947b74159.png",
+        "large": "https://cdn.api.lenta.com/resample/webp/900x900/photo/50069/catalog-image/132e1da0-cef6-4844-953f-2a6947b74159.png",
+        "medium": "https://cdn.api.lenta.com/resample/webp/500x500/photo/50069/catalog-image/132e1da0-cef6-4844-953f-2a6947b74159.png",
+        "small": ""
+      }
+    ],
+    "rating": {
+      "rate": 4.1,
+      "votes": 2249
+    },
+    "url": "https://lenta.com/product/nektariny-ves-50069/"
+  }
+]

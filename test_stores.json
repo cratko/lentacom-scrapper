@@ -1,0 +1,7346 @@
+[
+  {
+    "id": 103,
+    "title": "ТК639",
+    "alias": "0639",
+    "addressFull": "Москва, Можайское ш., 39",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 104,
+    "title": "ТК614",
+    "alias": "0614",
+    "addressFull": "Москва, Гурьянова ул., 2А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 106,
+    "title": "ТК660",
+    "alias": "0660",
+    "addressFull": "МО, Одинцово, Можайское ш., 1А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3103,
+    "title": "1400",
+    "alias": "0606",
+    "addressFull": "Россия, Москва, ул. Ивана Франко, 38",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3104,
+    "title": "ТК649",
+    "alias": "0649",
+    "addressFull": "МО, Люберцы, 3-е Почтовое Отделение ул., 53а",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3106,
+    "title": "ТК656",
+    "alias": "0656",
+    "addressFull": "Москва, Чонгарский бул., 7",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3107,
+    "title": "ТК661",
+    "alias": "0661",
+    "addressFull": "МО, Видное, Березовая ул., 1а",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3108,
+    "title": "ТК647",
+    "alias": "0647",
+    "addressFull": "МО, Королёв, Пионерская ул., 19/3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3109,
+    "title": "ТК601",
+    "alias": "0601",
+    "addressFull": "Москва, Останкинская ул., 55",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3110,
+    "title": "ТК627",
+    "alias": "0627",
+    "addressFull": "МО, Одинцово, Говорова ул., 24Б",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3111,
+    "title": "ТК651",
+    "alias": "0651",
+    "addressFull": "Москва, Сокольническая пл., 4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3112,
+    "title": "ТК623",
+    "alias": "0623",
+    "addressFull": "МО, Мытищи, 1 Пролетарская ул., 12 Б",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3115,
+    "title": "ТК626",
+    "alias": "0626",
+    "addressFull": "Москва, Буденного пр., 18б",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3116,
+    "title": "ТК608",
+    "alias": "0608",
+    "addressFull": "МО, Реутов, Юбилейный, пр. 2А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3127,
+    "title": "ТК605",
+    "alias": "0605",
+    "addressFull": "Москва, Твардовского ул., 2, к1 стр.4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3128,
+    "title": "ТК607",
+    "alias": "0607",
+    "addressFull": "Москва, Тушинская ул., 17",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3131,
+    "title": "ТК630",
+    "alias": "0630",
+    "addressFull": "МО, Серпухов, Ворошилова ул., 139",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3132,
+    "title": "ТК632",
+    "alias": "0632",
+    "addressFull": "МО, Мытищи, 3-я Крестьянская улица, с23",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3134,
+    "title": "ТК665",
+    "alias": "0665",
+    "addressFull": "МО, Долгопрудный, Лихачевский пр., 64",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3135,
+    "title": "ТК717",
+    "alias": "0717",
+    "addressFull": "Санкт-Петербург, Большевиков пр., 7к2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3136,
+    "title": "ТК719",
+    "alias": "0719",
+    "addressFull": "Санкт-Петербург, Заневский пр., 71",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3137,
+    "title": "ТК718",
+    "alias": "0718",
+    "addressFull": "Санкт-Петербург, Автовская ул., 15 лит. А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3138,
+    "title": "ТК724",
+    "alias": "0724",
+    "addressFull": "Санкт-Петербург, Шушары, Новгородский пр-т, 10к2, ЖК Волна",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3139,
+    "title": "ТК707",
+    "alias": "0707",
+    "addressFull": "Санкт-Петербург, Новгородская ул., 23",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3140,
+    "title": "ТК713",
+    "alias": "0713",
+    "addressFull": "Санкт-Петербург, Чкаловский пр., 50",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3143,
+    "title": "ТК705",
+    "alias": "0705",
+    "addressFull": "ЛО, Мурино, Шувалова ул., 1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3144,
+    "title": "ТК726",
+    "alias": "0726",
+    "addressFull": "Санкт-Петербург, Бестужевская ул., 10",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3145,
+    "title": "ТК727",
+    "alias": "0727",
+    "addressFull": "Санкт-Петербург, Конституции пл., 2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3146,
+    "title": "ТК128",
+    "alias": "0128",
+    "addressFull": "МО, Балашиха, Пригородная ул., 90",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3147,
+    "title": "ТК293",
+    "alias": "0293",
+    "addressFull": "Москва, Дмитровское ш., 116Д",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3148,
+    "title": "ТК304",
+    "alias": "0304",
+    "addressFull": "Москва, Ярославское ш., 54",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3149,
+    "title": "ТК124",
+    "alias": "0124",
+    "addressFull": "Москва, 7-я Кожуховская улица, 9 (ТРЦ Мозаика)",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3150,
+    "title": "ТК27",
+    "alias": "0027",
+    "addressFull": "Москва, Энтузиастов ш., 80, ТЦ МаксСити",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3151,
+    "title": "ТК740",
+    "alias": "0740",
+    "addressFull": "Санкт-Петербург, Дунайский пр., 27к1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3153,
+    "title": "ТК725",
+    "alias": "0725",
+    "addressFull": "Санкт-Петербург, Костромской пр., 24А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3154,
+    "title": "ТК723",
+    "alias": "0723",
+    "addressFull": "Санкт-Петербург, Петергоф, Санкт-Петербургский пр., 60",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3155,
+    "title": "ТК49",
+    "alias": "0049",
+    "addressFull": "Санкт-Петербург, Лиговский проспект, 283А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3156,
+    "title": "ТК18",
+    "alias": "0018",
+    "addressFull": "Санкт-Петербург, улица Бабушкина, 125А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3157,
+    "title": "ТК10",
+    "alias": "0010",
+    "addressFull": "Санкт-Петербург, набережная Обводного канала, 118, корпус 7",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3158,
+    "title": "ТК4",
+    "alias": "0004",
+    "addressFull": "Санкт-Петербург, улица Бухарестская, 69А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3159,
+    "title": "ТК210",
+    "alias": "0210",
+    "addressFull": "Санкт-Петербург, Брантовская дорога, 3",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3160,
+    "title": "ТК48",
+    "alias": "0048",
+    "addressFull": "ЛО, Кудрово, Строителей пр., 7",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3162,
+    "title": "ТК183",
+    "alias": "0183",
+    "addressFull": "Москва, Чечерский пр-д, д. 51",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3163,
+    "title": "ТК2",
+    "alias": "0002",
+    "addressFull": "Санкт-Петербург, улица Савушкина, 112А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3164,
+    "title": "ТК267",
+    "alias": "0267",
+    "addressFull": "Санкт-Петербург, проспект Пискарёвский, 59А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3165,
+    "title": "ТК296",
+    "alias": "0296",
+    "addressFull": "Москва, Ореховый бульвар, 22а",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3166,
+    "title": "ТК292",
+    "alias": "0292",
+    "addressFull": "Москва, д. Говорово, МКАД 47-й км, стр. 1",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3167,
+    "title": "ТК291",
+    "alias": "0291",
+    "addressFull": "Москва, Бибиревская ул., 10, к.2",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3168,
+    "title": "ТК266",
+    "alias": "0266",
+    "addressFull": "Санкт-Петербург, проспект Шуваловский, 45А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3169,
+    "title": "ТК271",
+    "alias": "0271",
+    "addressFull": "Санкт-Петербург, улица Симонова, 13/2, литера А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3170,
+    "title": "ТК51",
+    "alias": "0051",
+    "addressFull": "Нижний Новгород, Родионова ул., 200",
+    "regionId": 7,
+    "marketType": "HM"
+  },
+  {
+    "id": 3171,
+    "title": "ТК54",
+    "alias": "0054",
+    "addressFull": "Нижний Новгород, Московское ш., 30В",
+    "regionId": 7,
+    "marketType": "HM"
+  },
+  {
+    "id": 3172,
+    "title": "ТК208",
+    "alias": "0208",
+    "addressFull": "Нижний Новгород, Ореховская ул., 15/1",
+    "regionId": 7,
+    "marketType": "HM"
+  },
+  {
+    "id": 3181,
+    "title": "ТК221",
+    "alias": "0221",
+    "addressFull": "Казань, Зорге ул., 11Б, ТЦ Горки-парк",
+    "regionId": 11,
+    "marketType": "HM"
+  },
+  {
+    "id": 3182,
+    "title": "ТК219",
+    "alias": "0219",
+    "addressFull": "Казань, Адоратского ул, 21А к2",
+    "regionId": 11,
+    "marketType": "HM"
+  },
+  {
+    "id": 3184,
+    "title": "ТК11",
+    "alias": "0011",
+    "addressFull": "Санкт-Петербург, улица Руставели, 61А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3185,
+    "title": "ТК7",
+    "alias": "0007",
+    "addressFull": "Санкт-Петербург, Дальневосточный проспект, 16, корпус 1",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3186,
+    "title": "ТК8",
+    "alias": "0008",
+    "addressFull": "Санкт-Петербург, поселок Шушары, Московское шоссе, 16А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3187,
+    "title": "ТК9",
+    "alias": "0009",
+    "addressFull": "Санкт-Петербург, улица Уральская, 29, корпус 1А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3188,
+    "title": "ТК5",
+    "alias": "0005",
+    "addressFull": "Санкт-Петербург, Выборгское шоссе, 11А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3189,
+    "title": "ТК20",
+    "alias": "0020",
+    "addressFull": "Ленинградская область, Тосненский район, поселок Тельмана, 2Б",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3190,
+    "title": "ТК166",
+    "alias": "0166",
+    "addressFull": "Саратов, Блинова ул., 50",
+    "regionId": 91,
+    "marketType": "HM"
+  },
+  {
+    "id": 3191,
+    "title": "ТК191",
+    "alias": "0191",
+    "addressFull": "Ростов-на-Дону, 14-я линия ул., 84",
+    "regionId": 23,
+    "marketType": "HM"
+  },
+  {
+    "id": 3192,
+    "title": "ТК45",
+    "alias": "0045",
+    "addressFull": "Ростов-на-Дону, Доватора ул., 267",
+    "regionId": 23,
+    "marketType": "HM"
+  },
+  {
+    "id": 3193,
+    "title": "ТК32",
+    "alias": "0032",
+    "addressFull": "Волгоград, Университетский пр., 105",
+    "regionId": 17,
+    "marketType": "HM"
+  },
+  {
+    "id": 3194,
+    "title": "ТК284",
+    "alias": "0284",
+    "addressFull": "Набережные Челны, Набережночелнинский проспект, 13А",
+    "regionId": 139,
+    "marketType": "HM"
+  },
+  {
+    "id": 3203,
+    "title": "ТК121",
+    "alias": "0121",
+    "addressFull": "Воронеж, Домостроителей ул., 24",
+    "regionId": 27,
+    "marketType": "HM"
+  },
+  {
+    "id": 3204,
+    "title": "ТК185",
+    "alias": "0185",
+    "addressFull": "Самара, Московское ш., 205",
+    "regionId": 31,
+    "marketType": "HM"
+  },
+  {
+    "id": 3205,
+    "title": "ТК196",
+    "alias": "0196",
+    "addressFull": "МО, Домодедово, Кирова ул., 28",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3206,
+    "title": "ТК117",
+    "alias": "0117",
+    "addressFull": "Воронеж, Московский пр. 129/1",
+    "regionId": 27,
+    "marketType": "HM"
+  },
+  {
+    "id": 3207,
+    "title": "ТК298",
+    "alias": "0298",
+    "addressFull": "Москва, 2й км МКАД, д.2",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3208,
+    "title": "ТК39",
+    "alias": "0039",
+    "addressFull": "Краснодар, Российская ул., 257",
+    "regionId": 15,
+    "marketType": "HM"
+  },
+  {
+    "id": 3209,
+    "title": "ТК286",
+    "alias": "0286",
+    "addressFull": "Саратов, Верхняя ул., 17, корпус 1",
+    "regionId": 91,
+    "marketType": "HM"
+  },
+  {
+    "id": 3210,
+    "title": "ТК6",
+    "alias": "0006",
+    "addressFull": "Санкт-Петербург, Таллиннское шоссе, 159",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3211,
+    "title": "ТК179",
+    "alias": "0179",
+    "addressFull": "Краснодар, Западный Обход ул., 29",
+    "regionId": 15,
+    "marketType": "HM"
+  },
+  {
+    "id": 3216,
+    "title": "ТК172",
+    "alias": "0172",
+    "addressFull": "Владимир, Московское ш., 2",
+    "regionId": 45,
+    "marketType": "HM"
+  },
+  {
+    "id": 3217,
+    "title": "ТК38",
+    "alias": "0038",
+    "addressFull": "Краснодар, Восточный Обход ул., 19",
+    "regionId": 15,
+    "marketType": "HM"
+  },
+  {
+    "id": 3218,
+    "title": "ТК26",
+    "alias": "0026",
+    "addressFull": "Псков, Рижский пр., 96Б",
+    "regionId": 85,
+    "marketType": "HM"
+  },
+  {
+    "id": 3219,
+    "title": "ТК136",
+    "alias": "0136",
+    "addressFull": "Волгоград, Космонавтов ул., 30",
+    "regionId": 17,
+    "marketType": "HM"
+  },
+  {
+    "id": 3220,
+    "title": "ТК58",
+    "alias": "0058",
+    "addressFull": "Казань, Габишева ул., 32",
+    "regionId": 11,
+    "marketType": "HM"
+  },
+  {
+    "id": 3221,
+    "title": "ТК107",
+    "alias": "0107",
+    "addressFull": "Великий Новгород, Псковская ул., 33",
+    "regionId": 43,
+    "marketType": "HM"
+  },
+  {
+    "id": 3222,
+    "title": "ТК56",
+    "alias": "0056",
+    "addressFull": "Чебоксары, Тракторостроителей пр., 76",
+    "regionId": 113,
+    "marketType": "HM"
+  },
+  {
+    "id": 3223,
+    "title": "ТК65",
+    "alias": "0065",
+    "addressFull": "Нижнекамск, Лесная ул., 14",
+    "regionId": 143,
+    "marketType": "HM"
+  },
+  {
+    "id": 3224,
+    "title": "ТК30",
+    "alias": "0030",
+    "addressFull": "Уфа, Сипайловская ул., 1",
+    "regionId": 5,
+    "marketType": "HM"
+  },
+  {
+    "id": 3225,
+    "title": "ТК241",
+    "alias": "0241",
+    "addressFull": "Самара, Красноармейская ул., 131, ТЦ Гудок",
+    "regionId": 31,
+    "marketType": "HM"
+  },
+  {
+    "id": 3226,
+    "title": "ТК200",
+    "alias": "0200",
+    "addressFull": "Уфа, Бакалинская ул., 27, ТЦ Ультра",
+    "regionId": 5,
+    "marketType": "HM"
+  },
+  {
+    "id": 3229,
+    "title": "ТК118",
+    "alias": "0118",
+    "addressFull": "Ярославль, Тутаевское ш., 1",
+    "regionId": 117,
+    "marketType": "HM"
+  },
+  {
+    "id": 3230,
+    "title": "ТК215",
+    "alias": "0215",
+    "addressFull": "Таганрог, 2-я Советская ул., 74 А-Б",
+    "regionId": 163,
+    "marketType": "HM"
+  },
+  {
+    "id": 3231,
+    "title": "ТК303",
+    "alias": "0303",
+    "addressFull": "Ярославль, Московский пр., 108, ТЦ Шоколад",
+    "regionId": 117,
+    "marketType": "HM"
+  },
+  {
+    "id": 3232,
+    "title": "ТК33",
+    "alias": "0033",
+    "addressFull": "Ростов-на-Дону, Аксайский пр., 2",
+    "regionId": 23,
+    "marketType": "HM"
+  },
+  {
+    "id": 3235,
+    "title": "ТК202",
+    "alias": "0202",
+    "addressFull": "Уфа, Пархоменко ул., 156, ТЦ Яй",
+    "regionId": 5,
+    "marketType": "HM"
+  },
+  {
+    "id": 3236,
+    "title": "ТК50",
+    "alias": "0050",
+    "addressFull": "Йошкар-Ола, Логинова ул., 10",
+    "regionId": 57,
+    "marketType": "HM"
+  },
+  {
+    "id": 3237,
+    "title": "ТК111",
+    "alias": "0111",
+    "addressFull": "Рязань, Тимуровцев ул., 3 А",
+    "regionId": 87,
+    "marketType": "HM"
+  },
+  {
+    "id": 3238,
+    "title": "ТК158",
+    "alias": "0158",
+    "addressFull": "Энгельс, Красноярская ул., 5Б",
+    "regionId": 171,
+    "marketType": "HM"
+  },
+  {
+    "id": 3239,
+    "title": "ТК220",
+    "alias": "0220",
+    "addressFull": "Казань, Копылова ул., 1Б",
+    "regionId": 11,
+    "marketType": "HM"
+  },
+  {
+    "id": 3240,
+    "title": "ТК55",
+    "alias": "0055",
+    "addressFull": "Набережные Челны, Автозаводский пр., 62",
+    "regionId": 139,
+    "marketType": "HM"
+  },
+  {
+    "id": 3241,
+    "title": "ТК214",
+    "alias": "0214",
+    "addressFull": "ЛО, п. Бугры, Южная ул., 5",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3242,
+    "title": "ТК175",
+    "alias": "0175",
+    "addressFull": "МО, Серпухов, д. Борисово, 111А",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3243,
+    "title": "ТК177",
+    "alias": "0177",
+    "addressFull": "Ижевск, Кирова ул., 146",
+    "regionId": 53,
+    "marketType": "HM"
+  },
+  {
+    "id": 3244,
+    "title": "ТК242",
+    "alias": "0242",
+    "addressFull": "Череповец, Кирилловское ш., 50А",
+    "regionId": 179,
+    "marketType": "HM"
+  },
+  {
+    "id": 3245,
+    "title": "ТК63",
+    "alias": "0063",
+    "addressFull": "Пенза, Строителей пр., 2Б",
+    "regionId": 79,
+    "marketType": "HM"
+  },
+  {
+    "id": 3247,
+    "title": "ТК264",
+    "alias": "0264",
+    "addressFull": "Санкт-Петербург, Гостилицкое ш., 58 лит А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3248,
+    "title": "ТК41",
+    "alias": "0041",
+    "addressFull": "Волжский, Ленина пр., 313",
+    "regionId": 129,
+    "marketType": "HM"
+  },
+  {
+    "id": 3249,
+    "title": "ТК59",
+    "alias": "0059",
+    "addressFull": "Саратов, Усть Курдюмская ул., 73",
+    "regionId": 91,
+    "marketType": "HM"
+  },
+  {
+    "id": 3250,
+    "title": "ТК165",
+    "alias": "0165",
+    "addressFull": "Ижевск, Баранова ул., 87, ТЦ Матрица",
+    "regionId": 53,
+    "marketType": "HM"
+  },
+  {
+    "id": 3251,
+    "title": "ТК57",
+    "alias": "0057",
+    "addressFull": "Уфа, Бельская ул., 70",
+    "regionId": 5,
+    "marketType": "HM"
+  },
+  {
+    "id": 3252,
+    "title": "ТК134",
+    "alias": "0134",
+    "addressFull": "Ставрополь, Доваторцев ул., 75А, ТЦ Космос",
+    "regionId": 95,
+    "marketType": "HM"
+  },
+  {
+    "id": 3253,
+    "title": "ТК122",
+    "alias": "0122",
+    "addressFull": "Белгород, Победы ул., 83б",
+    "regionId": 39,
+    "marketType": "HM"
+  },
+  {
+    "id": 3254,
+    "title": "ТК66",
+    "alias": "0066",
+    "addressFull": "Саранск, Волгоградская ул., 71, ТЦ Сити-Парк",
+    "regionId": 89,
+    "marketType": "HM"
+  },
+  {
+    "id": 3255,
+    "title": "ТК174",
+    "alias": "0174",
+    "addressFull": "Пенза, Антонова ул., 18В, ТЦ Семейный",
+    "regionId": 79,
+    "marketType": "EC"
+  },
+  {
+    "id": 3256,
+    "title": "ТК201",
+    "alias": "0201",
+    "addressFull": "МО, Видное, ул. Старо-Нагорная, д. 20",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3257,
+    "title": "ТК17",
+    "alias": "0017",
+    "addressFull": "Санкт-Петербург, проспект Будённого, 31, корпус 1",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3258,
+    "title": "ТК279",
+    "alias": "0279",
+    "addressFull": "Черкесск, Ленина ул., 387",
+    "regionId": 115,
+    "marketType": "HM"
+  },
+  {
+    "id": 3259,
+    "title": "ТК31",
+    "alias": "0031",
+    "addressFull": "Астрахань, Николая Островского ул., 146А",
+    "regionId": 35,
+    "marketType": "HM"
+  },
+  {
+    "id": 3260,
+    "title": "ТК52",
+    "alias": "0052",
+    "addressFull": "Тольятти, Южное ш., 4",
+    "regionId": 167,
+    "marketType": "HM"
+  },
+  {
+    "id": 3261,
+    "title": "ТК302",
+    "alias": "0302",
+    "addressFull": "Москва, Большая Черемушкинская ул., 1",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3262,
+    "title": "ТК67",
+    "alias": "0067",
+    "addressFull": "Альметьевск, Ленина ул., 132",
+    "regionId": 119,
+    "marketType": "HM"
+  },
+  {
+    "id": 3263,
+    "title": "ТК25",
+    "alias": "0025",
+    "addressFull": "Армавир, Песчаная ул., 40/1",
+    "regionId": 121,
+    "marketType": "HM"
+  },
+  {
+    "id": 3265,
+    "title": "ТК217",
+    "alias": "0217",
+    "addressFull": "Самара, Аэродромная ул., 47А, ТЦ Аврора-молл",
+    "regionId": 31,
+    "marketType": "HM"
+  },
+  {
+    "id": 3267,
+    "title": "ТК60",
+    "alias": "0060",
+    "addressFull": "Тольятти, Ульяны Громовой ул., 25, ТЦ Мебель-молл",
+    "regionId": 167,
+    "marketType": "HM"
+  },
+  {
+    "id": 3269,
+    "title": "ТК155",
+    "alias": "0155",
+    "addressFull": "Иваново, Карла Маркса ул., 3",
+    "regionId": 51,
+    "marketType": "HM"
+  },
+  {
+    "id": 3271,
+    "title": "ТК157",
+    "alias": "0157",
+    "addressFull": "Орёл, Московское ш., 56",
+    "regionId": 75,
+    "marketType": "HM"
+  },
+  {
+    "id": 3273,
+    "title": "ТК123",
+    "alias": "0123",
+    "addressFull": "Белгород, Щорса ул., 43А",
+    "regionId": 39,
+    "marketType": "HM"
+  },
+  {
+    "id": 3275,
+    "title": "ТК36",
+    "alias": "0036",
+    "addressFull": "Ульяновск, Созидателей пр., 112",
+    "regionId": 107,
+    "marketType": "HM"
+  },
+  {
+    "id": 3277,
+    "title": "ТК240",
+    "alias": "0240",
+    "addressFull": "Оренбург, Чкалова ул., 51",
+    "regionId": 77,
+    "marketType": "HM"
+  },
+  {
+    "id": 3279,
+    "title": "ТК148",
+    "alias": "0148",
+    "addressFull": "Липецк, М.И. Неделина ул., 4",
+    "regionId": 69,
+    "marketType": "HM"
+  },
+  {
+    "id": 3281,
+    "title": "ТК34",
+    "alias": "0034",
+    "addressFull": "Новороссийск, Ленина ул., 7",
+    "regionId": 149,
+    "marketType": "HM"
+  },
+  {
+    "id": 3283,
+    "title": "ТК168",
+    "alias": "0168",
+    "addressFull": "МО, Истра, Московская ул., уч. 61",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3285,
+    "title": "ТК114",
+    "alias": "0114",
+    "addressFull": "Тверь, Московское ш., 16/3",
+    "regionId": 99,
+    "marketType": "HM"
+  },
+  {
+    "id": 3287,
+    "title": "ТК182",
+    "alias": "0182",
+    "addressFull": "Москва, Ленинский пр., 123",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3289,
+    "title": "ТК142",
+    "alias": "0142",
+    "addressFull": "МО, Троицк, 42 км Калужского ш., 6",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3291,
+    "title": "ТК163",
+    "alias": "0163",
+    "addressFull": "Мурманск, Шевченко ул., 34",
+    "regionId": 73,
+    "marketType": "HM"
+  },
+  {
+    "id": 3293,
+    "title": "ТК194",
+    "alias": "0194",
+    "addressFull": "Астрахань, Яблочкова ул., 2",
+    "regionId": 35,
+    "marketType": "HM"
+  },
+  {
+    "id": 3295,
+    "title": "ТК35",
+    "alias": "0035",
+    "addressFull": "Новороссийск, Григорьева ул., 1",
+    "regionId": 149,
+    "marketType": "HM"
+  },
+  {
+    "id": 3297,
+    "title": "ТК156",
+    "alias": "0156",
+    "addressFull": "Энгельс, Химиков пр., 1, ТЦ Лидер",
+    "regionId": 171,
+    "marketType": "HM"
+  },
+  {
+    "id": 3299,
+    "title": "ТК248",
+    "alias": "0248",
+    "addressFull": "Оренбург, Рокоссовского ул., 2",
+    "regionId": 77,
+    "marketType": "HM"
+  },
+  {
+    "id": 3301,
+    "title": "ТК188",
+    "alias": "0188",
+    "addressFull": "Липецк, Катукова ул., 51, ТЦ Ривьера",
+    "regionId": 69,
+    "marketType": "HM"
+  },
+  {
+    "id": 3303,
+    "title": "ТК299",
+    "alias": "0299",
+    "addressFull": "Ростов-на-Дону, Михаила Нагибина ул., 17",
+    "regionId": 23,
+    "marketType": "HM"
+  },
+  {
+    "id": 3305,
+    "title": "ТК306",
+    "alias": "0306",
+    "addressFull": "Майкоп, Степная ул., 190, ТЦ Майкоп - Молл",
+    "regionId": 71,
+    "marketType": "HM"
+  },
+  {
+    "id": 3307,
+    "title": "ТК164",
+    "alias": "0164",
+    "addressFull": "Самара, Физкультурная ул., 141",
+    "regionId": 31,
+    "marketType": "HM"
+  },
+  {
+    "id": 3309,
+    "title": "ТК225",
+    "alias": "0225",
+    "addressFull": "Уфа, Ферина ул, 29, ТЦ Акварин",
+    "regionId": 5,
+    "marketType": "HM"
+  },
+  {
+    "id": 3311,
+    "title": "ТК80",
+    "alias": "0080",
+    "addressFull": "Новосибирск, Петухова ул., 73",
+    "regionId": 19,
+    "marketType": "HM"
+  },
+  {
+    "id": 3313,
+    "title": "ТК115",
+    "alias": "0115",
+    "addressFull": "Брянск, Объездная ул., 30, ТЦ Аэропарк",
+    "regionId": 41,
+    "marketType": "HM"
+  },
+  {
+    "id": 3315,
+    "title": "ТК132",
+    "alias": "0132",
+    "addressFull": "Смоленск, 25 Cентября ул., 35а, ТЦ Макси",
+    "regionId": 93,
+    "marketType": "HM"
+  },
+  {
+    "id": 3317,
+    "title": "ТК150",
+    "alias": "0150",
+    "addressFull": "МО, с. Тарасовка, Большая Тарасовская ул., владение 6",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3319,
+    "title": "ТК260",
+    "alias": "0260",
+    "addressFull": "МО, Коломна, Астахова ул., 4к4",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3321,
+    "title": "ТК295",
+    "alias": "0295",
+    "addressFull": "Обнинск, Маркса пр., д. 45/1",
+    "regionId": 153,
+    "marketType": "HM"
+  },
+  {
+    "id": 3331,
+    "title": "ТК211",
+    "alias": "0211",
+    "addressFull": "Волгоград, Пролетарская ул., 8",
+    "regionId": 17,
+    "marketType": "HM"
+  },
+  {
+    "id": 3333,
+    "title": "ТК112",
+    "alias": "0112",
+    "addressFull": "Иваново, Строителей пр., 25",
+    "regionId": 51,
+    "marketType": "HM"
+  },
+  {
+    "id": 3347,
+    "title": "ТК269",
+    "alias": "0269",
+    "addressFull": "ЛО, Всеволожск, Дорога Жизни ш., 12",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3349,
+    "title": "ТК37",
+    "alias": "0037",
+    "addressFull": "Ульяновск, Олимпийский пр., 6",
+    "regionId": 107,
+    "marketType": "HM"
+  },
+  {
+    "id": 3355,
+    "title": "ТК71",
+    "alias": "0071",
+    "addressFull": "Новосибирск, Гусинобродское ш., 64",
+    "regionId": 19,
+    "marketType": "HM"
+  },
+  {
+    "id": 3357,
+    "title": "ТК216",
+    "alias": "0216",
+    "addressFull": "село Красное, улица Восстановления, 17, строение 1",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3359,
+    "title": "ТК294",
+    "alias": "0294",
+    "addressFull": "Нижний Новгород, Коминтерна ул., 11",
+    "regionId": 7,
+    "marketType": "HM"
+  },
+  {
+    "id": 3365,
+    "title": "ТК23",
+    "alias": "0023",
+    "addressFull": "Вологда, Окружное ш., 35",
+    "regionId": 47,
+    "marketType": "HM"
+  },
+  {
+    "id": 3367,
+    "title": "ТК316",
+    "alias": "0316",
+    "addressFull": "Ленинградская область, деревня Новое Девяткино, улица Главная, 60А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3369,
+    "title": "ТК44",
+    "alias": "0044",
+    "addressFull": "Железноводск, Геологическая ул., 29",
+    "regionId": 133,
+    "marketType": "HM"
+  },
+  {
+    "id": 3375,
+    "title": "ТК28",
+    "alias": "0028",
+    "addressFull": "Курск, Энгельса ул., 115Д",
+    "regionId": 67,
+    "marketType": "HM"
+  },
+  {
+    "id": 3377,
+    "title": "ТК199",
+    "alias": "0199",
+    "addressFull": "Стерлитамак, Худайбердина ул., 120, ТЦ Фабри",
+    "regionId": 159,
+    "marketType": "HM"
+  },
+  {
+    "id": 3379,
+    "title": "ТК167",
+    "alias": "0167",
+    "addressFull": "Орск, Ленина пр., 168",
+    "regionId": 155,
+    "marketType": "HM"
+  },
+  {
+    "id": 3381,
+    "title": "ТК244",
+    "alias": "0244",
+    "addressFull": "Кострома, мкр-н Давыдовский-3, 11",
+    "regionId": 63,
+    "marketType": "HM"
+  },
+  {
+    "id": 3391,
+    "title": "ТК152",
+    "alias": "0152",
+    "addressFull": "Димитровград, Свирская ул., 45",
+    "regionId": 131,
+    "marketType": "HM"
+  },
+  {
+    "id": 3393,
+    "title": "ТК40",
+    "alias": "0040",
+    "addressFull": "Ижевск, Камбарская ул., 110",
+    "regionId": 53,
+    "marketType": "HM"
+  },
+  {
+    "id": 3395,
+    "title": "ТК238",
+    "alias": "0238",
+    "addressFull": "Казань, Закиева ул., д.10",
+    "regionId": 11,
+    "marketType": "HM"
+  },
+  {
+    "id": 3405,
+    "title": "ТК151",
+    "alias": "0151",
+    "addressFull": "Балаково, Комарова ул., 117",
+    "regionId": 123,
+    "marketType": "HM"
+  },
+  {
+    "id": 3407,
+    "title": "ТК224",
+    "alias": "0224",
+    "addressFull": "ЛО, Всеволожск, Колтушское ш., 305",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3409,
+    "title": "ТК312",
+    "alias": "0312",
+    "addressFull": "ЛО, Выборг, Железнодорожный тупик, 4, ТЦ Кубус",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3411,
+    "title": "ТК95",
+    "alias": "0095",
+    "addressFull": "Новосибирск, Мясниковой ул., 29",
+    "regionId": 19,
+    "marketType": "HM"
+  },
+  {
+    "id": 3413,
+    "title": "ТК77",
+    "alias": "0077",
+    "addressFull": "Новосибирск, Кирзаводская ул., 1А",
+    "regionId": 19,
+    "marketType": "HM"
+  },
+  {
+    "id": 3415,
+    "title": "ТК161",
+    "alias": "0161",
+    "addressFull": "Калуга, Грабцевское ш., 59",
+    "regionId": 59,
+    "marketType": "HM"
+  },
+  {
+    "id": 3421,
+    "title": "ТК311",
+    "alias": "0311",
+    "addressFull": "Псков, Труда ул., 54",
+    "regionId": 85,
+    "marketType": "HM"
+  },
+  {
+    "id": 3427,
+    "title": "ТК735",
+    "alias": "0735",
+    "addressFull": "ЛО, Мурино, Оборонная ул, 37 к.1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3429,
+    "title": "ТК12",
+    "alias": "0012",
+    "addressFull": "Санкт-Петербург, улица Хасанская, 17, корпус 1А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3431,
+    "title": "ТК3",
+    "alias": "0003",
+    "addressFull": "Санкт-Петербург, улица Шереметьевская, 11А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3433,
+    "title": "ТК268",
+    "alias": "0268",
+    "addressFull": "Санкт-Петербург, улица Планерная, 17А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3435,
+    "title": "ТК19",
+    "alias": "0019",
+    "addressFull": "Санкт-Петербург, Обуховской Обороны пр., 305",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3439,
+    "title": "ТК119",
+    "alias": "0119",
+    "addressFull": "Ярославль, Авиаторов пр., 149, ТЦ Космос",
+    "regionId": 117,
+    "marketType": "HM"
+  },
+  {
+    "id": 3441,
+    "title": "ТК76",
+    "alias": "0076",
+    "addressFull": "Омск, 70 лет Октября ул., 25/3",
+    "regionId": 21,
+    "marketType": "HM"
+  },
+  {
+    "id": 3443,
+    "title": "ТК73",
+    "alias": "0073",
+    "addressFull": "Новосибирск, Большевистская ул., 52/1",
+    "regionId": 19,
+    "marketType": "HM"
+  },
+  {
+    "id": 3445,
+    "title": "ТК319",
+    "alias": "0319",
+    "addressFull": "Санкт-Петербург, Колпинское шоссе, 32, строение 1",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3447,
+    "title": "ТК130",
+    "alias": "0130",
+    "addressFull": "МО, Сергиев Посад, Новоугличское ш., 85, ТЦ Капитолий",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3449,
+    "title": "ТК137",
+    "alias": "0137",
+    "addressFull": "Омск, Красноярский тракт ул., 22А",
+    "regionId": 21,
+    "marketType": "HM"
+  },
+  {
+    "id": 3455,
+    "title": "ТК78",
+    "alias": "0078",
+    "addressFull": "Омск, 21-я Амурская ул., 21",
+    "regionId": 21,
+    "marketType": "HM"
+  },
+  {
+    "id": 3457,
+    "title": "ТК262",
+    "alias": "0262",
+    "addressFull": "Мурманск, Радищева ул., 2",
+    "regionId": 73,
+    "marketType": "HM"
+  },
+  {
+    "id": 3459,
+    "title": "ТК81",
+    "alias": "0081",
+    "addressFull": "Омск, Сибирский пр., 7",
+    "regionId": 21,
+    "marketType": "HM"
+  },
+  {
+    "id": 3465,
+    "title": "ТК603",
+    "alias": "0603",
+    "addressFull": "МО, Орехово-Зуево, Ленина ул., 44, ТЦ Никольское",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3471,
+    "title": "ТК79",
+    "alias": "0079",
+    "addressFull": "Омск, Лукашевича ул., 33",
+    "regionId": 21,
+    "marketType": "HM"
+  },
+  {
+    "id": 3473,
+    "title": "ТК24",
+    "alias": "0024",
+    "addressFull": "Череповец, Шекснинский пр., 2",
+    "regionId": 179,
+    "marketType": "HM"
+  },
+  {
+    "id": 3475,
+    "title": "ТК615",
+    "alias": "0615",
+    "addressFull": "МО, Ногинск, 2-я Глуховская ул., 8, стр. 1,2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3477,
+    "title": "ТК667",
+    "alias": "0667",
+    "addressFull": "МО, Нахабино, Школьная ул., 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3479,
+    "title": "ТК92",
+    "alias": "0092",
+    "addressFull": "Сургут, 30 лет Победы ул., 74",
+    "regionId": 161,
+    "marketType": "HM"
+  },
+  {
+    "id": 3481,
+    "title": "ТК230",
+    "alias": "0230",
+    "addressFull": "Екатеринбург, Таганская ул., 60 А, лит. 27",
+    "regionId": 9,
+    "marketType": "HM"
+  },
+  {
+    "id": 3483,
+    "title": "ТК69",
+    "alias": "0069",
+    "addressFull": "Челябинск, Блюхера ул., 126",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 3485,
+    "title": "ТК209",
+    "alias": "0209",
+    "addressFull": "Тюмень, Алебашевская ул., 19, ТЦ Зеленый берег",
+    "regionId": 105,
+    "marketType": "HM"
+  },
+  {
+    "id": 3491,
+    "title": "ТК153",
+    "alias": "0153",
+    "addressFull": "Красноярск, Ястынская ул. , 19Д",
+    "regionId": 13,
+    "marketType": "HM"
+  },
+  {
+    "id": 3493,
+    "title": "ТК144",
+    "alias": "0144",
+    "addressFull": "Ставрополь, Батайская ул., 2А",
+    "regionId": 95,
+    "marketType": "HM"
+  },
+  {
+    "id": 3495,
+    "title": "ТК176",
+    "alias": "0176",
+    "addressFull": "Каменск-Уральский, Суворова ул., 48",
+    "regionId": 135,
+    "marketType": "HM"
+  },
+  {
+    "id": 3497,
+    "title": "ТК140",
+    "alias": "0140",
+    "addressFull": "Красноярск, Дмитрия Мартынова ул., 12, ТЦ Покровский",
+    "regionId": 13,
+    "marketType": "HM"
+  },
+  {
+    "id": 3503,
+    "title": "ТК46",
+    "alias": "0046",
+    "addressFull": "Таганрог, Большая Бульварная ул., 15, ТЦ Парус",
+    "regionId": 163,
+    "marketType": "HM"
+  },
+  {
+    "id": 3505,
+    "title": "ТК135",
+    "alias": "0135",
+    "addressFull": "Тобольск, 15-ый мкр., стр. 21",
+    "regionId": 165,
+    "marketType": "HM"
+  },
+  {
+    "id": 3507,
+    "title": "ТК146",
+    "alias": "0146",
+    "addressFull": "Тюмень, Тобольский тракт, 101",
+    "regionId": 105,
+    "marketType": "HM"
+  },
+  {
+    "id": 3509,
+    "title": "ТК100",
+    "alias": "0100",
+    "addressFull": "Ханты-Мансийск, Объездная ул., 9",
+    "regionId": 109,
+    "marketType": "HM"
+  },
+  {
+    "id": 3511,
+    "title": "ТК15",
+    "alias": "0015",
+    "addressFull": "Санкт-Петербург, поселок Парголово, Выборгское шоссе, 216А, корпус 1",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3513,
+    "title": "ТК14",
+    "alias": "0014",
+    "addressFull": "Великий Новгород, Великая ул., 22А",
+    "regionId": 43,
+    "marketType": "HM"
+  },
+  {
+    "id": 3515,
+    "title": "ТК229",
+    "alias": "0229",
+    "addressFull": "Екатеринбург, Партсъезда ул., 22, стр.2",
+    "regionId": 9,
+    "marketType": "HM"
+  },
+  {
+    "id": 3517,
+    "title": "ТК89",
+    "alias": "0089",
+    "addressFull": "Кемерово, Ленинградский пр., 28В",
+    "regionId": 61,
+    "marketType": "HM"
+  },
+  {
+    "id": 3519,
+    "title": "ТК247",
+    "alias": "0247",
+    "addressFull": "Красноярск, Мичурина ул., д.77",
+    "regionId": 13,
+    "marketType": "HM"
+  },
+  {
+    "id": 3521,
+    "title": "ТК204",
+    "alias": "0204",
+    "addressFull": "Архангельск, пр. Московский, д. 12",
+    "regionId": 33,
+    "marketType": "HM"
+  },
+  {
+    "id": 3523,
+    "title": "ТК93",
+    "alias": "0093",
+    "addressFull": "Сургут, Югорский тракт, 2",
+    "regionId": 161,
+    "marketType": "HM"
+  },
+  {
+    "id": 3529,
+    "title": "ТК228",
+    "alias": "0228",
+    "addressFull": "Екатеринбург, проспект Космонавтов, 1В/1",
+    "regionId": 9,
+    "marketType": "HM"
+  },
+  {
+    "id": 3531,
+    "title": "ТК265",
+    "alias": "0265",
+    "addressFull": "Санкт-Петербург, Парашютная ул., 60А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3533,
+    "title": "ТК178",
+    "alias": "0178",
+    "addressFull": "Кемерово, Кузнецкий пр., 33",
+    "regionId": 61,
+    "marketType": "HM"
+  },
+  {
+    "id": 3535,
+    "title": "ТК91",
+    "alias": "0091",
+    "addressFull": "Тюмень, Мельникайте ул., 139",
+    "regionId": 105,
+    "marketType": "HM"
+  },
+  {
+    "id": 3537,
+    "title": "ТК277",
+    "alias": "0277",
+    "addressFull": "МО, Наро-Фоминск, пл. Свободы, д. 2, кор. ч. 1, ТЦ Воскресенский Пассаж",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3539,
+    "title": "ТК16",
+    "alias": "0016",
+    "addressFull": "Петрозаводск, Ленинградская ул., 13",
+    "regionId": 83,
+    "marketType": "HM"
+  },
+  {
+    "id": 3541,
+    "title": "ТК139",
+    "alias": "0139",
+    "addressFull": "Кемерово, Баумана ул., 20",
+    "regionId": 61,
+    "marketType": "HM"
+  },
+  {
+    "id": 3543,
+    "title": "ТК233",
+    "alias": "0233",
+    "addressFull": "Новокузнецк, Хлебозаводская ул., 19",
+    "regionId": 147,
+    "marketType": "HM"
+  },
+  {
+    "id": 3545,
+    "title": "ТК149",
+    "alias": "0149",
+    "addressFull": "Новочеркасск, Гагарина ул., 2Б",
+    "regionId": 151,
+    "marketType": "HM"
+  },
+  {
+    "id": 3547,
+    "title": "ТК141",
+    "alias": "0141",
+    "addressFull": "Новокузнецк, Зорге ул., 7А",
+    "regionId": 147,
+    "marketType": "HM"
+  },
+  {
+    "id": 3549,
+    "title": "ТК218",
+    "alias": "0218",
+    "addressFull": "Архангельск, Советская ул., 25, ТЦ Соломбала",
+    "regionId": 33,
+    "marketType": "HM"
+  },
+  {
+    "id": 3551,
+    "title": "ТК213",
+    "alias": "0213",
+    "addressFull": "Челябинск, 62/1, Копейское ш., ТЦ Алмаз",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 3553,
+    "title": "ТК246",
+    "alias": "0246",
+    "addressFull": "МО, Луховицы, Пушкина ул., 125, ТЦ КАДО",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3555,
+    "title": "ТК673",
+    "alias": "0673",
+    "addressFull": "Москва, Беломорская ул., 16а",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3557,
+    "title": "ТК680",
+    "alias": "0680",
+    "addressFull": "Москва, Зои и Александра Космодемьянских ул., 23",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3561,
+    "title": "ТК88",
+    "alias": "0088",
+    "addressFull": "Томск, Мира пр., 30",
+    "regionId": 101,
+    "marketType": "HM"
+  },
+  {
+    "id": 3563,
+    "title": "ТК75",
+    "alias": "0075",
+    "addressFull": "Барнаул, Павловский тракт, 156",
+    "regionId": 37,
+    "marketType": "HM"
+  },
+  {
+    "id": 3565,
+    "title": "ТК86",
+    "alias": "0086",
+    "addressFull": "Новокузнецк, Светлая ул., 7",
+    "regionId": 147,
+    "marketType": "HM"
+  },
+  {
+    "id": 3567,
+    "title": "ТК297",
+    "alias": "0297",
+    "addressFull": "Пермь, Героев Хасана ул., 105, ТЦ Шоколад",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 3569,
+    "title": "ТК94",
+    "alias": "0094",
+    "addressFull": "Тюмень, Республики ул., 291",
+    "regionId": 105,
+    "marketType": "HM"
+  },
+  {
+    "id": 3571,
+    "title": "ТК227",
+    "alias": "0227",
+    "addressFull": "Екатеринбург, проспект Академика Сахарова, 107/1",
+    "regionId": 9,
+    "marketType": "HM"
+  },
+  {
+    "id": 3573,
+    "title": "ТК61",
+    "alias": "0061",
+    "addressFull": "Нижний Тагил, Уральский пр., 75",
+    "regionId": 145,
+    "marketType": "HM"
+  },
+  {
+    "id": 3575,
+    "title": "ТК212",
+    "alias": "0212",
+    "addressFull": "Челябинск, Черкасская ул., 23",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 3577,
+    "title": "ТК82",
+    "alias": "0082",
+    "addressFull": "Омск, 10 лет Октября ул., 190, стр. 2",
+    "regionId": 21,
+    "marketType": "HM"
+  },
+  {
+    "id": 3579,
+    "title": "ТК270",
+    "alias": "0270",
+    "addressFull": "ЛО, Сосновый Бор, Академика Александрова ул., 2",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3581,
+    "title": "ТК72",
+    "alias": "0072",
+    "addressFull": "Новосибирск, Энергетиков пр., 9",
+    "regionId": 19,
+    "marketType": "HM"
+  },
+  {
+    "id": 3583,
+    "title": "ТК1",
+    "alias": "0001",
+    "addressFull": "Санкт-Петербург, Энергетиков пр., 16А",
+    "regionId": 3,
+    "marketType": "EC"
+  },
+  {
+    "id": 3585,
+    "title": "ТК154",
+    "alias": "0154",
+    "addressFull": "Челябинск, Братьев Кашириных ул., 75",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 3587,
+    "title": "ТК22",
+    "alias": "0022",
+    "addressFull": "Сыктывкар, Октябрьский пр., 141, ТЦ Макси",
+    "regionId": 97,
+    "marketType": "HM"
+  },
+  {
+    "id": 3589,
+    "title": "ТК160",
+    "alias": "0160",
+    "addressFull": "Москва, Волгоградский пр., 177, стр. 1",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3591,
+    "title": "ТК97",
+    "alias": "0097",
+    "addressFull": "Барнаул, Ленина пр., 102В, ТЦ Пионер",
+    "regionId": 37,
+    "marketType": "HM"
+  },
+  {
+    "id": 3593,
+    "title": "ТК203",
+    "alias": "0203",
+    "addressFull": "Екатеринбург, Сибирский тракт (дублер), 19/1",
+    "regionId": 9,
+    "marketType": "HM"
+  },
+  {
+    "id": 3595,
+    "title": "ТК42",
+    "alias": "0042",
+    "addressFull": "Пермь, Парковый пр., 66",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 3597,
+    "title": "ТК285",
+    "alias": "0285",
+    "addressFull": "Ноябрьск, Цоя ул., 22",
+    "regionId": 81,
+    "marketType": "HM"
+  },
+  {
+    "id": 3599,
+    "title": "ТК206",
+    "alias": "0206",
+    "addressFull": "Нижний Тагил, Свердловское ш., 31, ТЦ Ритейл-парк DEPO",
+    "regionId": 145,
+    "marketType": "HM"
+  },
+  {
+    "id": 3601,
+    "title": "ТК184",
+    "alias": "0184",
+    "addressFull": "Челябинск, Академика Сахарова ул., 15",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 3603,
+    "title": "ТК96",
+    "alias": "0096",
+    "addressFull": "Томск, Елизаровых ул., 13",
+    "regionId": 101,
+    "marketType": "HM"
+  },
+  {
+    "id": 3605,
+    "title": "ТК704",
+    "alias": "0704",
+    "addressFull": "Санкт-Петербург, пр-кт Юрия Гагарина 71, лит. А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3607,
+    "title": "ТК74",
+    "alias": "0074",
+    "addressFull": "Магнитогорск, Вокзальная ул., 23",
+    "regionId": 137,
+    "marketType": "HM"
+  },
+  {
+    "id": 3609,
+    "title": "ТК309",
+    "alias": "0309",
+    "addressFull": "Курган, Коли Мяготина ул., 8, ТЦ ГиперСити",
+    "regionId": 65,
+    "marketType": "HM"
+  },
+  {
+    "id": 3613,
+    "title": "ТК180",
+    "alias": "0180",
+    "addressFull": "Петрозаводск, Комсомольский пр., 27",
+    "regionId": 83,
+    "marketType": "HM"
+  },
+  {
+    "id": 3615,
+    "title": "ТК106",
+    "alias": "0106",
+    "addressFull": "Сыктывкар, Сысольское ш., 27",
+    "regionId": 97,
+    "marketType": "HM"
+  },
+  {
+    "id": 3617,
+    "title": "ТК13",
+    "alias": "0013",
+    "addressFull": "Санкт-Петербург, улица Вербная, 21А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3619,
+    "title": "ТК192",
+    "alias": "0192",
+    "addressFull": "Магнитогорск, Ленина ул., 119, ТЦ Тетрис",
+    "regionId": 137,
+    "marketType": "HM"
+  },
+  {
+    "id": 3621,
+    "title": "ТК236",
+    "alias": "0236",
+    "addressFull": "Иркутск, ул. Франк-Каменецкого, стр. 13/1",
+    "regionId": 55,
+    "marketType": "HM"
+  },
+  {
+    "id": 3623,
+    "title": "ТК126",
+    "alias": "0126",
+    "addressFull": "Иркутск, Сергеева ул., 3/5, ТЦ Сильвер Молл",
+    "regionId": 55,
+    "marketType": "HM"
+  },
+  {
+    "id": 3625,
+    "title": "ТК670",
+    "alias": "0670",
+    "addressFull": "МО, Одинцово, п. Трехгорка, Трехгорная ул., 6",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3627,
+    "title": "ТК317",
+    "alias": "0317",
+    "addressFull": "Нижневартовск, ул. Кузоваткина, д. 17",
+    "regionId": 141,
+    "marketType": "HM"
+  },
+  {
+    "id": 3629,
+    "title": "ТК263",
+    "alias": "0263",
+    "addressFull": "ЛО, Кингисепп, Крикковское ш., стр. 69",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3631,
+    "title": "ТК84",
+    "alias": "0084",
+    "addressFull": "Прокопьевск, Строителей пр., 18",
+    "regionId": 157,
+    "marketType": "HM"
+  },
+  {
+    "id": 3633,
+    "title": "ТК110",
+    "alias": "0110",
+    "addressFull": "Братск, Гагарина ул., 75",
+    "regionId": 127,
+    "marketType": "HM"
+  },
+  {
+    "id": 3635,
+    "title": "ТК712",
+    "alias": "0712",
+    "addressFull": "ЛО, Луга, Урицкого пр., 77, стр. 3",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3637,
+    "title": "ТК913",
+    "alias": "0913",
+    "addressFull": "Первоуральск, Космонавтов ул., 13",
+    "regionId": 9,
+    "marketType": "SM"
+  },
+  {
+    "id": 3641,
+    "title": "ТК272",
+    "alias": "0272",
+    "addressFull": "Санкт-Петербург, переулок Урхов, 7А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3643,
+    "title": "ТК273",
+    "alias": "0273",
+    "addressFull": "Санкт-Петербург, Юрия Гагарина пр., 34/2",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3645,
+    "title": "ТК318",
+    "alias": "0318",
+    "addressFull": "Санкт-Петербург, улица Коллонтай, 10А",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3647,
+    "title": "ТК68",
+    "alias": "0068",
+    "addressFull": "Шахты, Александровск-Грушевский пр., 13",
+    "regionId": 169,
+    "marketType": "HM"
+  },
+  {
+    "id": 3649,
+    "title": "ТК113",
+    "alias": "0113",
+    "addressFull": "Оренбург, Загородное ш., 36/1",
+    "regionId": 77,
+    "marketType": "HM"
+  },
+  {
+    "id": 3651,
+    "title": "ТК109",
+    "alias": "0109",
+    "addressFull": "Новокузнецк, Транспортная ул., 136",
+    "regionId": 147,
+    "marketType": "HM"
+  },
+  {
+    "id": 3653,
+    "title": "ТК810",
+    "alias": "0810",
+    "addressFull": "Бердск, Комсомольская ул., 15",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 3655,
+    "title": "ТК245",
+    "alias": "0245",
+    "addressFull": "Тюмень, Народная ул., 76",
+    "regionId": 105,
+    "marketType": "HM"
+  },
+  {
+    "id": 3657,
+    "title": "ТК301",
+    "alias": "0301",
+    "addressFull": "Челябинск, Артиллерийская ул., 136, ТЦ Горки",
+    "regionId": 25,
+    "marketType": "EC"
+  },
+  {
+    "id": 3659,
+    "title": "ТК29",
+    "alias": "0029",
+    "addressFull": "Москва, Борисовские Пруды ул., 26/2, ТЦ Братеево",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3661,
+    "title": "ТК307",
+    "alias": "0307",
+    "addressFull": "Казань, Павлюхина ул. 91, ТЦ Казан Молл",
+    "regionId": 11,
+    "marketType": "HM"
+  },
+  {
+    "id": 3691,
+    "title": "ТК741",
+    "alias": "0741",
+    "addressFull": "ЛО, Кириши, Героев пр., 33",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3697,
+    "title": "ТК746",
+    "alias": "0746",
+    "addressFull": "ЛО, Тихвин, Карла Маркса ул., 50Б",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3699,
+    "title": "ТК108",
+    "alias": "0108",
+    "addressFull": "МО, д. Шолохово, Дмитровское ш., 10",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3701,
+    "title": "ТК85",
+    "alias": "0085",
+    "addressFull": "Бийск, улица Митрофанова, 1/1",
+    "regionId": 125,
+    "marketType": "HM"
+  },
+  {
+    "id": 3703,
+    "title": "ТК609",
+    "alias": "0609",
+    "addressFull": "МО, Егорьевск, Советская ул., 4, стр. 4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3705,
+    "title": "ТК87",
+    "alias": "0087",
+    "addressFull": "Красноярск, 9 Мая ул., 62",
+    "regionId": 13,
+    "marketType": "HM"
+  },
+  {
+    "id": 3707,
+    "title": "ТК207",
+    "alias": "0207",
+    "addressFull": "Волгоград, Университетский пр., 2",
+    "regionId": 17,
+    "marketType": "HM"
+  },
+  {
+    "id": 3709,
+    "title": "ТК300",
+    "alias": "0300",
+    "addressFull": "Рязань, Солотчинское ш., 11",
+    "regionId": 87,
+    "marketType": "HM"
+  },
+  {
+    "id": 3711,
+    "title": "ТК237",
+    "alias": "0237",
+    "addressFull": "Ачинск, Юго-Восточный мкр., 65",
+    "regionId": 177,
+    "marketType": "HM"
+  },
+  {
+    "id": 3713,
+    "title": "ТК235",
+    "alias": "0235",
+    "addressFull": "Пермь, Гагарина бул., 65",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 3715,
+    "title": "ТК226",
+    "alias": "0226",
+    "addressFull": "Оренбург, Нежинское ш., д.2А",
+    "regionId": 77,
+    "marketType": "HM"
+  },
+  {
+    "id": 3717,
+    "title": "ТК223",
+    "alias": "0223",
+    "addressFull": "Красноярск, Свердловская ул., 73",
+    "regionId": 13,
+    "marketType": "HM"
+  },
+  {
+    "id": 3725,
+    "title": "ТК173",
+    "alias": "0173",
+    "addressFull": "Новосибирск, Бердское ш., 2",
+    "regionId": 19,
+    "marketType": "HM"
+  },
+  {
+    "id": 3727,
+    "title": "ТК171",
+    "alias": "0171",
+    "addressFull": "Иваново, Лежневская ул., 164",
+    "regionId": 51,
+    "marketType": "HM"
+  },
+  {
+    "id": 3729,
+    "title": "ТК131",
+    "alias": "0131",
+    "addressFull": "Ярославль, Ленинградский пр., 54",
+    "regionId": 117,
+    "marketType": "HM"
+  },
+  {
+    "id": 3731,
+    "title": "ТК127",
+    "alias": "0127",
+    "addressFull": "Ярославль, Фрунзе пр., 56Д",
+    "regionId": 117,
+    "marketType": "HM"
+  },
+  {
+    "id": 3733,
+    "title": "ТК116",
+    "alias": "0116",
+    "addressFull": "МО, Химки, дер. Елино, стр. 20/2",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3735,
+    "title": "ТК99",
+    "alias": "0099",
+    "addressFull": "Томск, Пушкина ул., 59",
+    "regionId": 101,
+    "marketType": "HM"
+  },
+  {
+    "id": 3737,
+    "title": "ТК98",
+    "alias": "0098",
+    "addressFull": "Юрга, Волгоградская ул., 29",
+    "regionId": 173,
+    "marketType": "HM"
+  },
+  {
+    "id": 3743,
+    "title": "ТК83",
+    "alias": "0083",
+    "addressFull": "Барнаул, Власихинская ул., 67",
+    "regionId": 37,
+    "marketType": "HM"
+  },
+  {
+    "id": 3745,
+    "title": "ТК62",
+    "alias": "0062",
+    "addressFull": "ЛО, Всеволожск, Дорога Жизни ш., 7-й километр, 6",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 3747,
+    "title": "ТК47",
+    "alias": "0047",
+    "addressFull": "Новошахтинск, Харьковская ул., 201",
+    "regionId": 175,
+    "marketType": "HM"
+  },
+  {
+    "id": 3753,
+    "title": "ТК147",
+    "alias": "0147",
+    "addressFull": "Пермь, шоссе Космонавтов, 162Б",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 3755,
+    "title": "ТК636",
+    "alias": "0636",
+    "addressFull": "МО, Тучково, Партизан ул., 6",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3759,
+    "title": "ТК721",
+    "alias": "0721",
+    "addressFull": "ЛО, Кириши, Героев пр., 14А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3761,
+    "title": "ТК169",
+    "alias": "0169",
+    "addressFull": "МО, Дмитров, Бирлово поле ул., 1",
+    "regionId": 1,
+    "marketType": "HM"
+  },
+  {
+    "id": 3779,
+    "title": "ТК1378",
+    "alias": "1378",
+    "addressFull": "Москва, Измайловский пр-д, 3, стр. 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3783,
+    "title": "ТК3504",
+    "alias": "3504",
+    "addressFull": "ЛО, п. Первомайское, Советская ул., 1А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3785,
+    "title": "ТК1344",
+    "alias": "1344",
+    "addressFull": "МО, Химки, Юбилейный пр-т, 88",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3787,
+    "title": "ТК1413",
+    "alias": "1413",
+    "addressFull": "Москва, Красная пресня ул., 23, к. Б, стр. 1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3789,
+    "title": "ТК1422",
+    "alias": "1422",
+    "addressFull": "МО, Чехов, Полиграфистов ул., 21/1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3801,
+    "title": "ТК3543",
+    "alias": "3543",
+    "addressFull": "ЛО, Гатчина, Чехова ул., 14а, стр. 3",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3803,
+    "title": "ТК648",
+    "alias": "0648",
+    "addressFull": "МО, Долгопрудный, Московская ул., 58, стр. 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3807,
+    "title": "ТК1414",
+    "alias": "1414",
+    "addressFull": "Москва, Комсомольская пл., 6",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3811,
+    "title": "ТК739",
+    "alias": "0739",
+    "addressFull": "ЛО, Ломоносовский р-н., Красносельское ш., 54к3 лит. А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3813,
+    "title": "ТК716",
+    "alias": "0716",
+    "addressFull": "Санкт-Петербург, Шуваловский пр., 40, стр.2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3815,
+    "title": "ТК748",
+    "alias": "0748",
+    "addressFull": "ЛО, Кудрово, Европейский пр., 2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3817,
+    "title": "ТК722",
+    "alias": "0722",
+    "addressFull": "ЛО, Ломоносов, Михайловская ул., 40/7, стр. 1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3819,
+    "title": "ТК742",
+    "alias": "0742",
+    "addressFull": "Санкт-Петербург, Балканская пл., 5 лит. Е, ТРК Балканский",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3821,
+    "title": "ТК702",
+    "alias": "0702",
+    "addressFull": "Санкт-Петербург, Уральская ул., 4",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3823,
+    "title": "ТК709",
+    "alias": "0709",
+    "addressFull": "Санкт-Петербург, Левашовский пр., 21А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3825,
+    "title": "ТК710",
+    "alias": "0710",
+    "addressFull": "Санкт-Петербург, Богатырский пр., 35А, стр. 1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3835,
+    "title": "ТК3561",
+    "alias": "3561",
+    "addressFull": "ЛО, Кировск, Ладожская ул., 9В",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3839,
+    "title": "ТК802",
+    "alias": "0802",
+    "addressFull": "Новосибирск, Геодезическая ул.4/1, ТЦ Амстердам",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 3841,
+    "title": "ТК833",
+    "alias": "0833",
+    "addressFull": "Новосибирск, Гусинобродское ш., 20",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 3843,
+    "title": "ТК811",
+    "alias": "0811",
+    "addressFull": "Новосибирск, Ленина ул., 84",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 3845,
+    "title": "ТК1406",
+    "alias": "1406",
+    "addressFull": "Тула, Металлургов ул., 62А",
+    "regionId": 103,
+    "marketType": "SM"
+  },
+  {
+    "id": 3853,
+    "title": "ТК1362",
+    "alias": "1362",
+    "addressFull": "Москва, Яна Райниса бул., 18к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3855,
+    "title": "ТК1351",
+    "alias": "1351",
+    "addressFull": "Москва, Народного Ополчения ул., 29к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3859,
+    "title": "ТК1303",
+    "alias": "1303",
+    "addressFull": "Москва, Берников пер., 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3863,
+    "title": "ТК3526",
+    "alias": "3526",
+    "addressFull": "Санкт-Петербург, Бабушкина ул., 40",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3869,
+    "title": "ТК738",
+    "alias": "0738",
+    "addressFull": "Санкт-Петербург, Михаила Дудина ул., 6к1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3871,
+    "title": "ТК1458",
+    "alias": "1458",
+    "addressFull": "МО, Красногорск, Ленина ул., 44А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3873,
+    "title": "ТК664",
+    "alias": "0664",
+    "addressFull": "МО, д. Лопатино, Солнечный бул., 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3877,
+    "title": "ТК1307",
+    "alias": "1307",
+    "addressFull": "Москва, Армавирская ул., 5",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3879,
+    "title": "ТК1313",
+    "alias": "1313",
+    "addressFull": "Москва, Изюмская ул., 36",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3883,
+    "title": "ТК1329",
+    "alias": "1329",
+    "addressFull": "Москва, ул. Уральская, д. 3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3885,
+    "title": "ТК1336",
+    "alias": "1336",
+    "addressFull": "Москва, Хромова ул., 3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3887,
+    "title": "ТК1340",
+    "alias": "1340",
+    "addressFull": "Москва, Академика Капицы ул., 28",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3889,
+    "title": "ТК1346",
+    "alias": "1346",
+    "addressFull": "Москва, Олимпийская д., Мичуринский пр., 4к3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3891,
+    "title": "ТК1374",
+    "alias": "1374",
+    "addressFull": "Москва, Отрадная ул., 7",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3895,
+    "title": "ТК1380",
+    "alias": "1380",
+    "addressFull": "Москва, Павла Корчагина ул., 3А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3897,
+    "title": "ТК1424",
+    "alias": "1424",
+    "addressFull": "Москва, Усачёва ул., 35с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3899,
+    "title": "ТК1431",
+    "alias": "1431",
+    "addressFull": "Москва, Московская ул., 3А (ТЦ Deluxe)",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3901,
+    "title": "ТК1462",
+    "alias": "1462",
+    "addressFull": "Москва, Новочерёмушкинская ул., 53А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3905,
+    "title": "ТК749",
+    "alias": "0749",
+    "addressFull": "Санкт-Петербург, Русановская ул., 18к2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3907,
+    "title": "ТК3537",
+    "alias": "3537",
+    "addressFull": "Санкт-Петербург, Ветеранов пр., 167к1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3911,
+    "title": "ТК3012",
+    "alias": "3012",
+    "addressFull": "МО, д. Пирогово, Центральная ул., 93",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3919,
+    "title": "ТК503",
+    "alias": "0503",
+    "addressFull": "Москва, Филёвский бул., 10",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3921,
+    "title": "ТК642",
+    "alias": "0642",
+    "addressFull": "МО, п. Селятино, Больничная ул., 10А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3923,
+    "title": "ТК669",
+    "alias": "0669",
+    "addressFull": "МО, Балашиха, Энтузиастов ш., вл11с4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3925,
+    "title": "ТК1316",
+    "alias": "1316",
+    "addressFull": "Москва, Бауманская ул., 32с2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3929,
+    "title": "ТК1330",
+    "alias": "1330",
+    "addressFull": "МО, Балашиха, Энтузиастов ш., 1Б",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3931,
+    "title": "ТК1332",
+    "alias": "1332",
+    "addressFull": "Москва, Братиславская ул., 30",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3933,
+    "title": "ТК1337",
+    "alias": "1337",
+    "addressFull": "Москва, Подольских Курсантов ул., 10",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3939,
+    "title": "ТК1360",
+    "alias": "1360",
+    "addressFull": "Москва, Харьковская ул., 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3941,
+    "title": "ТК1375",
+    "alias": "1375",
+    "addressFull": "Москва, Тайнинская ул., 20",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3943,
+    "title": "ТК1376",
+    "alias": "1376",
+    "addressFull": "Москва, Ясный пр-д, 13с2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3945,
+    "title": "ТК1381",
+    "alias": "1381",
+    "addressFull": "Москва, Менжинского ул., 32",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3947,
+    "title": "ТК1397",
+    "alias": "1397",
+    "addressFull": "Москва, Вешняковская ул., 13А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3949,
+    "title": "ТК1417",
+    "alias": "1417",
+    "addressFull": "Москва, Новочеркасский бул., 41к4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3955,
+    "title": "ТК1445",
+    "alias": "1445",
+    "addressFull": "Москва, Дегунинская ул., 13с3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3957,
+    "title": "ТК1447",
+    "alias": "1447",
+    "addressFull": "Москва, Ленинский пр., 74",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3959,
+    "title": "ТК1454",
+    "alias": "1454",
+    "addressFull": "Москва, Рогожский Вал ул., 3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3961,
+    "title": "ТК1456",
+    "alias": "1456",
+    "addressFull": "Москва, Валдайский пр-д, 8",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3965,
+    "title": "ТК616",
+    "alias": "0616",
+    "addressFull": "МО, Балашиха, Ленина  ул., 4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 3967,
+    "title": "ТК751",
+    "alias": "0751",
+    "addressFull": "Санкт-Петербург, Ударников пр., 28/32",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3971,
+    "title": "ТК750",
+    "alias": "0750",
+    "addressFull": "Санкт-Петербург, Художников пр., 11",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3973,
+    "title": "ТК3550",
+    "alias": "3550",
+    "addressFull": "Санкт-Петербург, 1-я Красноармейская ул., 15",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 3979,
+    "title": "ТК844",
+    "alias": "0844",
+    "addressFull": "Барнаул, Северо-Западная ул., 155",
+    "regionId": 37,
+    "marketType": "SM"
+  },
+  {
+    "id": 3985,
+    "title": "ТК840",
+    "alias": "0840",
+    "addressFull": "Кемерово, Ленина пр., 116",
+    "regionId": 61,
+    "marketType": "SM"
+  },
+  {
+    "id": 3989,
+    "title": "ТК851",
+    "alias": "0851",
+    "addressFull": "Кемерово, Ленина пр., 59А",
+    "regionId": 61,
+    "marketType": "SM"
+  },
+  {
+    "id": 3991,
+    "title": "ТК818",
+    "alias": "0818",
+    "addressFull": "Новосибирск, Ветлужская ул., 24",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 3993,
+    "title": "ТК823",
+    "alias": "0823",
+    "addressFull": "Новосибирск, Тюленина ул., 25",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 3995,
+    "title": "ТК834",
+    "alias": "0834",
+    "addressFull": "Новосибирск, Колхидская ул., 11",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 3997,
+    "title": "ТК836",
+    "alias": "0836",
+    "addressFull": "Новосибирск, Маяковского ул., 24",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4001,
+    "title": "ТК847",
+    "alias": "0847",
+    "addressFull": "Бердск, Максима Горького ул., 6",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4003,
+    "title": "ТК743",
+    "alias": "0743",
+    "addressFull": "ЛО, Колпино, Пролетарская ул., 36",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4005,
+    "title": "ТК904",
+    "alias": "0904",
+    "addressFull": "Екатеринбург, Кузнечная ул., 79",
+    "regionId": 9,
+    "marketType": "SM"
+  },
+  {
+    "id": 4009,
+    "title": "ТК906",
+    "alias": "0906",
+    "addressFull": "Екатеринбург, ЖБИ мкр., Сыромолотова ул., 31",
+    "regionId": 9,
+    "marketType": "SM"
+  },
+  {
+    "id": 4011,
+    "title": "ТК907",
+    "alias": "0907",
+    "addressFull": "Екатеринбург, Московская ул., 200",
+    "regionId": 9,
+    "marketType": "SM"
+  },
+  {
+    "id": 4017,
+    "title": "ТК854",
+    "alias": "0854",
+    "addressFull": "Барнаул, Мало-Олонская ул., 28",
+    "regionId": 37,
+    "marketType": "SM"
+  },
+  {
+    "id": 4021,
+    "title": "ТК853",
+    "alias": "0853",
+    "addressFull": "Томск, Красноармейская ул., 44",
+    "regionId": 101,
+    "marketType": "SM"
+  },
+  {
+    "id": 4025,
+    "title": "ТК4000",
+    "alias": "4000",
+    "addressFull": "Новосибирск, Пашино мкр., Магистральная ул., 12",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4027,
+    "title": "ТК3540",
+    "alias": "3540",
+    "addressFull": "Санкт-Петербург, Стачек пл., 9",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4029,
+    "title": "ТК3590",
+    "alias": "3590",
+    "addressFull": "Санкт-Петербург, Морская наб., 15",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4031,
+    "title": "ТК734",
+    "alias": "0734",
+    "addressFull": "Санкт-Петербург, Парашютная ул., 61к4",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4035,
+    "title": "ТК628",
+    "alias": "0628",
+    "addressFull": "МО, Красногорск, Ильинское ш., 14к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4037,
+    "title": "ТК1398",
+    "alias": "1398",
+    "addressFull": "Москва, Лобненская ул., 14",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4041,
+    "title": "ТК1392",
+    "alias": "1392",
+    "addressFull": "Москва, Большая Академическая ул., 17",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4043,
+    "title": "ТК1451",
+    "alias": "1451",
+    "addressFull": "Москва, Молостовых ул., 13к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4047,
+    "title": "ТК1463",
+    "alias": "1463",
+    "addressFull": "МО, Химки, Мельникова пр., 27с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4049,
+    "title": "ТК1363",
+    "alias": "1363",
+    "addressFull": "Москва, Хабаровская ул., 12/23",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4057,
+    "title": "ТК3037",
+    "alias": "3037",
+    "addressFull": "Москва, поселение Сосенское, Веласкеса бул., 3к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4063,
+    "title": "ТК848",
+    "alias": "0848",
+    "addressFull": "Барнаул, Энергетиков пр., 11",
+    "regionId": 37,
+    "marketType": "SM"
+  },
+  {
+    "id": 4065,
+    "title": "ТК3038",
+    "alias": "3038",
+    "addressFull": "Москва, 1-й мкр., 158",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4069,
+    "title": "ТК3046",
+    "alias": "3046",
+    "addressFull": "Москва, Хорошёвское ш., 38с5",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4075,
+    "title": "ТК3554",
+    "alias": "3554",
+    "addressFull": "Санкт-Петербург, Новолитовская ул., 15 Б",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4085,
+    "title": "ТК843",
+    "alias": "0843",
+    "addressFull": "Барнаул, Попова ул., 86",
+    "regionId": 37,
+    "marketType": "SM"
+  },
+  {
+    "id": 4087,
+    "title": "ТК846",
+    "alias": "0846",
+    "addressFull": "Барнаул, Сергея Семёнова ул., 9",
+    "regionId": 37,
+    "marketType": "SM"
+  },
+  {
+    "id": 4093,
+    "title": "ТК1323",
+    "alias": "1323",
+    "addressFull": "Москва, Талалихина ул., 3с2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4099,
+    "title": "ТК3553",
+    "alias": "3553",
+    "addressFull": "ЛО, Волховский р-н., Кисельнинское с.п., д. Кисельня, Центральная ул., 10",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4101,
+    "title": "ТК3559",
+    "alias": "3559",
+    "addressFull": "Санкт-Петербург, Маршала Казакова ул., 58",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4103,
+    "title": "ТК3599",
+    "alias": "3599",
+    "addressFull": "ЛО, Волосовский р-н., Клопицкое с.п., п. Сельцо, 10",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4105,
+    "title": "ТК1449",
+    "alias": "1449",
+    "addressFull": "Москва, Рязанский пр., 75с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4113,
+    "title": "ТК3511",
+    "alias": "3511",
+    "addressFull": "Санкт-Петербург, Социалистическая ул., 21",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4125,
+    "title": "ТК1361",
+    "alias": "1361",
+    "addressFull": "Москва, 2-я Мелитопольская ул., 3А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4133,
+    "title": "ТК610",
+    "alias": "0610",
+    "addressFull": "Малоярославец, Парижской Коммуны ул., 51",
+    "regionId": 59,
+    "marketType": "SM"
+  },
+  {
+    "id": 4135,
+    "title": "ТК1320",
+    "alias": "1320",
+    "addressFull": "Москва, Генерала Тюленева ул., 4Ас3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4141,
+    "title": "ТК706",
+    "alias": "0706",
+    "addressFull": "ЛО, Мурино, Всеволожский р-н., Привокзальная пл., 3Б",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4143,
+    "title": "ТК3532",
+    "alias": "3532",
+    "addressFull": "Санкт-Петербург, Муринская дорога, 63к1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4145,
+    "title": "ТК1464",
+    "alias": "1464",
+    "addressFull": "Москва, поселение Сосенское, Скандинавский бул., 1с4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4149,
+    "title": "ТК1405",
+    "alias": "1405",
+    "addressFull": "Тула, Путейская ул., 5",
+    "regionId": 103,
+    "marketType": "SM"
+  },
+  {
+    "id": 4151,
+    "title": "ТК3629",
+    "alias": "3629",
+    "addressFull": "Новгородская обл., Старая Русса, Латышских Гвардейцев ул., 40А",
+    "regionId": 43,
+    "marketType": "SM"
+  },
+  {
+    "id": 4153,
+    "title": "ТК3575",
+    "alias": "3575",
+    "addressFull": "Псков, Юбилейная ул., 68",
+    "regionId": 85,
+    "marketType": "SM"
+  },
+  {
+    "id": 4161,
+    "title": "ТК3090",
+    "alias": "3090",
+    "addressFull": "Москва, Пресненская наб., 10с2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4163,
+    "title": "ТК3502",
+    "alias": "3502",
+    "addressFull": "Санкт-Петербург, Туристская ул., 26с1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4165,
+    "title": "ТК832",
+    "alias": "0832",
+    "addressFull": "Новосибирск, Трикотажная ул., 29",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4167,
+    "title": "ТК1304",
+    "alias": "1304",
+    "addressFull": "Москва, Волгоградский пр., 73с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4171,
+    "title": "ТК1453",
+    "alias": "1453",
+    "addressFull": "Москва, Овчинниковская наб., 22/24с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4175,
+    "title": "ТК3605",
+    "alias": "3605",
+    "addressFull": "Санкт-Петербург, ул. Маркина, д. 3, лит. А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4179,
+    "title": "ТК1373",
+    "alias": "1373",
+    "addressFull": "Москва, Дубнинская ул., 12к3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4183,
+    "title": "ТК714",
+    "alias": "0714",
+    "addressFull": "ЛО, Сосновый Бор, Героев пр., 78",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4185,
+    "title": "ТК753",
+    "alias": "0753",
+    "addressFull": "ЛО, п. Парголово, Меркурьева ул., 3, стр 1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4187,
+    "title": "ТК3500",
+    "alias": "3500",
+    "addressFull": "ЛО, Выборг, Мира ул., 1/23",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4201,
+    "title": "ТК3522",
+    "alias": "3522",
+    "addressFull": "ЛО, Мурино, Воронцовский бул., 16к1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4229,
+    "title": "ТК3566",
+    "alias": "3566",
+    "addressFull": "Санкт-Петербург, Московский пр., 222",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4235,
+    "title": "ТК816",
+    "alias": "0816",
+    "addressFull": "Новосибирск, Пархоменко ул., 90/1",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4237,
+    "title": "ТК3535",
+    "alias": "3535",
+    "addressFull": "Санкт-Петербург, Финляндский пр., 4",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4245,
+    "title": "ТК1338",
+    "alias": "1338",
+    "addressFull": "Москва, Генерала Белова ул., 59",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4249,
+    "title": "ТК1415",
+    "alias": "1415",
+    "addressFull": "Москва, Краснобогатырская ул., 23",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4257,
+    "title": "ТК3640",
+    "alias": "3640",
+    "addressFull": "Карелия респ., Сортавала, Победы ул., 21",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 4261,
+    "title": "ТК3516",
+    "alias": "3516",
+    "addressFull": "Санкт-Петербург, Лыжный пер., 1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4267,
+    "title": "ТК3594",
+    "alias": "3594",
+    "addressFull": "ЛО, Ломоносовский р-н., г.п. Виллози, Гатчинское ш.. 7",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4273,
+    "title": "ТК855",
+    "alias": "0855",
+    "addressFull": "Новосибирск, Ипподромская ул., 46",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4279,
+    "title": "ТК3648",
+    "alias": "3648",
+    "addressFull": "ЛО, Выборгский р-н., п. Пески, Корабельный пр-д, 1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4297,
+    "title": "ТК831",
+    "alias": "0831",
+    "addressFull": "Новосибирск, Бориса Богаткова ул., 206",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4311,
+    "title": "ТК812",
+    "alias": "0812",
+    "addressFull": "Новосибирск, Дуси Ковальчук ул., 276 к11",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4629,
+    "title": "ТК4021",
+    "alias": "4021",
+    "addressFull": "Новосибирск, Татьяны Снежиной ул., 44",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4637,
+    "title": "ТК4025",
+    "alias": "4025",
+    "addressFull": "Томск, п. Зональная Станция, Тихая ул., 109",
+    "regionId": 101,
+    "marketType": "SM"
+  },
+  {
+    "id": 4665,
+    "title": "ТК3666",
+    "alias": "3666",
+    "addressFull": "Карелия респ., Сегежа, Северная ул., 6,",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 4667,
+    "title": "ТК3665",
+    "alias": "3665",
+    "addressFull": "Карелия респ., Лахденпохья, Советская ул., 26",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 4679,
+    "title": "ТК3655",
+    "alias": "3655",
+    "addressFull": "ЛО, п. Победа, Мира ул., 6А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4723,
+    "title": "ТК3581",
+    "alias": "3581",
+    "addressFull": "Псков, Яна Фабрициуса ул., 5А",
+    "regionId": 85,
+    "marketType": "SM"
+  },
+  {
+    "id": 4725,
+    "title": "ТК3635",
+    "alias": "3635",
+    "addressFull": "Петрозаводск, Правды ул., 38Б",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 4727,
+    "title": "ТК3596",
+    "alias": "3596",
+    "addressFull": "ЛО, д. Энколово, Центральная ул., 3",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4729,
+    "title": "ТК3679",
+    "alias": "3679",
+    "addressFull": "ЛО, деревня Разметелево, 4Б",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4733,
+    "title": "ТК755",
+    "alias": "0755",
+    "addressFull": "Санкт-Петербург, Науки пр., 23к2, стр.1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4739,
+    "title": "ТК757",
+    "alias": "0757",
+    "addressFull": "Санкт-Петербург, Большой Сампсониевский пр., 66 лит О",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4741,
+    "title": "ТК320",
+    "alias": "0320",
+    "addressFull": "Воронежская обл., п. Отрадное, ул. Осиновая, зд. 4",
+    "regionId": 27,
+    "marketType": "HM"
+  },
+  {
+    "id": 4743,
+    "title": "ТК835",
+    "alias": "0835",
+    "addressFull": "Новосибирск, Волховская ул., 30",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4747,
+    "title": "ТК1347",
+    "alias": "1347",
+    "addressFull": "Москва, Гарибальди ул., 4Г",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4749,
+    "title": "ТК856",
+    "alias": "0856",
+    "addressFull": "Новосибирск, Русская ул., 1,",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4751,
+    "title": "ТК4007",
+    "alias": "4007",
+    "addressFull": "Новосибирск, р.п. Краснообск, Восточная ул., 33",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 4757,
+    "title": "ТК2500",
+    "alias": "2500",
+    "addressFull": "ЛО, Сосновый Бор, Академика Александрова ул., 2",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 4761,
+    "title": "ТК321",
+    "alias": "0321",
+    "addressFull": "Сургут, Югорский тракт, 38",
+    "regionId": 161,
+    "marketType": "HM"
+  },
+  {
+    "id": 4771,
+    "title": "ТК3654",
+    "alias": "3654",
+    "addressFull": "ЛО, п. Шушары, Новгородский пр., 3с1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4777,
+    "title": "ТК3664",
+    "alias": "3664",
+    "addressFull": "ЛО, п. Ленинское, Советская ул., 2,",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4781,
+    "title": "ТК3657",
+    "alias": "3657",
+    "addressFull": "ЛО, п. Парголово, Юкковское ш., 19А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4789,
+    "title": "ТК1466",
+    "alias": "1466",
+    "addressFull": "Москва, Комсомольская пл., 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4793,
+    "title": "ТК1391",
+    "alias": "1391",
+    "addressFull": "Москва, Михалковская ул., 6",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4803,
+    "title": "ТК820",
+    "alias": "0820",
+    "addressFull": "Кемерово, Строителей бул., 28",
+    "regionId": 61,
+    "marketType": "SM"
+  },
+  {
+    "id": 4809,
+    "title": "ТК838",
+    "alias": "0838",
+    "addressFull": "Кемерово, Ленина пр., 64",
+    "regionId": 61,
+    "marketType": "SM"
+  },
+  {
+    "id": 4811,
+    "title": "ТК3661",
+    "alias": "3661",
+    "addressFull": "ЛО, п. Сосново, Ленинградская ул., 71,",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4817,
+    "title": "ТК841",
+    "alias": "0841",
+    "addressFull": "Кемерово, Ленина пр., 90/1",
+    "regionId": 61,
+    "marketType": "SM"
+  },
+  {
+    "id": 4823,
+    "title": "ТК852",
+    "alias": "0852",
+    "addressFull": "Новокузнецк, Кирова ул., 55",
+    "regionId": 147,
+    "marketType": "SM"
+  },
+  {
+    "id": 4853,
+    "title": "ТК3674",
+    "alias": "3674",
+    "addressFull": "Карелия респ., Сортавала, Выборгское ш., 23",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 4869,
+    "title": "ТК1393",
+    "alias": "1393",
+    "addressFull": "Москва, Дмитровское ш., 113к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4879,
+    "title": "ТК1395",
+    "alias": "1395",
+    "addressFull": "МО, Зеленоград, Гоголя ул., 1006 лит. А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4881,
+    "title": "ТК1388",
+    "alias": "1388",
+    "addressFull": "Москва, Яна Райниса бул., 41",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4885,
+    "title": "ТК1300",
+    "alias": "1300",
+    "addressFull": "Москва, Прокатная ул., 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4887,
+    "title": "ТК1334",
+    "alias": "1334",
+    "addressFull": "Москва, Борисовские Пруды ул., 14к5",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4893,
+    "title": "ТК1314",
+    "alias": "1314",
+    "addressFull": "Москва, Краснодарская ул., 57к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4899,
+    "title": "ТК644",
+    "alias": "0644",
+    "addressFull": "Калуга, 65 лет Победы ул., 27А",
+    "regionId": 59,
+    "marketType": "SM"
+  },
+  {
+    "id": 4911,
+    "title": "ТК1357",
+    "alias": "1357",
+    "addressFull": "МО, Домодедово, Лунная ул., 17к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4913,
+    "title": "ТК1409",
+    "alias": "1409",
+    "addressFull": "МО, Дмитров, Советская ул., 5",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4915,
+    "title": "ТК675",
+    "alias": "0675",
+    "addressFull": "Москва, Юных Ленинцев ул., 52",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4917,
+    "title": "ТК1309",
+    "alias": "1309",
+    "addressFull": "Москва, Тихорецкий бул., 12к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4919,
+    "title": "ТК1352",
+    "alias": "1352",
+    "addressFull": "Москва, 15-я Парковая ул., 40к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4921,
+    "title": "ТК1403",
+    "alias": "1403",
+    "addressFull": "МО, Люберцы, 3-е Почтовое Отделение, 100",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4923,
+    "title": "ТК3043",
+    "alias": "3043",
+    "addressFull": "МО, Королёв, Разина ул., 8",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4925,
+    "title": "ТК1446",
+    "alias": "1446",
+    "addressFull": "Москва, Винокурова ул., 4к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4931,
+    "title": "ТК3002",
+    "alias": "3002",
+    "addressFull": "МО, Одинцово, Северная ул., 13",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4933,
+    "title": "ТК1343",
+    "alias": "1343",
+    "addressFull": "Москва, Россошанский пр-д, 8к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4935,
+    "title": "ТК1419",
+    "alias": "1419",
+    "addressFull": "Москва, Красного Маяка ул., 9",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4941,
+    "title": "ТК1412",
+    "alias": "1412",
+    "addressFull": "МО, Балашиха, Балашихинское ш., 10",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4943,
+    "title": "ТК758",
+    "alias": "0758",
+    "addressFull": "Санкт-Петербург, Богословская ул., 6к1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4957,
+    "title": "ТК1384",
+    "alias": "1384",
+    "addressFull": "Москва, Краснобогатырская ул. 13",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4959,
+    "title": "ТК1416",
+    "alias": "1416",
+    "addressFull": "Москва, Митинская ул. 53",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4965,
+    "title": "ТК1425",
+    "alias": "1425",
+    "addressFull": "Москва, Колодезный переулок, 3",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4967,
+    "title": "ТК682",
+    "alias": "0682",
+    "addressFull": "МО, Красногорск, Красногорский бульвар, 4с1,",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4973,
+    "title": "ТК761",
+    "alias": "0761",
+    "addressFull": "ЛО, Кудрово, Пражская улица, 6",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4979,
+    "title": "ТК763",
+    "alias": "0763",
+    "addressFull": "Санкт-Петербург, ул. Есенина, 23к1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 4987,
+    "title": "ТК911",
+    "alias": "0911",
+    "addressFull": "Первоуральск, Комсомольская улица, 15Б",
+    "regionId": 9,
+    "marketType": "SM"
+  },
+  {
+    "id": 4989,
+    "title": "ТК3119",
+    "alias": "3119",
+    "addressFull": "КО, дер. Воробьи, Московская улица, 19",
+    "regionId": 59,
+    "marketType": "SM"
+  },
+  {
+    "id": 4991,
+    "title": "ТК3072",
+    "alias": "3072",
+    "addressFull": "МО, Чехов, Лопасненская улица, 8",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 4997,
+    "title": "ТК3014",
+    "alias": "3014",
+    "addressFull": "Москва, Остафьевское шоссе, 12к1, поселение Рязановское",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5003,
+    "title": "ТК1342",
+    "alias": "1342",
+    "addressFull": "Москва, улица Обручева, 55А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5005,
+    "title": "ТК3033",
+    "alias": "3033",
+    "addressFull": "МО, д. Целеево, улица имени В.И. Барздо, 20",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5007,
+    "title": "ТК3088",
+    "alias": "3088",
+    "addressFull": "МО, с. Семёновское, с113",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5009,
+    "title": "ТК3091",
+    "alias": "3091",
+    "addressFull": "МО, пос. Дорохово, улица Невкипелого, 6А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5011,
+    "title": "ТК1404",
+    "alias": "1404",
+    "addressFull": "Москва, Дмитровское шоссе, 101к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5013,
+    "title": "ТК767",
+    "alias": "0767",
+    "addressFull": "ЛО, Всеволожск, деревня Скотное, 1А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5027,
+    "title": "ТК3197",
+    "alias": "3197",
+    "addressFull": "КО, деревня Папино, 93",
+    "regionId": 59,
+    "marketType": "SM"
+  },
+  {
+    "id": 5029,
+    "title": "ТК3076",
+    "alias": "3076",
+    "addressFull": "КО, д. Кабицино, Олимпийская улица, 2",
+    "regionId": 59,
+    "marketType": "SM"
+  },
+  {
+    "id": 5031,
+    "title": "ТК3134",
+    "alias": "3134",
+    "addressFull": "МО, село Заворово, 80А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5033,
+    "title": "ТК3168",
+    "alias": "3168",
+    "addressFull": "МО, Истра, улица Урицкого, 120",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5035,
+    "title": "ТК621",
+    "alias": "0621",
+    "addressFull": "МО, Ногинск, улица Ильича, 6/29",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5037,
+    "title": "ТК1457",
+    "alias": "1457",
+    "addressFull": "Москва, Нахимовский проспект 30/43",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5039,
+    "title": "ТК3044",
+    "alias": "3044",
+    "addressFull": "МО, Апрелевка, ул. Некрасова 27/1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5041,
+    "title": "ТК3102",
+    "alias": "3102",
+    "addressFull": "МО, Люберцы, п. Малаховка, Красковское шоссе, 1Ас1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5043,
+    "title": "ТК1418",
+    "alias": "1418",
+    "addressFull": "Москва, улица Академика Королёва, 8А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5045,
+    "title": "ТК1335",
+    "alias": "1335",
+    "addressFull": "Москва, проспект Маршала Жукова, 42с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5047,
+    "title": "ТК683",
+    "alias": "0683",
+    "addressFull": "МО, Мытищи,  деревня Пирогово, Совхозная улица, с39",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5049,
+    "title": "ТК1410",
+    "alias": "1410",
+    "addressFull": "МО, Пушкино, улица Чехова, 12",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5051,
+    "title": "ТК1448",
+    "alias": "1448",
+    "addressFull": "Москва, Северный бульвар, 10",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5053,
+    "title": "ТК629",
+    "alias": "0629",
+    "addressFull": "Обнинск, Калужская область, проспект Маркса, 114",
+    "regionId": 59,
+    "marketType": "SM"
+  },
+  {
+    "id": 5055,
+    "title": "ТК801",
+    "alias": "0801",
+    "addressFull": "Новосибирск, площадь Карла Маркса, 2",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5057,
+    "title": "ТК808",
+    "alias": "0808",
+    "addressFull": "Новосибирск, Ленина ул., 29",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5059,
+    "title": "ТК809",
+    "alias": "0809",
+    "addressFull": "Новосибирск, Депутатская улица, 46",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5061,
+    "title": "ТК817",
+    "alias": "0817",
+    "addressFull": "Новосибирск, Троллейная улица, 130А",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5063,
+    "title": "ТК821",
+    "alias": "0821",
+    "addressFull": "Новосибирск, Дуси Ковальчук ул., 91",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5065,
+    "title": "ТК829",
+    "alias": "0829",
+    "addressFull": "Новосибирск, Котовского ул., 2В",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5067,
+    "title": "ТК849",
+    "alias": "0849",
+    "addressFull": "Новосибирск, проспект Дзержинского, 2/2",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5069,
+    "title": "ТК857",
+    "alias": "0857",
+    "addressFull": "Новосибирск, Ясный Берег ул., 14Б",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5071,
+    "title": "ТК1331",
+    "alias": "1331",
+    "addressFull": "Москва,  Широкая улица, 12Б",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5073,
+    "title": "ТК1333",
+    "alias": "1333",
+    "addressFull": "Москва, Белозерская улица, 11Г",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5077,
+    "title": "ТК1377",
+    "alias": "1377",
+    "addressFull": "Москва, улица Дудинка, 2к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5079,
+    "title": "ТК3024",
+    "alias": "3024",
+    "addressFull": "МО, п.Селятино, Спортивная улица, 1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5081,
+    "title": "ТК3025",
+    "alias": "3025",
+    "addressFull": "МО,  Сергиево-Посадский городской округ, Хотьково, улица Майолик, 19Г",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5083,
+    "title": "ТК3039",
+    "alias": "3039",
+    "addressFull": "МО, Видное, Булатниковская улица, 2В",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5085,
+    "title": "ТК3063",
+    "alias": "3063",
+    "addressFull": "МО, Балашиха, д.Федурново, улица Авиарембаза, 12",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5087,
+    "title": "ТК3154",
+    "alias": "3154",
+    "addressFull": "Тверская область, д. Батино, улица Сергея Есенина, 1А",
+    "regionId": 99,
+    "marketType": "SM"
+  },
+  {
+    "id": 5089,
+    "title": "ТК3175",
+    "alias": "3175",
+    "addressFull": "Воронежская область, с. Ямное, улица Ленина, 63",
+    "regionId": 27,
+    "marketType": "SM"
+  },
+  {
+    "id": 5091,
+    "title": "ТК3176",
+    "alias": "3176",
+    "addressFull": "Воронежская область, с.Ямное, улица Фельдмаршала Кутузова, 32А",
+    "regionId": 27,
+    "marketType": "SM"
+  },
+  {
+    "id": 5093,
+    "title": "ТК3180",
+    "alias": "3180",
+    "addressFull": "Воронеж, улица Кривошеина, 13/1",
+    "regionId": 27,
+    "marketType": "SM"
+  },
+  {
+    "id": 5095,
+    "title": "ТК9999",
+    "alias": "3182",
+    "addressFull": "Валаам, центральная 1",
+    "regionId": 3,
+    "marketType": "HM"
+  },
+  {
+    "id": 5097,
+    "title": "ТК3185",
+    "alias": "3185",
+    "addressFull": "Воронеж, улица Ворошилова, 1А",
+    "regionId": 27,
+    "marketType": "SM"
+  },
+  {
+    "id": 5099,
+    "title": "ТК4026",
+    "alias": "4026",
+    "addressFull": "Томск, Нахимова ул., 8с13",
+    "regionId": 101,
+    "marketType": "SM"
+  },
+  {
+    "id": 5101,
+    "title": "ТК2301",
+    "alias": "2301",
+    "addressFull": "ЛО, Мурино, бульвар Менделеева, 11к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5107,
+    "title": "ТК2302",
+    "alias": "2302",
+    "addressFull": "Санкт-Петербург, Ветеранов пр., 179",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5109,
+    "title": "ТК2303",
+    "alias": "2303",
+    "addressFull": "ЛО, Кудрово, Центральная улица, 8",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5111,
+    "title": "ТК2304",
+    "alias": "2304",
+    "addressFull": "Санкт-Петербург, Адмирала Черокова ул., 22",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5115,
+    "title": "ТК2300",
+    "alias": "2300",
+    "addressFull": "ЛО, Кудрово, Итальянский переулок, 2к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5119,
+    "title": "ТК2531",
+    "alias": "2531",
+    "addressFull": "Великий Новгород, Псковская ул., 33",
+    "regionId": 43,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5121,
+    "title": "ТК772",
+    "alias": "0772",
+    "addressFull": "Санкт-Петербург, Перевозный переулок, 4",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5123,
+    "title": "ТК771",
+    "alias": "0771",
+    "addressFull": "ЛО, Всеволожский р-н, д.Варзолово, зд.2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5125,
+    "title": "ТК323",
+    "alias": "0323",
+    "addressFull": "Владикавказ, Архонское шоссе, 1Ас1",
+    "regionId": 181,
+    "marketType": "HM"
+  },
+  {
+    "id": 5127,
+    "title": "ТК324",
+    "alias": "0324",
+    "addressFull": "Самара, ул. Казачья, д. 36",
+    "regionId": 31,
+    "marketType": "HM"
+  },
+  {
+    "id": 5129,
+    "title": "ТК2501",
+    "alias": "2501",
+    "addressFull": "Санкт-Петербург, Гостилицкое ш., 58 лит А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5131,
+    "title": "ТК2502",
+    "alias": "2502",
+    "addressFull": "МО, Троицк, 42 км Калужского ш., 6",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5133,
+    "title": "ТК2503",
+    "alias": "2503",
+    "addressFull": "Москва, Чечерский пр-д, д. 51",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5135,
+    "title": "ТК2504",
+    "alias": "2504",
+    "addressFull": "МО, Балашиха, Пригородная ул., 90",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5139,
+    "title": "ТК2507",
+    "alias": "2507",
+    "addressFull": "ЛО, п. Бугры, Южная ул., 5",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5141,
+    "title": "ТК2508",
+    "alias": "2508",
+    "addressFull": "ЛО, Кудрово, Строителей пр., 7",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5143,
+    "title": "ТК2509",
+    "alias": "2509",
+    "addressFull": "Санкт-Петербург, проспект Будённого, 31, корпус 1",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5145,
+    "title": "ТК2510",
+    "alias": "2510",
+    "addressFull": "Санкт-Петербург, Таллиннское шоссе, 159",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5147,
+    "title": "ТК2511",
+    "alias": "2511",
+    "addressFull": "Санкт-Петербург, набережная Обводного канала, 118, корпус 7",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5149,
+    "title": "ТК2512",
+    "alias": "2512",
+    "addressFull": "Санкт-Петербург, улица Хасанская, 17, корпус 1А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5151,
+    "title": "ТК2513",
+    "alias": "2513",
+    "addressFull": "Санкт-Петербург\tПарашютная ул., 60 лит. А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5153,
+    "title": "ТК2547",
+    "alias": "2547",
+    "addressFull": "Санкт-Петербург, проспект Пискарёвский, 59А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5155,
+    "title": "ТК2548",
+    "alias": "2548",
+    "addressFull": "Череповец, Шекснинский пр., 2",
+    "regionId": 179,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5157,
+    "title": "ТК2549",
+    "alias": "2549",
+    "addressFull": "Петрозаводск, Комсомольский пр., 27",
+    "regionId": 83,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5159,
+    "title": "ТК2550",
+    "alias": "2550",
+    "addressFull": "Петрозаводск, Ленинградская ул., 13",
+    "regionId": 83,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5161,
+    "title": "ТК2553",
+    "alias": "2553",
+    "addressFull": "ЛО, Кингисепп\tш. Крикковское 69",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5163,
+    "title": "ТК2554",
+    "alias": "2554",
+    "addressFull": "Санкт-Петербург, Лиговский проспект, 283А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5165,
+    "title": "ТК2555",
+    "alias": "2555",
+    "addressFull": "Санкт-Петербург, Обуховской Обороны пр., 305",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5167,
+    "title": "ТК2556",
+    "alias": "2556",
+    "addressFull": "Санкт-Петербург, улица Бабушкина, 125А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5169,
+    "title": "ТК2557",
+    "alias": "2557",
+    "addressFull": "Санкт-Петербург, поселок Парголово, Выборгское шоссе, 216А, корпус 1",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5171,
+    "title": "ТК2558",
+    "alias": "2558",
+    "addressFull": "Санкт-Петербург, улица Руставели, 61А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5173,
+    "title": "ТК2559",
+    "alias": "2559",
+    "addressFull": "Санкт-Петербург, улица Планерная, 17А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5175,
+    "title": "ТК2560",
+    "alias": "2560",
+    "addressFull": "Санкт-Петербург, поселок Шушары, Московское шоссе, 16А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5181,
+    "title": "ТК2561",
+    "alias": "2561",
+    "addressFull": "Санкт-Петербург, Дальневосточный проспект, 16, корпус 1",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5183,
+    "title": "ТК2562",
+    "alias": "2562",
+    "addressFull": "Санкт-Петербург, Выборгское шоссе, 11А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5185,
+    "title": "ТК2306",
+    "alias": "2306",
+    "addressFull": "ЛО, Мурино, Воронцовский б-р, 22",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5187,
+    "title": "ТК2563",
+    "alias": "2563",
+    "addressFull": "Екатеринбург, Сибирский тракт (дублёр), 19/1",
+    "regionId": 9,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5189,
+    "title": "ТК2564",
+    "alias": "2564",
+    "addressFull": "Екатеринбург, проспект Академика Сахарова, 107/1",
+    "regionId": 9,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5191,
+    "title": "ТК2565",
+    "alias": "2565",
+    "addressFull": "Екатеринбург, проспект Космонавтов, 1В/1",
+    "regionId": 9,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5193,
+    "title": "ТК1306",
+    "alias": "1306",
+    "addressFull": "Москва, Перовская улица, 32",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5195,
+    "title": "ТК1371",
+    "alias": "1371",
+    "addressFull": "Москва, 9-я Парковая улица, 68к5",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5197,
+    "title": "ТК1387",
+    "alias": "1387",
+    "addressFull": "Москва, Живописная улица, 12к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5201,
+    "title": "ТК1402",
+    "alias": "1402",
+    "addressFull": "Москва, Чусовская улица, 13",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5207,
+    "title": "ТК509",
+    "alias": "0509",
+    "addressFull": "МО, Кашира, Стрелецкая улица, 68",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5209,
+    "title": "ТК2307",
+    "alias": "2307",
+    "addressFull": "ЛО, Кудрово, Европейский проспект, 16",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5213,
+    "title": "ТК778",
+    "alias": "0778",
+    "addressFull": "Санкт-Петербург, Южное шоссе, 45к5",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5215,
+    "title": "ТК765",
+    "alias": "0765",
+    "addressFull": "Великий Новгород, Большая Московская улица, 69",
+    "regionId": 43,
+    "marketType": "SM"
+  },
+  {
+    "id": 5219,
+    "title": "ТК859",
+    "alias": "0859",
+    "addressFull": "Новосибирский район, село Ленинское, улица Приморье, 10А",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5221,
+    "title": "ТК863",
+    "alias": "0863",
+    "addressFull": "Новокузнецк, улица Павловского, 13",
+    "regionId": 147,
+    "marketType": "SM"
+  },
+  {
+    "id": 5227,
+    "title": "ТК860",
+    "alias": "0860",
+    "addressFull": "Новосибирская область, рабочий посёлок Кольцово, Никольский проспект, 16",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 5229,
+    "title": "ТК865",
+    "alias": "0865",
+    "addressFull": "Томский район, деревня Кисловка, улица Василия Кандинского, 1",
+    "regionId": 101,
+    "marketType": "SM"
+  },
+  {
+    "id": 5231,
+    "title": "ТК2532",
+    "alias": "2532",
+    "addressFull": "Новосибирск, Гусинобродское ш., 64",
+    "regionId": 19,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5233,
+    "title": "ТК2533",
+    "alias": "2533",
+    "addressFull": "Новосибирск, Большевистская ул., 52/1",
+    "regionId": 19,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5235,
+    "title": "ТК2534",
+    "alias": "2534",
+    "addressFull": "Барнаул, Павловский тракт, 156",
+    "regionId": 37,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5243,
+    "title": "ТК2536",
+    "alias": "2536",
+    "addressFull": "Омск, 21-я Амурская ул., 21",
+    "regionId": 21,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5245,
+    "title": "ТК2537",
+    "alias": "2537",
+    "addressFull": "Омск, Лукашевича ул., 33",
+    "regionId": 21,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5247,
+    "title": "ТК2538",
+    "alias": "2538",
+    "addressFull": "Новосибирск, Петухова ул., 73",
+    "regionId": 19,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5249,
+    "title": "ТК2540",
+    "alias": "2540",
+    "addressFull": "Новосибирск, Мясниковой ул., 29",
+    "regionId": 19,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5251,
+    "title": "ТК2541",
+    "alias": "2541",
+    "addressFull": "Томск, Елизаровых ул., 13",
+    "regionId": 101,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5253,
+    "title": "ТК2542",
+    "alias": "2542",
+    "addressFull": "Томск, Пушкина ул., 59",
+    "regionId": 101,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5255,
+    "title": "ТК2543",
+    "alias": "2543",
+    "addressFull": "Красноярск, Ястынская ул. , 19Д",
+    "regionId": 13,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5257,
+    "title": "ТК2544",
+    "alias": "2544",
+    "addressFull": "Кемерово, Кузнецкий пр., 33",
+    "regionId": 61,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5259,
+    "title": "ТК2545",
+    "alias": "2545",
+    "addressFull": "Красноярск, Свердловская ул., 73",
+    "regionId": 13,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5261,
+    "title": "ТК2546",
+    "alias": "2546",
+    "addressFull": "Красноярск, Мичурина ул., д.77",
+    "regionId": 13,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5263,
+    "title": "ТК2633",
+    "alias": "2633",
+    "addressFull": "Новосибирск, Энергетиков пр., 9",
+    "regionId": 19,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5265,
+    "title": "ТК2634",
+    "alias": "2634",
+    "addressFull": "Новосибирск, Кирзаводская ул., 1А",
+    "regionId": 19,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5267,
+    "title": "ТК2635",
+    "alias": "2635",
+    "addressFull": "Омск, 10 лет Октября ул., 190, стр. 2",
+    "regionId": 21,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5269,
+    "title": "ТК2636",
+    "alias": "2636",
+    "addressFull": "Барнаул, Власихинская ул., 67",
+    "regionId": 37,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5271,
+    "title": "ТК2637",
+    "alias": "2637",
+    "addressFull": "Красноярск, 9 Мая ул., 62",
+    "regionId": 13,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5273,
+    "title": "ТК2638",
+    "alias": "2638",
+    "addressFull": "Томск, Мира пр., 30",
+    "regionId": 101,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5275,
+    "title": "ТК2639",
+    "alias": "2639",
+    "addressFull": "Кемерово, Баумана ул., 20",
+    "regionId": 61,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5277,
+    "title": "ТК2640",
+    "alias": "2640",
+    "addressFull": "Новосибирск, Бердское ш., 2",
+    "regionId": 19,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5279,
+    "title": "ТК513",
+    "alias": "0513",
+    "addressFull": "МО, село Атепцево, улица Совхозная, 7В",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5281,
+    "title": "ТК766",
+    "alias": "0766",
+    "addressFull": "ЛО, Всеволожск\tп. Новое Токсово, ул. Парковая, 19Г",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5283,
+    "title": "ТК774",
+    "alias": "0774",
+    "addressFull": "ЛО, Колтуши\tкилометр Автодороги Кола 20, зд.40",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5287,
+    "title": "ТК2539",
+    "alias": "2539",
+    "addressFull": "Кемерово, Ленинградский пр., 28В",
+    "regionId": 61,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5289,
+    "title": "ТК2629",
+    "alias": "2629",
+    "addressFull": "Мурманск, Шевченко ул., 34",
+    "regionId": 73,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5293,
+    "title": "ТК2648",
+    "alias": "2648",
+    "addressFull": "Челябинск, Блюхера ул., 126",
+    "regionId": 25,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5295,
+    "title": "ТК2652",
+    "alias": "2652",
+    "addressFull": "Пермь, Парковый пр., 66",
+    "regionId": 29,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5297,
+    "title": "ТК2653",
+    "alias": "2653",
+    "addressFull": "Пермь, Гагарина бул., 65",
+    "regionId": 29,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5299,
+    "title": "ТК2631",
+    "alias": "2631",
+    "addressFull": "Псков, Рижский пр., 96Б",
+    "regionId": 85,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5303,
+    "title": "ТК2632",
+    "alias": "2632",
+    "addressFull": "Псков, Труда ул., 54",
+    "regionId": 85,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5313,
+    "title": "ТК325",
+    "alias": "0325",
+    "addressFull": "Тамбов, ул. Чичерина, дом 3",
+    "regionId": 183,
+    "marketType": "HM"
+  },
+  {
+    "id": 5315,
+    "title": "ТК776",
+    "alias": "0776",
+    "addressFull": "Санкт-Петербург, Ленинский проспект, 126с2",
+    "regionId": 0,
+    "marketType": "SM"
+  },
+  {
+    "id": 5319,
+    "title": "ТК782",
+    "alias": "0782",
+    "addressFull": "ЛО, Мурино, ул. Екатерининская,  19",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5321,
+    "title": "ТК775",
+    "alias": "0775",
+    "addressFull": "Санкт-Петербург\tул. Савушкина, дом 126, лит. А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5323,
+    "title": "ТК2643",
+    "alias": "2643",
+    "addressFull": "Тюмень, Мельникайте ул., 139",
+    "regionId": 105,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5325,
+    "title": "ТК2644",
+    "alias": "2644",
+    "addressFull": "Сургут, 30 лет Победы ул., 74",
+    "regionId": 161,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5327,
+    "title": "ТК2645",
+    "alias": "2645",
+    "addressFull": "Ханты-Мансийск, Объездная ул., 9",
+    "regionId": 109,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5329,
+    "title": "ТК2646",
+    "alias": "2646",
+    "addressFull": "Сургут, Югорский тракт, 2",
+    "regionId": 161,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5331,
+    "title": "ТК2649",
+    "alias": "2649",
+    "addressFull": "Тюмень, Республики ул., 291",
+    "regionId": 105,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5333,
+    "title": "ТК2650",
+    "alias": "2650",
+    "addressFull": "Челябинск, Братьев Кашириных ул., 75",
+    "regionId": 25,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5335,
+    "title": "ТК2668",
+    "alias": "2668",
+    "addressFull": "Вологда, Окружное ш., 35",
+    "regionId": 47,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5337,
+    "title": "ТК2801",
+    "alias": "2801",
+    "addressFull": "Москва, Олимпийская д., Мичуринский пр., 4к3",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5341,
+    "title": "ТК2694",
+    "alias": "2694",
+    "addressFull": "Ноябрьск, Цоя ул., 22",
+    "regionId": 81,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5345,
+    "title": "ТК2677",
+    "alias": "2677",
+    "addressFull": "МО, Серпухов, д. Борисово, 111А",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5347,
+    "title": "ТК2676",
+    "alias": "2676",
+    "addressFull": "Иваново, Лежневская ул., 164",
+    "regionId": 51,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5349,
+    "title": "ТК2675",
+    "alias": "2675",
+    "addressFull": "МО, Дмитров, Бирлово поле ул., 1",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5351,
+    "title": "ТК2674",
+    "alias": "2674",
+    "addressFull": "МО, Истра, Московская ул., уч. 61",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5353,
+    "title": "ТК2673",
+    "alias": "2673",
+    "addressFull": "Тверь, Московское ш., 16/3",
+    "regionId": 99,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5355,
+    "title": "ТК2672",
+    "alias": "2672",
+    "addressFull": "МО, д. Шолохово, Дмитровское ш., 10",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5357,
+    "title": "ТК2671",
+    "alias": "2671",
+    "addressFull": "Сыктывкар, Сысольское ш., 27",
+    "regionId": 97,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5361,
+    "title": "ТК2669",
+    "alias": "2669",
+    "addressFull": "Нижний Новгород, Родионова ул., 200",
+    "regionId": 7,
+    "marketType": "ZO"
+  },
+  {
+    "id": 5367,
+    "title": "ТК510",
+    "alias": "0510",
+    "addressFull": "МО, Мытищи, проспект Астрахова, 8",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 5369,
+    "title": "ТК785",
+    "alias": "0785",
+    "addressFull": "ЛО, Ломоносовский район, дер.Пески, с 2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 5371,
+    "title": "ТК2308",
+    "alias": "2308",
+    "addressFull": "ЛО, Кудрово, Европейский проспект, 13к6",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 5373,
+    "title": "ТК2309",
+    "alias": "2309",
+    "addressFull": "Санкт-Петербург, Муринская дорога, 31к3",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 6229,
+    "title": "ТК2310",
+    "alias": "2310",
+    "addressFull": "Санкт-Петербург, Морская набережная, 17к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 6233,
+    "title": "ТК326",
+    "alias": "0326",
+    "addressFull": "Пермь, Революции ул., 13",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 6235,
+    "title": "ТК327",
+    "alias": "0327",
+    "addressFull": "Березники, Мира ул., 82",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 6237,
+    "title": "ТК328",
+    "alias": "0328",
+    "addressFull": "Пермь, Борчанинова ул., 13",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 6239,
+    "title": "ТК329",
+    "alias": "0329",
+    "addressFull": "Пермь, Мира ул., 41/1",
+    "regionId": 29,
+    "marketType": "HM"
+  },
+  {
+    "id": 6241,
+    "title": "ТК947",
+    "alias": "0947",
+    "addressFull": "Березники, ул. Пятилетки 41",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6243,
+    "title": "ТК953",
+    "alias": "0953",
+    "addressFull": "Соликамск, Северная ул., 55",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6245,
+    "title": "ТК952",
+    "alias": "0952",
+    "addressFull": "Пермь, Светлогорская ул., 22АА",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6249,
+    "title": "ТК949",
+    "alias": "0949",
+    "addressFull": "Пермь, Чердынская ул., 28",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6251,
+    "title": "ТК954",
+    "alias": "0954",
+    "addressFull": "Пермь, Юрша ул., 86",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6253,
+    "title": "ТК955",
+    "alias": "0955",
+    "addressFull": "Пермь, Комсомольский пр., 11",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6255,
+    "title": "ТК950",
+    "alias": "0950",
+    "addressFull": "Пермь, Крисанова ул., 19",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6259,
+    "title": "ТК951",
+    "alias": "0951",
+    "addressFull": "Пермь, Куйбышева ул., 85А",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6261,
+    "title": "ТК956",
+    "alias": "0956",
+    "addressFull": "Пермь, Гашкова ул., 19А",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6263,
+    "title": "ТК959",
+    "alias": "0959",
+    "addressFull": "Пермь, Мира ул., 11В",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6265,
+    "title": "ТК957",
+    "alias": "0957",
+    "addressFull": "Пермь, Докучаева ул., 42Б",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6269,
+    "title": "ТК960",
+    "alias": "0960",
+    "addressFull": "Пермь, улица Василия Татищева, 3",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6271,
+    "title": "ТК958",
+    "alias": "0958",
+    "addressFull": "Пермь, Пушкина ул., 80",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6277,
+    "title": "ТК948",
+    "alias": "0948",
+    "addressFull": "Пермь, Солдатова ул., 9",
+    "regionId": 29,
+    "marketType": "SM"
+  },
+  {
+    "id": 6281,
+    "title": "ТК2311",
+    "alias": "2311",
+    "addressFull": "ЛО, Новогорелово, бульвар Десантника Вадима Чугунова, 1к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 6283,
+    "title": "ТК2312",
+    "alias": "2312",
+    "addressFull": "Санкт-Петербург, Парголово, Заречная улица, 17",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 6289,
+    "title": "ТК531",
+    "alias": "0531",
+    "addressFull": "Москва, Берников пер., 2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6291,
+    "title": "ТК514",
+    "alias": "0514",
+    "addressFull": "Москва, Волгоградский пр., 73с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6293,
+    "title": "ТК520",
+    "alias": "0520",
+    "addressFull": "Москва, Зелёный пр., 24",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6295,
+    "title": "ТК527",
+    "alias": "0527",
+    "addressFull": "Москва, Перовская улица, 32",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6299,
+    "title": "ТК515",
+    "alias": "0515",
+    "addressFull": "Москва, Талалихина ул., 3с2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6301,
+    "title": "ТК532",
+    "alias": "0532",
+    "addressFull": "Москва, Широкая улица, 31",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6303,
+    "title": "ТК516",
+    "alias": "0516",
+    "addressFull": "Москва, 9-я Парковая улица, 68к5",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6305,
+    "title": "ТК517",
+    "alias": "0517",
+    "addressFull": "Москва, Исаковского ул., 6к2",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6307,
+    "title": "ТК521",
+    "alias": "0521",
+    "addressFull": "Москва, Живописная улица, 12к1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6309,
+    "title": "ТК522",
+    "alias": "0522",
+    "addressFull": "Москва, Яна Райниса бул., 41",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6311,
+    "title": "ТК524",
+    "alias": "0524",
+    "addressFull": "Москва, Михалковская ул., 6",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6315,
+    "title": "ТК535",
+    "alias": "0535",
+    "addressFull": "Москва, Чусовская улица, 13",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6317,
+    "title": "ТК525",
+    "alias": "0525",
+    "addressFull": "Москва, 13-я Парковая улица, 10/60",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 6319,
+    "title": "ТК518",
+    "alias": "0518",
+    "addressFull": "МО, Красногорск, Большая Воскресенская улица, 1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 7571,
+    "title": "ТК867",
+    "alias": "0867",
+    "addressFull": "Бийск, Коммунарский переулок, 53",
+    "regionId": 125,
+    "marketType": "SM"
+  },
+  {
+    "id": 7573,
+    "title": "ТК529",
+    "alias": "0529",
+    "addressFull": "МО, Балашиха, Автозаводская улица, 7А",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 7577,
+    "title": "ТК2697",
+    "alias": "2697",
+    "addressFull": "Екатеринбург, Таганская ул., 60 А, лит. 27",
+    "regionId": 9,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7579,
+    "title": "ТК2698",
+    "alias": "2698",
+    "addressFull": "Екатеринбург, Партсъезда ул., 22, стр.2",
+    "regionId": 9,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7581,
+    "title": "ТК2699",
+    "alias": "2699",
+    "addressFull": "Челябинск, Черкасская ул., 23",
+    "regionId": 113,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7583,
+    "title": "ТК2700",
+    "alias": "2700",
+    "addressFull": "Каменск-Уральский, Суворова ул., 48",
+    "regionId": 135,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7585,
+    "title": "ТК2701",
+    "alias": "2701",
+    "addressFull": "Ачинск, Юго-Восточный мкр., 65",
+    "regionId": 177,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7589,
+    "title": "ТК2702",
+    "alias": "2702",
+    "addressFull": "Омск, Красноярский тракт ул., 22А",
+    "regionId": 21,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7591,
+    "title": "ТК2703",
+    "alias": "2703",
+    "addressFull": "Братск, Гагарина ул., 75",
+    "regionId": 127,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7593,
+    "title": "ТК2704",
+    "alias": "2704",
+    "addressFull": "Новокузнецк, Транспортная ул., 136",
+    "regionId": 147,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7597,
+    "title": "ТК2705",
+    "alias": "2705",
+    "addressFull": "Омск, Сибирский пр., 7",
+    "regionId": 21,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7599,
+    "title": "ТК2811",
+    "alias": "2811",
+    "addressFull": "МО, Коломна, Астахова ул., 4к4",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7601,
+    "title": "ТК2812",
+    "alias": "2812",
+    "addressFull": "МО, Видное, ул. Старо-Нагорная, д. 20",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7605,
+    "title": "ТК2813",
+    "alias": "2813",
+    "addressFull": "Ярославль, Тутаевское ш., 1",
+    "regionId": 117,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7607,
+    "title": "ТК2814",
+    "alias": "2814",
+    "addressFull": "Калуга, Грабцевское ш., 59",
+    "regionId": 59,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7609,
+    "title": "ТК2815",
+    "alias": "2815",
+    "addressFull": "Архангельск, пр. Московский, д. 12",
+    "regionId": 33,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7611,
+    "title": "ТК2816",
+    "alias": "2816",
+    "addressFull": "Иваново, Карла Маркса ул., 3",
+    "regionId": 51,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7613,
+    "title": "ТК2817",
+    "alias": "2817",
+    "addressFull": "Рязань, Тимуровцев ул., 3 А",
+    "regionId": 87,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7615,
+    "title": "ТК2835",
+    "alias": "2835",
+    "addressFull": "Тобольск, 15-ый мкр., стр. 21",
+    "regionId": 165,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7617,
+    "title": "ТК2836",
+    "alias": "2836",
+    "addressFull": "Пермь, Героев Хасана ул., 105, ТЦ Шоколад",
+    "regionId": 29,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7621,
+    "title": "ТК2313",
+    "alias": "2313",
+    "addressFull": "ЛО, Кудрово, Европейский проспект, 3",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7623,
+    "title": "ТК2316",
+    "alias": "2316",
+    "addressFull": "Санкт-Петербург, Мошков переулок, 5",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7625,
+    "title": "ТК2317",
+    "alias": "2317",
+    "addressFull": "Санкт-Петербург, улица Кустодиева, 7к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7627,
+    "title": "ТК2318",
+    "alias": "2318",
+    "addressFull": "Санкт-Петербург, Будапештская улица, 49",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7629,
+    "title": "ТК2319",
+    "alias": "2319",
+    "addressFull": "Санкт-Петербург, Октябрьская набережная, 44",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7631,
+    "title": "ТК2314",
+    "alias": "2314",
+    "addressFull": "ЛО, Мурино, улица Шувалова, 11",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7633,
+    "title": "ТК2315",
+    "alias": "2315",
+    "addressFull": "Санкт-Петербург, бульвар Головнина, 3к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7635,
+    "title": "ТК2320",
+    "alias": "2320",
+    "addressFull": "Санкт-Петербург, проспект Энгельса, 134к3",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7645,
+    "title": "ТК2321",
+    "alias": "2321",
+    "addressFull": "ЛО, дер. Бор, Берёзовая аллея, 8А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7647,
+    "title": "ТК2323",
+    "alias": "2323",
+    "addressFull": "Санкт-Петербург, улица Партизана Германа, 22",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7649,
+    "title": "ТК2324",
+    "alias": "2324",
+    "addressFull": "Санкт-Петербург, Гражданский проспект, 92к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7655,
+    "title": "ТК777",
+    "alias": "0777",
+    "addressFull": "Санкт-Петербург, проспект Просвещения, 43",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 7657,
+    "title": "ТК2696",
+    "alias": "2696",
+    "addressFull": "Тюмень, Народная ул., 76",
+    "regionId": 105,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7663,
+    "title": "ТК964",
+    "alias": "0964",
+    "addressFull": "Тюмень, ул. Лесопарковая, д. 1 к2/1",
+    "regionId": 105,
+    "marketType": "SM"
+  },
+  {
+    "id": 7665,
+    "title": "ТК2327",
+    "alias": "2327",
+    "addressFull": "Санкт-Петербург, пр-т Славы, д. 52к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7669,
+    "title": "ТК2330",
+    "alias": "2330",
+    "addressFull": "Санкт-Петербург, Струве, д.8, к.2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 7671,
+    "title": "ТК534",
+    "alias": "0534",
+    "addressFull": "МО, Ступино ул. Андропова, 56Ас1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 7673,
+    "title": "ТК536",
+    "alias": "0536",
+    "addressFull": "МО, Люберцы, ул. Шоссейная д. 42",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 7675,
+    "title": "ТК791",
+    "alias": "0791",
+    "addressFull": "ЛО, Первомайское\tулица Ленина, 19",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 7677,
+    "title": "ТК2739",
+    "alias": "2739",
+    "addressFull": "Пенза, Строителей пр., 2Б",
+    "regionId": 79,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7679,
+    "title": "ТК2732",
+    "alias": "2732",
+    "addressFull": "Ульяновск, Созидателей пр., 112",
+    "regionId": 17,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7681,
+    "title": "ТК2733",
+    "alias": "2733",
+    "addressFull": "Ульяновск, Олимпийский пр., 6",
+    "regionId": 107,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7683,
+    "title": "ТК2734",
+    "alias": "2734",
+    "addressFull": "Ижевск, Камбарская ул., 110",
+    "regionId": 53,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7687,
+    "title": "ТК2735",
+    "alias": "2735",
+    "addressFull": "Набережные Челны, Автозаводский пр., 62",
+    "regionId": 139,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7689,
+    "title": "ТК2736",
+    "alias": "2736",
+    "addressFull": "Чебоксары, Тракторостроителей пр., 76",
+    "regionId": 113,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7691,
+    "title": "ТК2737",
+    "alias": "2737",
+    "addressFull": "Уфа, Бельская ул., 70",
+    "regionId": 5,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7693,
+    "title": "ТК2641",
+    "alias": "2641",
+    "addressFull": "Саратов, Усть Курдюмская ул., 73",
+    "regionId": 91,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7695,
+    "title": "ТК2740",
+    "alias": "2740",
+    "addressFull": "Альметьевск, Ленина ул., 132",
+    "regionId": 119,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7697,
+    "title": "ТК2741",
+    "alias": "2741",
+    "addressFull": "Оренбург, Загородное ш., 36/1",
+    "regionId": 77,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7699,
+    "title": "ТК2742",
+    "alias": "2742",
+    "addressFull": "Димитровград, Свирская ул., 45",
+    "regionId": 131,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7701,
+    "title": "ТК2743",
+    "alias": "2743",
+    "addressFull": "Энгельс, Красноярская ул., 5Б",
+    "regionId": 171,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7703,
+    "title": "ТК2744",
+    "alias": "2744",
+    "addressFull": "Самара, Физкультурная ул., 141",
+    "regionId": 31,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7705,
+    "title": "ТК2642",
+    "alias": "2642",
+    "addressFull": "Саратов, Блинова ул., 50",
+    "regionId": 91,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7707,
+    "title": "ТК2746",
+    "alias": "2746",
+    "addressFull": "Орск, Ленина пр., 168",
+    "regionId": 155,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7709,
+    "title": "ТК2747",
+    "alias": "2747",
+    "addressFull": "Казань, Адоратского ул, 21А к2",
+    "regionId": 11,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7711,
+    "title": "ТК2748",
+    "alias": "2748",
+    "addressFull": "Казань, Копылова ул., 1А",
+    "regionId": 0,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7713,
+    "title": "ТК2749",
+    "alias": "2749",
+    "addressFull": "Набережные Челны, Набережночелнинский проспект, 13А",
+    "regionId": 139,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7715,
+    "title": "ТК2750",
+    "alias": "2750",
+    "addressFull": "Астрахань, Николая Островского ул., 146А",
+    "regionId": 35,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7717,
+    "title": "ТК2751",
+    "alias": "2751",
+    "addressFull": "Волгоград, Университетский пр., 105",
+    "regionId": 17,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7719,
+    "title": "ТК2752",
+    "alias": "2752",
+    "addressFull": "Новороссийск, Ленина ул., 7",
+    "regionId": 149,
+    "marketType": "ZO"
+  },
+  {
+    "id": 7721,
+    "title": "ТК2753",
+    "alias": "2753",
+    "addressFull": "Краснодар, Российская ул., 257",
+    "regionId": 15,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8385,
+    "title": "ТК780",
+    "alias": "0780",
+    "addressFull": "Санкт-Петербург, Пейзажная улица, 32",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 8387,
+    "title": "ТК789",
+    "alias": "0789",
+    "addressFull": "ЛО, Вырица, Красная ул., 52",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 8391,
+    "title": "ТК790",
+    "alias": "0790",
+    "addressFull": "ЛО, Тайцы, ул. Вербная, 2А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 8393,
+    "title": "ТК2754",
+    "alias": "2754",
+    "addressFull": "Волжский, Ленина пр., 313",
+    "regionId": 129,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8395,
+    "title": "ТК2755",
+    "alias": "2755",
+    "addressFull": "Железноводск, Геологическая ул., 29",
+    "regionId": 133,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8397,
+    "title": "ТК2756",
+    "alias": "2756",
+    "addressFull": "Ростов-на-Дону, Доватора ул., 267",
+    "regionId": 23,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8399,
+    "title": "ТК2757",
+    "alias": "2757",
+    "addressFull": "Волгоград, Космонавтов ул., 30",
+    "regionId": 17,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8401,
+    "title": "ТК2758",
+    "alias": "2758",
+    "addressFull": "Ставрополь, Батайская ул., 2А",
+    "regionId": 95,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8403,
+    "title": "ТК2759",
+    "alias": "2759",
+    "addressFull": "Новочеркасск, Гагарина ул., 2Б",
+    "regionId": 151,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8405,
+    "title": "ТК2760",
+    "alias": "2760",
+    "addressFull": "Краснодар, Западный Обход ул., 29",
+    "regionId": 15,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8407,
+    "title": "ТК2761",
+    "alias": "2761",
+    "addressFull": "Ростов-на-Дону, 14-я линия ул., 84",
+    "regionId": 23,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8409,
+    "title": "ТК2762",
+    "alias": "2762",
+    "addressFull": "Таганрог, 2-я Советская ул., 74 А-Б",
+    "regionId": 163,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8411,
+    "title": "ТК2334",
+    "alias": "2334",
+    "addressFull": "Санкт-Петербург, улица Прокофьева, 7к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8413,
+    "title": "ТК2337",
+    "alias": "2337",
+    "addressFull": "Санкт-Петербург, бульвар Новаторов, 45",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8415,
+    "title": "ТК2331",
+    "alias": "2331",
+    "addressFull": "Санкт-Петербург, Парашютная улица, 61к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8417,
+    "title": "ТК2326",
+    "alias": "2326",
+    "addressFull": "Санкт-Петербург, Средний проспект Васильевского острова, 14/45",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8419,
+    "title": "ТК793",
+    "alias": "0793",
+    "addressFull": "ЛО, Юкковское с.п., территория Остров, 3",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 8421,
+    "title": "ТК769",
+    "alias": "0769",
+    "addressFull": "ЛО, Приозерск, Красноармейская улица, 10А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 8757,
+    "title": "ТК2335",
+    "alias": "2335",
+    "addressFull": "ЛО, дер Новосаратовка\tулица Первых, 4к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8759,
+    "title": "ТК2328",
+    "alias": "2328",
+    "addressFull": "Санкт-Петербург\tПулковское ш., 95к3",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8761,
+    "title": "ТК2343",
+    "alias": "2343",
+    "addressFull": "Санкт-Петербург\tул.Академика Константинова, 1к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8763,
+    "title": "ТК2348",
+    "alias": "2348",
+    "addressFull": "Санкт-Петербург\tЛитейный проспект, 7",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8765,
+    "title": "ТК2332",
+    "alias": "2332",
+    "addressFull": "Санкт-Петербург\tул.Некрасова, 48",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8767,
+    "title": "ТК541",
+    "alias": "0541",
+    "addressFull": "Воронеж\tсело Новая Усмань, улица Раисы Бельских, 95А",
+    "regionId": 27,
+    "marketType": "SM"
+  },
+  {
+    "id": 8769,
+    "title": "ТК512",
+    "alias": "0512",
+    "addressFull": "МО, Домодедово\tмкр.Востряково, Вокзальная улица, 59Б",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 8771,
+    "title": "ТК869",
+    "alias": "0869",
+    "addressFull": "Кемерово\tг. Ленинск-Кузнецкий,  ул. Топкинская д.11",
+    "regionId": 61,
+    "marketType": "SM"
+  },
+  {
+    "id": 8773,
+    "title": "ТК2336",
+    "alias": "2336",
+    "addressFull": "Санкт-Петербург\tпр. Энгельса, 19",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8775,
+    "title": "ТК2339",
+    "alias": "2339",
+    "addressFull": "ЛО, Мурино\tВоронцовский, 2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8777,
+    "title": "ТК2349",
+    "alias": "2349",
+    "addressFull": "Санкт-Петербург\tЮжное ш., 55",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8779,
+    "title": "ТК2350",
+    "alias": "2350",
+    "addressFull": "Санкт-Петербург\tВилькицкий, 4",
+    "regionId": 0,
+    "marketType": "AL"
+  },
+  {
+    "id": 8781,
+    "title": "ТК2344",
+    "alias": "2344",
+    "addressFull": "ЛО, Бугры, Чайная улица, 2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8783,
+    "title": "ТК2322",
+    "alias": "2322",
+    "addressFull": "ЛО, Кудрово, Пражская улица, 13",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8785,
+    "title": "ТК2338",
+    "alias": "2338",
+    "addressFull": "Санкт-Петербург, Лиговский проспект, 142,",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8787,
+    "title": "ТК2346",
+    "alias": "2346",
+    "addressFull": "Санкт-Петербург, Московский проспект, 124",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8791,
+    "title": "ТК2347",
+    "alias": "2347",
+    "addressFull": "Санкт-Петербург, улица Олеко Дундича, 40",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8795,
+    "title": "ТК2362",
+    "alias": "2362",
+    "addressFull": "Санкт-Петербург, Невский проспект, 131",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8797,
+    "title": "ТК2355",
+    "alias": "2355",
+    "addressFull": "Санкт-Петербург, улица Марата, 67/17",
+    "regionId": 0,
+    "marketType": "AL"
+  },
+  {
+    "id": 8799,
+    "title": "ТК2363",
+    "alias": "2363",
+    "addressFull": "Санкт-Петербург, Северный проспект, 75к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8801,
+    "title": "ТК333",
+    "alias": "0333",
+    "addressFull": "Краснодар, микрорайон Любимово, 22с1",
+    "regionId": 15,
+    "marketType": "HM"
+  },
+  {
+    "id": 8803,
+    "title": "ТК332",
+    "alias": "0332",
+    "addressFull": "Таганрог, улица Чучева, 38",
+    "regionId": 163,
+    "marketType": "EC"
+  },
+  {
+    "id": 8807,
+    "title": "ТК2840",
+    "alias": "2840",
+    "addressFull": "Йошкар-Ола, Логинова ул., 10",
+    "regionId": 0,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8809,
+    "title": "ТК2841",
+    "alias": "2841",
+    "addressFull": "Тольятти, Южное ш., 4",
+    "regionId": 167,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8813,
+    "title": "ТК2842",
+    "alias": "2842",
+    "addressFull": "Новокузнецк, Зорге ул., 7А",
+    "regionId": 0,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8815,
+    "title": "ТК2843",
+    "alias": "2843",
+    "addressFull": "Липецк, М.И. Неделина ул., 4",
+    "regionId": 69,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8817,
+    "title": "ТК2844",
+    "alias": "2844",
+    "addressFull": "Орёл, Московское ш., 56",
+    "regionId": 75,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8819,
+    "title": "ТК2845",
+    "alias": "2845",
+    "addressFull": "Волгоград, Университетский пр., 2",
+    "regionId": 17,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8821,
+    "title": "ТК2846",
+    "alias": "2846",
+    "addressFull": "Новокузнецк, Хлебозаводская ул., 19",
+    "regionId": 147,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8823,
+    "title": "ТК2847",
+    "alias": "2847",
+    "addressFull": "Оренбург, Рокоссовского ул., 2",
+    "regionId": 77,
+    "marketType": "ZO"
+  },
+  {
+    "id": 8825,
+    "title": "ТК2361",
+    "alias": "2361",
+    "addressFull": "Санкт-Петербург, проспект Просвещения, 76к1",
+    "regionId": 0,
+    "marketType": "AL"
+  },
+  {
+    "id": 8827,
+    "title": "ТК2357",
+    "alias": "2357",
+    "addressFull": "ЛО, Бугры, Тихая ул., 5к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8829,
+    "title": "ТК2359",
+    "alias": "2359",
+    "addressFull": "Санкт-Петербург, улица Сикейроса, 7к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8831,
+    "title": "ТК2358",
+    "alias": "2358",
+    "addressFull": "ЛО, Мурино, Оборонная улица, 14",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8833,
+    "title": "ТК2354",
+    "alias": "2354",
+    "addressFull": "Санкт-Петербург, Чарушинская улица, 24к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8835,
+    "title": "ТК2353",
+    "alias": "2353",
+    "addressFull": "Санкт-Петербург, 7-я линия Васильевского острова, 8",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8837,
+    "title": "ТК2374",
+    "alias": "2374",
+    "addressFull": "ЛО, Всеволожск,  шоссе Дорога Жизни, 46",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 8839,
+    "title": "ТК787",
+    "alias": "0787",
+    "addressFull": "ЛО, Отрадное, Ленинградское шоссе, 118",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 8841,
+    "title": "ТК966",
+    "alias": "0966",
+    "addressFull": "Сысерть, Трактовая улица, 21Б",
+    "regionId": 9,
+    "marketType": "SM"
+  },
+  {
+    "id": 8843,
+    "title": "ТК3687",
+    "alias": "3687",
+    "addressFull": "ЛО, Ульяновка, ул. Калинина, д.78б",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 8845,
+    "title": "ТК545",
+    "alias": "0545",
+    "addressFull": "МО, Егорьевск, Рязанская улица, 97с1",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 9031,
+    "title": "ТК2365",
+    "alias": "2365",
+    "addressFull": "Санкт-Петербург\tпр-кт Богатырский, д. 36, к. 1, литера А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9033,
+    "title": "ТК2379",
+    "alias": "2379",
+    "addressFull": "Санкт-Петербург\tпр-кт Старо-Петергофский, д. 41, литера А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9035,
+    "title": "ТК2381",
+    "alias": "2381",
+    "addressFull": "Санкт-Петербург\tпр-кт Светлановский, д. 66, литера А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9037,
+    "title": "ТК2356",
+    "alias": "2356",
+    "addressFull": "Санкт-Петербург\tул. Маршала Казакова , д. 21, к. 2, стр. 1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9039,
+    "title": "ТК2382",
+    "alias": "2382",
+    "addressFull": "Санкт-Петербург\tул. Народная, д. 81, лит.А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9041,
+    "title": "ТК2373",
+    "alias": "2373",
+    "addressFull": "Санкт-Петербург\tАвиаконструкторов пр-кт, д. 20, к. 1, литера А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9043,
+    "title": "ТК2387",
+    "alias": "2387",
+    "addressFull": "Санкт-Петербург\t пр-кт Светлановский, 14, к 1, с 1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9045,
+    "title": "ТК2345",
+    "alias": "2345",
+    "addressFull": "ЛО, Сертолово\t ул. Пограничная, д. 9",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9047,
+    "title": "ТК2380",
+    "alias": "2380",
+    "addressFull": "Санкт-Петербург\tпр-кт Косыгина, д. 30, к. 1, литера Б",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9049,
+    "title": "ТК2360",
+    "alias": "2360",
+    "addressFull": "Санкт-Петербург\tпроезд Адмиральский, д. 6, литера. А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9051,
+    "title": "ТК2371",
+    "alias": "2371",
+    "addressFull": "Санкт-Петербург\tУчебный пер., д. 8, к. 3, литера А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9053,
+    "title": "ТК2388",
+    "alias": "2388",
+    "addressFull": "Санкт-Петербург\t1-й Предпортовый проезд, дом 14, литера А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9055,
+    "title": "ТК2389",
+    "alias": "2389",
+    "addressFull": "Санкт-Петербург\tпр-кт Большевиков, д. 11, к. 2, литера А",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9057,
+    "title": "ТК2384",
+    "alias": "2384",
+    "addressFull": "Санкт-Петербург\tШкиперский проток 2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9059,
+    "title": "ТК334",
+    "alias": "0334",
+    "addressFull": "Челябинск, улица Труда, 166",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 9061,
+    "title": "ТК335",
+    "alias": "0335",
+    "addressFull": "Челябинск, улица Братьев Кашириных, 133",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 9063,
+    "title": "ТК336",
+    "alias": "0336",
+    "addressFull": "Челябинск, улица Энергетиков, 21Б",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 9065,
+    "title": "ТК337",
+    "alias": "0337",
+    "addressFull": "Челябинск, Комсомольский проспект, 113",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 9067,
+    "title": "ТК338",
+    "alias": "0338",
+    "addressFull": "Миасс, проспект Автозаводцев, 65",
+    "regionId": 25,
+    "marketType": "HM"
+  },
+  {
+    "id": 9069,
+    "title": "ТК868",
+    "alias": "0868",
+    "addressFull": "Бердск, ЖК Бердские кварталы, 1",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 9071,
+    "title": "ТК3300",
+    "alias": "3300",
+    "addressFull": "Казань, улица Рашида Вагапова, 17Б",
+    "regionId": 11,
+    "marketType": "SM"
+  },
+  {
+    "id": 9087,
+    "title": "ТК2351",
+    "alias": "2351",
+    "addressFull": "Санкт-Петербург\tВербная улица, 10к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9089,
+    "title": "ТК2352",
+    "alias": "2352",
+    "addressFull": "Санкт-Петербург\tСветлановский пр-кт., д. 36к3",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9091,
+    "title": "ТК2364",
+    "alias": "2364",
+    "addressFull": "Санкт-Петербург\tОбводного канала наб., 156к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9093,
+    "title": "ТК2375",
+    "alias": "2375",
+    "addressFull": "Санкт-Петербург\tпр-кт Косыгина, 24к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9097,
+    "title": "ТК2377",
+    "alias": "2377",
+    "addressFull": "Санкт-Петербург\tБогатырский пр-кт., д.2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9099,
+    "title": "ТК2378",
+    "alias": "2378",
+    "addressFull": "Санкт-Петербург\tСреднерогатская улица, 11к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9101,
+    "title": "ТК2396",
+    "alias": "2396",
+    "addressFull": "Санкт-Петербург\tРопшинское шоссе, 4",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9103,
+    "title": "ТК2871",
+    "alias": "2871",
+    "addressFull": "МО, Домодедово, Кирова ул., 28",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9105,
+    "title": "ТК2872",
+    "alias": "2872",
+    "addressFull": "Ярославль, Фрунзе пр., 56Д",
+    "regionId": 117,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9107,
+    "title": "ТК2873",
+    "alias": "2873",
+    "addressFull": "Волгоград, Пролетарская ул., 8",
+    "regionId": 17,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9109,
+    "title": "ТК2874",
+    "alias": "2874",
+    "addressFull": "МО, с. Тарасовка, Большая Тарасовская ул., владение 6",
+    "regionId": 1,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9111,
+    "title": "ТК2876",
+    "alias": "2876",
+    "addressFull": "Владикавказ, Архонское шоссе, 1Ас1",
+    "regionId": 181,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9115,
+    "title": "ТК3688",
+    "alias": "3688",
+    "addressFull": "Карелия, Костомукша\tул.Парковая улица, 6",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 9117,
+    "title": "ТК3691",
+    "alias": "3691",
+    "addressFull": "ЛО, Всеволожск, шоссе Дорога Жизни, 21",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 9119,
+    "title": "ТК537",
+    "alias": "0537",
+    "addressFull": "Москва\tул. Саляма Адиля д.4",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 9123,
+    "title": "ТК556",
+    "alias": "0556",
+    "addressFull": "МО, Калуга\tсело Ворсино, улица 11 километр, зд. 6",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 9125,
+    "title": "ТК967",
+    "alias": "0967",
+    "addressFull": "Магнитогорск\tпр-кт Карла Маркса, д. 172",
+    "regionId": 137,
+    "marketType": "SM"
+  },
+  {
+    "id": 9127,
+    "title": "ТК968",
+    "alias": "0968",
+    "addressFull": "Миасс\tпр-кт Октября, д. 69а",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9129,
+    "title": "ТК969",
+    "alias": "0969",
+    "addressFull": "Челябинск\tул Молодогвардейцев, д. 7",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9131,
+    "title": "ТК970",
+    "alias": "0970",
+    "addressFull": "Челябинск\tул Сталеваров, д. 5",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9133,
+    "title": "ТК971",
+    "alias": "0971",
+    "addressFull": "Челябинск\tул Российская, д. 194",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9135,
+    "title": "ТК972",
+    "alias": "0972",
+    "addressFull": "Челябинск\tул Дарвина, д. 18",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9137,
+    "title": "ТК973",
+    "alias": "0973",
+    "addressFull": "Магнитогорск\tул Калмыкова, д. 1",
+    "regionId": 137,
+    "marketType": "SM"
+  },
+  {
+    "id": 9139,
+    "title": "ТК974",
+    "alias": "0974",
+    "addressFull": "Челябинск\tул Овчинникова, д. 12",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9141,
+    "title": "ТК975",
+    "alias": "0975",
+    "addressFull": "Челябинск\tул Бажова, д. 91",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9143,
+    "title": "ТК976",
+    "alias": "0976",
+    "addressFull": "Копейск\tпр-кт Славы, д. 8",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9145,
+    "title": "ТК977",
+    "alias": "0977",
+    "addressFull": "Снежинск\tул Транспортная, д. 35",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9147,
+    "title": "ТК978",
+    "alias": "0978",
+    "addressFull": "Магнитогорск\tул Советская, д. 199А",
+    "regionId": 137,
+    "marketType": "SM"
+  },
+  {
+    "id": 9149,
+    "title": "ТК979",
+    "alias": "0979",
+    "addressFull": "Златоуст\t п Айский, д. 70",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9151,
+    "title": "ТК980",
+    "alias": "0980",
+    "addressFull": "Кременкульское\t п Западный, мкр. Привилегия, ул Спортивная, д. 14",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9153,
+    "title": "ТК981",
+    "alias": "0981",
+    "addressFull": "Челябинск\tул Барбюса, д. 22",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9155,
+    "title": "ТК982",
+    "alias": "0982",
+    "addressFull": "Озерск\tмкр Заозерный, д. 18",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9157,
+    "title": "ТК983",
+    "alias": "0983",
+    "addressFull": "Южноуральск\t ул Мира, д. 66",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9159,
+    "title": "ТК984",
+    "alias": "0984",
+    "addressFull": "Челябинск\tул Цвиллинга, д. 25",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9163,
+    "title": "ТК985",
+    "alias": "0985",
+    "addressFull": "Челябинск\tул Молдавская, д. 16",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9167,
+    "title": "ТК986",
+    "alias": "0986",
+    "addressFull": "Первоуральск\tул Береговая, зд. 1",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9169,
+    "title": "ТК987",
+    "alias": "0987",
+    "addressFull": "Челябинск\t ул Братьев Кашириных, д. 91А",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9171,
+    "title": "ТК988",
+    "alias": "0988",
+    "addressFull": "Челябинск\tул Электростальская, д. 18",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9175,
+    "title": "ТК989",
+    "alias": "0989",
+    "addressFull": "Златоуст\tул Таганайская, д. 1Б",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9177,
+    "title": "ТК990",
+    "alias": "0990",
+    "addressFull": "Челябинск\tул Новороссийская, д. 118В",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9179,
+    "title": "ТК991",
+    "alias": "0991",
+    "addressFull": "Челябинск\tпр-кт Ленина, д. 86",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9181,
+    "title": "ТК992",
+    "alias": "0992",
+    "addressFull": "Магнитогорск\tпр-кт Металлургов, д. 11",
+    "regionId": 137,
+    "marketType": "SM"
+  },
+  {
+    "id": 9183,
+    "title": "ТК994",
+    "alias": "0994",
+    "addressFull": "Челябинск\tГероя России Родионова Е.Н.,4",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9185,
+    "title": "ТК996",
+    "alias": "0996",
+    "addressFull": "Челябинск\tДзержинского 130",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9189,
+    "title": "ТК4454",
+    "alias": "4454",
+    "addressFull": "Челябинск\tЗахаренко 11 Г",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9193,
+    "title": "ТК510153",
+    "alias": "510153",
+    "addressFull": "Красноярск, Ястынская ул. , 19Д",
+    "regionId": 13,
+    "marketType": "HM"
+  },
+  {
+    "id": 9199,
+    "title": "ТК342",
+    "alias": "0342",
+    "addressFull": "Улан-Удэ, пр-кт. Автомобилистов, д. 4а/1",
+    "regionId": 187,
+    "marketType": "HM"
+  },
+  {
+    "id": 9201,
+    "title": "ТК792",
+    "alias": "0792",
+    "addressFull": "Карелия, Петрозаводск, ул. Генерала Терёхина, 1",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 9203,
+    "title": "ТК2391",
+    "alias": "2391",
+    "addressFull": "Санкт-Петербург, пер. Декабристов, 8",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9205,
+    "title": "ТК2366",
+    "alias": "2366",
+    "addressFull": "Санкт-Петербург, Октябрьская набережная, 124к7",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9209,
+    "title": "ТК340",
+    "alias": "0340",
+    "addressFull": "Рязань\tМосковское ш., д. 6",
+    "regionId": 87,
+    "marketType": "EC"
+  },
+  {
+    "id": 9211,
+    "title": "ТК542",
+    "alias": "0542",
+    "addressFull": "Дзержинск\tпр-кт Ленинского Комсомола, д. 36",
+    "regionId": 7,
+    "marketType": "SM"
+  },
+  {
+    "id": 9213,
+    "title": "ТК551",
+    "alias": "0551",
+    "addressFull": "МО, Хотьково\tул. 1-я Больничная д. 10",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 9215,
+    "title": "ТК552",
+    "alias": "0552",
+    "addressFull": "Ярославль, пр-кт Машиностроителей д. 30-18",
+    "regionId": 117,
+    "marketType": "SM"
+  },
+  {
+    "id": 9217,
+    "title": "ТК2370",
+    "alias": "2370",
+    "addressFull": "Санкт-Петербург\tул. Гудиловская, 9",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9221,
+    "title": "ТК2383",
+    "alias": "2383",
+    "addressFull": "ЛО, Мурино\tул. Авиаторов Балтики, д. 3 к.1.",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9225,
+    "title": "ТК2402",
+    "alias": "2402",
+    "addressFull": "ЛО, Бугры\tул. Шекспира, д. 7.",
+    "regionId": 0,
+    "marketType": "AL"
+  },
+  {
+    "id": 9229,
+    "title": "ТК3695",
+    "alias": "3695",
+    "addressFull": "ЛО, Кингисепп\tпр-кт Карла Маркса, д.44/1",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 9231,
+    "title": "ТК4457",
+    "alias": "4457",
+    "addressFull": "Екатеринбург\tул. Фрунзе, д.96",
+    "regionId": 9,
+    "marketType": "SM"
+  },
+  {
+    "id": 9235,
+    "title": "ТК2372",
+    "alias": "2372",
+    "addressFull": "Санкт-Петербург\tПроспект Наставников, д.45, к 4",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9237,
+    "title": "ТК2401",
+    "alias": "2401",
+    "addressFull": "ЛО, Новоселье \tБольшая Балтийская 10к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9239,
+    "title": "ТК2403",
+    "alias": "2403",
+    "addressFull": "Санкт-Петербург\tКиевская, 6к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9241,
+    "title": "ТК2404",
+    "alias": "2404",
+    "addressFull": "Санкт-Петербург\tПахомовская, 18к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9243,
+    "title": "ТК2386",
+    "alias": "2386",
+    "addressFull": "ЛО, Мистолово\tул Горная, дом 25",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9247,
+    "title": "ТК2410",
+    "alias": "2410",
+    "addressFull": "Санкт-Петербург\tСлавянская, 8",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9249,
+    "title": "ТК2405",
+    "alias": "2405",
+    "addressFull": "Санкт-Петербург\tМуринская дорога, 14, к 2.",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9251,
+    "title": "ТК2409",
+    "alias": "2409",
+    "addressFull": "Санкт-Петербург\tпр-кт Скобелевский, 17.",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9253,
+    "title": "ТК2411",
+    "alias": "2411",
+    "addressFull": "Санкт-Петербург\tнаб. Реки Каменки, д. 19 к. 4.",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9255,
+    "title": "ТК538",
+    "alias": "0538",
+    "addressFull": "Воронеж\tул. Историка Костомарова 32/4",
+    "regionId": 27,
+    "marketType": "SM"
+  },
+  {
+    "id": 9257,
+    "title": "ТК553",
+    "alias": "0553",
+    "addressFull": "Нижний Новгород,\tКстово, улица Чванова, 3Г",
+    "regionId": 7,
+    "marketType": "SM"
+  },
+  {
+    "id": 9671,
+    "title": "ТК870",
+    "alias": "0870",
+    "addressFull": "Новосибирск\tс. Новолуговое, ул. Андреева 100",
+    "regionId": 19,
+    "marketType": "SM"
+  },
+  {
+    "id": 9673,
+    "title": "ТК3690",
+    "alias": "3690",
+    "addressFull": "ЛО, дер. Лопухинка\t ул. Мира, зд.15",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 9675,
+    "title": "ТК3689",
+    "alias": "3689",
+    "addressFull": "ЛО, Агалатово\tтерритория Массив Производственный, зд.18А, стр. 2",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 9687,
+    "title": "ТК2415",
+    "alias": "2415",
+    "addressFull": "Санкт-Петербург\tИриновский проспект, 29к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9689,
+    "title": "ТК2341",
+    "alias": "2341",
+    "addressFull": "Санкт-Петербург\tХасанская улица, 10к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9715,
+    "title": "ТК4460",
+    "alias": "4460",
+    "addressFull": "Челябинск, Комсомольский проспект, 96Б",
+    "regionId": 25,
+    "marketType": "SM"
+  },
+  {
+    "id": 9717,
+    "title": "ТК3697",
+    "alias": "3697",
+    "addressFull": "ЛО, Тельмана\tКрасноборская дорога, 8А",
+    "regionId": 3,
+    "marketType": "EC"
+  },
+  {
+    "id": 9741,
+    "title": "ТК2329",
+    "alias": "2329",
+    "addressFull": "Санкт-Петербург, пр-кт Маршака, 20",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9743,
+    "title": "ТК2891",
+    "alias": "2891",
+    "addressFull": "Санкт-Петербург, ул. Коллонтай, 10, лит. А",
+    "regionId": 3,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9745,
+    "title": "ТК2419",
+    "alias": "2419",
+    "addressFull": "Санкт-Петербург, Ланское шоссе, 14к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9747,
+    "title": "ТК2420",
+    "alias": "2420",
+    "addressFull": "ЛО, Кудрово, пр-кт Строителей, 6",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9749,
+    "title": "ТК4505",
+    "alias": "4505",
+    "addressFull": "Москва, ул. Шолохова, д.30",
+    "regionId": 1,
+    "marketType": "AL"
+  },
+  {
+    "id": 9751,
+    "title": "ТК2397",
+    "alias": "2397",
+    "addressFull": "Санкт-Петербург, Стрельбищенская улица, 16",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9753,
+    "title": "ТК2398",
+    "alias": "2398",
+    "addressFull": "Санкт-Петербург, пр-кт Ветеранов, 78",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9755,
+    "title": "ТК2424",
+    "alias": "2424",
+    "addressFull": "Санкт-Петербург, Суздальское ш., 18к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9757,
+    "title": "ТК3401",
+    "alias": "3401",
+    "addressFull": "ЛО, Колтуши, ул. Строителей, зд. 2600, стр. 1.",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 9759,
+    "title": "ТК3700",
+    "alias": "3700",
+    "addressFull": "Краснодар, ул. им. Лаперуза, 3сА",
+    "regionId": 15,
+    "marketType": "SM"
+  },
+  {
+    "id": 9761,
+    "title": "ТК3693",
+    "alias": "3693",
+    "addressFull": "ЛО, Новогорелово, ул. Современников, д. 2А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 9763,
+    "title": "ТК3406",
+    "alias": "3406",
+    "addressFull": "Петрозаводск, ул. Шотмана, д. 11",
+    "regionId": 83,
+    "marketType": "SM"
+  },
+  {
+    "id": 9765,
+    "title": "ТК2421",
+    "alias": "2421",
+    "addressFull": "ЛО, Мурино, ул. Шувалова, 23",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9767,
+    "title": "ТК2425",
+    "alias": "2425",
+    "addressFull": "Санкт-Петербург, Северный пр-кт, 115к2",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9769,
+    "title": "ТК2399",
+    "alias": "2399",
+    "addressFull": "Санкт-Петербург, ул. Адмирала Трибуца, 10",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9771,
+    "title": "ТК2414",
+    "alias": "2414",
+    "addressFull": "Санкт-Петербург, ул. Костюшко, 38",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9773,
+    "title": "ТК2885",
+    "alias": "2885",
+    "addressFull": "Балаково, Комарова ул., 117",
+    "regionId": 123,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9777,
+    "title": "ТК2432",
+    "alias": "2432",
+    "addressFull": "Санкт-Петербург, пр-кт Косыгина, 15",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9779,
+    "title": "ТК2435",
+    "alias": "2435",
+    "addressFull": "Санкт-Петербург, ул. Коллонтай, 28к1",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9783,
+    "title": "ТК2426",
+    "alias": "2426",
+    "addressFull": "ЛО, Шушары, Московское шоссе, 244",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9785,
+    "title": "ТК554",
+    "alias": "0554",
+    "addressFull": "Москва, Староватутинский проезд, 14",
+    "regionId": 1,
+    "marketType": "SM"
+  },
+  {
+    "id": 9789,
+    "title": "ТК2392",
+    "alias": "2392",
+    "addressFull": "Санкт-Петербург, Старо-Петергофский проспект, 15",
+    "regionId": 3,
+    "marketType": "AL"
+  },
+  {
+    "id": 9791,
+    "title": "ТК341",
+    "alias": "0341",
+    "addressFull": "Саратов, Вольский тракт, 2",
+    "regionId": 91,
+    "marketType": "EC"
+  },
+  {
+    "id": 9793,
+    "title": "ТК783",
+    "alias": "0783",
+    "addressFull": "ЛО, дер. Малое Карлино, Пушкинское шоссе д.45 А",
+    "regionId": 3,
+    "marketType": "SM"
+  },
+  {
+    "id": 9799,
+    "title": "ТК2914",
+    "alias": "2914",
+    "addressFull": "Воронежская обл., п. Отрадное, ул. Осиновая, зд. 4",
+    "regionId": 27,
+    "marketType": "ZO"
+  },
+  {
+    "id": 9801,
+    "title": "ТК2917",
+    "alias": "2917",
+    "addressFull": "Улан-Удэ, пр-кт. Автомобилистов, д. 4а",
+    "regionId": 187,
+    "marketType": "ZO"
+  }
+]
